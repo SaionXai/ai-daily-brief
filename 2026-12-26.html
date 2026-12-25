@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日研判｜AI·宏观·产业动态｜2026 年 12 月 26 日</title><style>
+:root {
+  --navy: #18304B; --red: #8C1D18; --ink: #1E201E; --sub: #555555;
+  --line: #CCCCCC; --line-soft: #E3DFD7; --paper: #F7F4EE; --sheet: #FFFEFA; --tint: #F4F1EB; --fs: 16.5px;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: var(--fs); line-height: 1.65; font-variant-numeric: tabular-nums;
+}
+body.large { --fs: 18.5px; }
+.sheet {
+  max-width: 780px; margin: 0 auto;
+  background: var(--sheet);
+  padding: 20px 22px 40px;
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+}
+h1, h2, h3, .mast-title, .ov-judge, .toc-title, .card-title {
+  font-family: "Noto Serif CJK SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+}
+a { color: var(--navy); text-decoration: none; }
+.web-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--line-soft); padding: 6px 0 10px; margin-bottom: 14px; font-size: 14px;
+}
+.web-tools .web-sw { margin-left: auto; display: flex; gap: 6px; }
+.web-tools button {
+  font: inherit; font-size: 13.5px; color: var(--navy); background: transparent;
+  border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; border-radius: 2px;
+}
+.web-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.mast { border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 10px; }
+.mast-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mast-title { font-size: 24px; line-height: 1.2; color: var(--navy); font-weight: 700; letter-spacing: .06em; margin: 0; }
+.mast-date { font-size: 14px; color: var(--navy); font-weight: 600; }
+.mast-sub { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--sub); font-size: 12.5px; margin-top: 3px; }
+.ov-box { margin-bottom: 12px; }
+.ov-lbl { font-size: 12px; color: var(--red); font-weight: 700; letter-spacing: .1em; margin: 6px 0 3px; }
+.ov-judge {
+  margin: 0; padding: 7px 11px; border-left: 3px solid var(--navy);
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--ink);
+  background: var(--tint);
+}
+.inline-jump {
+  font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-left: 6px; white-space: nowrap; border-bottom: 0.75px dotted var(--navy);
+}
+.ov-grid { display: block; margin-top: 4px; }
+.ov-chg { margin: 2px 0 4px; padding-left: 1.35em; font-size: 13.5px; line-height: 1.5; }
+.ov-chg li { margin: 2px 0; }
+.ov-unc { margin: 0; padding: 4px 10px; border-left: 2.5px solid var(--red); font-size: 13.5px; line-height: 1.48; }
+.toc-sec { margin-top: 10px; }
+.toc-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1.5px solid var(--navy); border-bottom: 0.75px solid var(--navy);
+  padding: 4px 0; margin-bottom: 6px;
+  font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; color: var(--navy);
+}
+.toc-hint { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 400; color: var(--sub); }
+.toc-group { margin-bottom: 6px; }
+.toc-ghead { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: .06em; padding: 3px 0 2px; border-bottom: 0.5px solid var(--line); margin-bottom: 2px; }
+.toc-item { display: block; padding: 4px 0; border-bottom: 0.5px solid #EAEAEA; color: var(--ink); }
+.toc-item:last-child { border-bottom: 0; }
+.toc-is-lead { border-left: 2px solid var(--navy); padding-left: 6px; }
+.toc-main { display: flex; align-items: baseline; gap: 6px; }
+.toc-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14px; flex-shrink: 0; width: 20px; }
+.toc-title { font-weight: 700; font-size: 14.5px; line-height: 1.35; color: var(--ink); flex: 1; min-width: 0; }
+.toc-pg { flex-shrink: 0; width: 28px; text-align: right; font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.toc-sub { padding-left: 26px; font-size: 11.5px; color: var(--sub); line-height: 1.35; margin-top: 1px; }
+.toc-lead-mark { color: var(--navy); font-weight: 700; }
+.tag { display: inline-block; font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; line-height: 1.25; padding: 1px 5px; border-radius: 1.5px; font-weight: 700; flex-shrink: 0; vertical-align: baseline; }
+.lv-high { background: var(--red); color: #fff; border: 0.75px solid var(--red); }
+.lv-mid { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); }
+.lv-low { background: transparent; color: var(--sub); border: 0; padding-left: 0; font-weight: 600; }
+.tag-lead { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); font-weight: 700; }
+.sec-bar { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; margin: 16px 0 8px; }
+.sec-bar h2 { font-size: 17px; color: var(--navy); margin: 0; font-weight: 700; letter-spacing: .04em; }
+.back-toc { font-size: 11px; color: var(--sub); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.lead-box { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lead-title { font-size: 16px; color: var(--ink); margin: 4px 0 6px; line-height: 1.4; }
+.lead-body p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+.lead-k { color: var(--navy); margin-right: 6px; }
+.lead-refs { margin-top: 6px; font-size: 12.5px; color: var(--sub); }
+.lead-refs a { color: var(--navy); font-weight: 600; border-bottom: 0.75px dotted var(--navy); }
+.blk-sec { margin-top: 12px; }
+.blk-title { font-size: 15px; color: var(--navy); margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--navy); font-weight: 700; letter-spacing: .04em; break-after: avoid; page-break-after: avoid; }
+.card { padding: 8px 0 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.card-top { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.card-meta { display: flex; align-items: baseline; gap: 7px; font-size: 12px; color: var(--sub); margin-bottom: 2px; }
+.card-meta .back-toc { margin-left: auto; }
+.card-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14.5px; }
+.card-cred { color: var(--sub); }
+.card-title { font-size: 17px; line-height: 1.38; color: var(--ink); margin: 2px 0 4px; font-weight: 700; }
+.card-brief { font-size: 14.5px; color: #333; margin: 3px 0 4px; }
+.card-judge { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0 6px; padding: 4px 9px; border-left: 2.5px solid var(--navy); }
+.sub-lbl { font-size: 11.5px; font-weight: 700; color: var(--navy); letter-spacing: .08em; margin: 6px 0 2px; break-after: avoid; page-break-after: avoid; }
+.card-facts { break-before: avoid; page-break-before: avoid; }
+.card-facts ul, .card-ana ul { margin: 2px 0 4px; padding-left: 1.3em; font-size: 13.5px; line-height: 1.52; }
+.card-facts li, .card-ana li { margin: 2.5px 0; }
+.li-bg, .li-vw { color: #333333; }
+.k-sub { color: var(--sub); font-weight: 600; }
+.card-ana { border-left: 2px solid var(--navy); padding-left: 9px; margin: 6px 0; }
+.card-watch { font-size: 13px; color: #333; margin-top: 3px; line-height: 1.48; }
+.k-watch { color: var(--navy); font-weight: 700; }
+.verify-box { margin-top: 7px; padding: 6px 0 2px 9px; border-top: 0.75px solid var(--line); border-left: 2px solid #999999; font-size: 11.5px; line-height: 1.45; color: var(--sub); break-inside: avoid; page-break-inside: avoid; }
+.v-head { font-weight: 700; color: var(--navy); font-size: 11.5px; margin-bottom: 3px; letter-spacing: .04em; }
+.v-cred { font-weight: 400; color: var(--sub); }
+.v-src { margin-bottom: 4px; }
+.v-src:last-of-type { margin-bottom: 2px; }
+.v-row, .v-note { display: flex; align-items: baseline; gap: 8px; margin: 1.5px 0; }
+.v-k { flex-shrink: 0; width: 58px; white-space: nowrap; color: #666666; font-weight: 600; }
+.v-v { flex: 1; min-width: 0; color: #2B2B2B; }
+.v-orig { font-style: normal; color: #1E201E; }
+.v-badge { display: inline-block; font-size: 10px; color: var(--sub); border: 0.5px solid #BBBBBB; padding: 0 4px; border-radius: 1.5px; margin-left: 4px; }
+.u-tok { white-space: nowrap; }
+.source-url {
+  display: inline; font-family: "DejaVu Sans Mono", "Liberation Mono", "Noto Sans Mono", monospace;
+  font-size: 11px; line-height: 1.38; color: var(--navy);
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; font-variant-ligatures: none;
+  border-bottom: 0.6px dotted var(--navy); text-decoration: none;
+}
+details.web-card summary { cursor: pointer; list-style: none; }
+details.web-card summary::-webkit-details-marker { display: none; }
+details.web-card summary::after { content: "展开详文与信源核验 ＋"; display: block; color: var(--navy); font-size: 13px; margin-top: 4px; }
+details.web-card[open] summary::after { content: "收起 －"; }
+.web-body { margin-top: 6px; }
+.nodes-sec { margin-top: 14px; break-inside: avoid; page-break-inside: avoid; }
+.nodes-list { list-style: none; padding: 0; margin: 4px 0; }
+.node-item { display: flex; gap: 12px; padding: 6px 0; border-bottom: 0.75px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+.node-when { flex-shrink: 0; width: 112px; white-space: nowrap; color: var(--navy); font-weight: 700; font-size: 13px; }
+.node-main { flex: 1; min-width: 0; font-size: 13px; line-height: 1.48; }
+.node-what { color: var(--ink); font-weight: 600; }
+.node-st { font-weight: 400; color: var(--sub); font-size: 11.5px; }
+.node-meta { font-size: 11.5px; color: var(--sub); margin-top: 1.5px; }
+.wk-list { padding-left: 1.3em; margin: 6px 0; font-size: 13px; }
+.after-cut { margin-top: 8px; padding: 5px 9px; border-left: 2px solid var(--line); font-size: 12px; color: var(--sub); }
+footer { margin-top: 14px; padding-top: 7px; border-top: 0.75px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--sub); }
+@page {
+  size: A4 portrait;
+  margin: 13mm 15mm 14mm 15mm;
+  @bottom-left { content: "每日研判 · 2026-12-26"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+  @bottom-right { content: "第 " counter(page) " / " counter(pages) " 页"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+@media print {
+  body { background: #fff; font-size: 10pt; line-height: 1.5; }
+  .sheet { max-width: none; border: 0; padding: 0; }
+  .web-tools, details.web-card summary::after { display: none !important; }
+  .page-one { break-after: page; page-break-after: always; }
+  .mast { padding-bottom: 4px; margin-bottom: 7px; }
+  .mast-title { font-size: 20pt; }
+  .mast-date { font-size: 10.5pt; }
+  .mast-sub { font-size: 8.5pt; }
+  .ov-box { margin-bottom: 8px; }
+  .ov-lbl { font-size: 8.5pt; margin: 4px 0 2px; }
+  .ov-judge { font-size: 11.5pt; line-height: 1.45; padding: 5px 9px; }
+  .inline-jump { font-size: 8.5pt; }
+  .ov-chg { font-size: 9.5pt; line-height: 1.45; }
+  .ov-unc { font-size: 9.5pt; line-height: 1.42; padding: 3px 8px; }
+  .toc-sec { margin-top: 7px; }
+  .toc-head { font-size: 11pt; padding: 3px 0; margin-bottom: 4px; }
+  .toc-hint { font-size: 8pt; }
+  .toc-group { margin-bottom: 4px; }
+  .toc-ghead { font-size: 8.8pt; padding: 2px 0 1px; }
+  .toc-item { padding: 3.2px 0; }
+  .toc-no { font-size: 10pt; width: 17px; }
+  .toc-title { font-size: 10.8pt; line-height: 1.3; }
+  .toc-pg { font-size: 9pt; width: 24px; }
+  .toc-sub { padding-left: 23px; font-size: 8.2pt; }
+  .tag { font-size: 7.5pt; padding: 0.5px 4px; }
+  .sec-bar { margin: 0 0 6px; }
+  .sec-bar h2 { font-size: 13pt; }
+  .lead-box { margin-bottom: 10px; padding-bottom: 7px; }
+  .lead-title { font-size: 12pt; margin: 3px 0 4px; }
+  .lead-body p { font-size: 9.8pt; line-height: 1.5; margin: 3px 0; }
+  .lead-refs { font-size: 9pt; margin-top: 4px; }
+  .blk-sec { margin-top: 8px; }
+  .blk-title { font-size: 11.5pt; margin: 8px 0 4px; }
+  .card { padding: 4.5px 0 7px; margin-bottom: 3px; orphans: 2; widows: 2; }
+  .card-meta { font-size: 8.4pt; }
+  .card-no { font-size: 10.5pt; }
+  .card-title { font-size: 12.2pt; line-height: 1.32; margin: 1px 0 2.5px; }
+  .card-judge { font-size: 9.5pt; line-height: 1.42; padding: 2.5px 8px; margin: 2.5px 0 3.5px; }
+  .sub-lbl { font-size: 8.3pt; margin: 3.5px 0 1px; }
+  .card-facts ul, .card-ana ul { font-size: 9.3pt; line-height: 1.43; margin: 1px 0 2.5px; }
+  .card-facts li, .card-ana li { margin: 1px 0; }
+  .card-ana { margin: 3.5px 0 4px; padding-left: 8px; }
+  .card-watch { font-size: 9pt; }
+  .verify-box { margin-top: 4px; padding: 3.5px 0 1px 8px; font-size: 8.2pt; line-height: 1.38; }
+  .v-head { font-size: 8.3pt; margin-bottom: 1.5px; }
+  .v-k { width: 48px; white-space: nowrap; }
+  .v-badge { font-size: 7pt; }
+  .source-url { font-size: 8.2pt; line-height: 1.32; }
+  .nodes-sec { margin-top: 8px; }
+  .node-item { padding: 4px 0; }
+  .node-when { width: 106px; white-space: nowrap; font-size: 9.2pt; }
+  .node-main { font-size: 9.2pt; }
+  .node-st, .node-meta { font-size: 8.2pt; }
+  .after-cut { font-size: 8.5pt; padding: 4px 8px; }
+  footer { font-size: 8pt; margin-top: 10px; padding-top: 5px; }
+}
+</style></head>
+<body><div class="sheet"><div class="web-tools">
+  <a href="#toc">总览目录</a>
+  <a href="#lead">今日主线</a>
+  <a href="#nodes">未来7天</a>
+  <div class="web-sw">
+    <button type="button" id="expBtn">全部展开</button>
+    <button type="button" id="fsBtn" aria-pressed="false">A / A+</button>
+    <button type="button" id="prBtn">打印版</button>
+  </div>
+</div><section id="toc" class="page-one">
+  <header class="mast">
+    <div class="mast-top"><h1 class="mast-title">每日研判</h1><span class="mast-date">2026 年 12 月 26 日</span></div>
+    <div class="mast-sub"><span>AI · 宏观 · 产业动态</span><span>覆盖：北京时间 2026 年 12 月 25 日 03:30 至 12 月 26 日 03:30</span><span>截点：北京时间 2026-12-26 03:50</span><span>精选 9 条</span></div>
+  </header>
+  <div class="ov-box">
+    <div class="ov-lbl">今日总判断</div>
+    <p class="ov-judge">圣诞假期海外发布偏少，芯片出口管制立法的中方回应与亚洲公共系统数据泄露成为主要增量。 <a class="inline-jump" href="#lead">查看主线研判 →</a></p>
+    <div class="ov-grid">
+      <div class="ov-col"><div class="ov-lbl">较昨日实质变化</div><ol class="ov-chg"><li>商务部回应美方拟签署出口管制法案，重申坚决反对并称必将坚决反制。</li><li>央行公布货币政策委员会四季度例会内容，提出继续实施适度宽松的货币政策。</li><li>韩国关税厅称约 86 万人信息或在疑似借助 AI 的攻击中暴露；日本数字厅称约 30 万人信息或泄露。</li></ol></div>
+      <div class="ov-col ov-col-unc"><div class="ov-lbl">最大不确定性</div><p class="ov-unc">美国芯片出口管制法案的签署时间、实施细则及中方反制方式尚未明确。</p></div>
+    </div>
+  </div>
+  <div class="toc-sec">
+    <div class="toc-head">
+      <span>本期全部标题速览</span>
+      <span class="toc-hint">按四大板块顺序编号 · 点击标题跳转详文</span>
+    </div>
+    <div class="toc-group"><div class="toc-ghead">一、AI 前沿</div><a class="toc-item" href="#item-01">
+  <div class="toc-main"><span class="toc-no">01</span><span class="tag lv-high">重点</span><span class="toc-title">韩国关税厅称旅客申报网站遭疑似借助 AI 攻击，约 86 万人信息或暴露</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">韩联社 · 英文通讯社 · 媒体报道</div>
+</a></div><div class="toc-group"><div class="toc-ghead">二、全球宏观经济</div><a class="toc-item toc-is-lead" href="#item-02">
+  <div class="toc-main"><span class="toc-no">02</span><span class="tag lv-high">重点</span><span class="toc-title">商务部回应美拟签署出口管制法案，称必将坚决反制</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 商务部 · 中文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-03">
+  <div class="toc-main"><span class="toc-no">03</span><span class="tag lv-high">重点</span><span class="toc-title">央行公布货币政策委员会四季度例会内容，提出继续实施适度宽松的货币政策</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">中国央行 · 中文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-04">
+  <div class="toc-main"><span class="toc-no">04</span><span class="toc-title">前 11 月全国实际使用外资 6616.3 亿元，同比降 4.6%</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">商务部 · 中文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">三、重点行业趋势</div><a class="toc-item" href="#item-05">
+  <div class="toc-main"><span class="toc-no">05</span><span class="toc-title">日本数字厅称身份号码门户遭未授权访问，约 30 万人信息或泄露</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">共同社 · 原发来源 · 媒体报道</div>
+</a><a class="toc-item" href="#item-06">
+  <div class="toc-main"><span class="toc-no">06</span><span class="toc-title">证监会就资信评级机构证券评级业务备案管理规定征求意见</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">证监会 · 中文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-07">
+  <div class="toc-main"><span class="toc-no">07</span><span class="toc-title">央行就多用途预付卡业务管理办法答记者问</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">中国央行 · 中文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">四、战略新兴产业</div><a class="toc-item" href="#item-08">
+  <div class="toc-main"><span class="toc-no">08</span><span class="toc-title">前 11 月全社会用电量同比增长 3.7%，11 月增速回升至 4.3%</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">国家能源局 · 中文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-09">
+  <div class="toc-main"><span class="toc-no">09</span><span class="toc-title">全国机器人标准化技术委员会人形机器人分技术委员会成立</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 媒体报道</div>
+</a></div>
+  </div>
+</section><section id="lead" class="lead-box">
+  <div class="sec-bar"><h2>今日主线研判</h2></div>
+  <h3 class="lead-title">芯片出口管制立法进入签署前阶段，商务部就美方签署意向作出回应</h3>
+  <div class="lead-body"><p><strong class="lead-k">前情</strong>美国国会本周通过《2026年出口管制现代化法案》；12 月 25 日刊报道，美国总统表示尽管有保留仍将签署该法案。</p><p><strong class="lead-k">今日新增</strong>商务部 12 月 25 日 19:51 答记者问，称相关立法严重干涉他国主权、破坏国际经贸秩序，中方必将坚决反制，并称立法如若实施必将引发国际产供链的巨大震荡和混乱。</p><p><strong class="lead-k">传导边界</strong>目前只证实美方表达了签署意向、中方作出公开回应；法案签署进展与中方反制的具体措施，本期所引材料未予说明。</p></div>
+  <div class="lead-refs">关联详文：<a href="#item-02">第 02 条</a></div>
+</section><section class="blk-sec"><h2 class="blk-title">一、AI 前沿</h2><details id="item-01" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">01</span><span class="tag lv-high">重点关注</span><span class="card-cred">媒体报道</span></div>
+    <h3 class="card-title">韩国关税厅称旅客申报网站遭疑似借助 AI 攻击，约 86 万人信息或暴露</h3>
+    <div class="card-brief">韩联社援引韩国关税厅 12 月 25 日的说法报道，针对旅客海关申报网站的一起涉及人工智能的网络攻击，可能导致约 86 万人的个人信息暴露。关税厅称 12 月 22 日（周二）发现网站异常访问并立即采取封堵等安全措施。</div>
+    <div class="card-judge"><strong>核心研判：</strong>公共部门网站成为疑似 AI 辅助攻击的目标，政府部门的数据安全防护压力上升。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>报道称，可能受影响的数据收集时间约五年，包括姓名、出生日期、护照号码前三位以及同行家属人数。</li><li>关税厅称正在调查数据泄露的全部范围和事件经过，并已在当天通过 KakaoTalk 向所有信息可能泄露的个人发送通知。</li><li>同一天，韩国国家安保室表示正与国家情报院等机构合作，加强政府、军方和民间的网络安全准备，防范年末年初假期的网络攻击。</li><li class="li-bg"><span class="k-sub">背景：</span>报道称，这是韩国近期一系列黑客事件中的最新一起。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>关税厅将事件描述为涉及人工智能的网络攻击；攻击是否以及如何使用人工智能，报道未给出技术细节。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对公共数据安全：涉及多年积累的旅客申报信息，一旦被滥用可能带来身份冒用等风险。</li><li>信息边界：“涉及人工智能”为韩国关税厅的说法，泄露范围仍在调查中。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>关税厅对泄露范围和攻击方式的进一步调查结果；韩国政府部门后续网络安全措施。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">韩联社（Yonhap News Agency） · 韩国国家通讯社（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“(LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 15:44（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://en.yna.co.kr/view/AEN20261225002551320" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">en.yna.co.kr/</span><wbr><span class="u-tok">view/</span><wbr><span class="u-tok">AEN20261225002551320</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">权威通讯社转述韩国关税厅的说法，已核对受影响人数估计、数据类型与处置措施；“涉及人工智能”的定性来自关税厅，报道未提供技术证据；泄露范围尚未最终确定。 韩国关税厅原始通报页面未直接取得，依据以韩联社报道转述为限。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">二、全球宏观经济</h2><details id="item-02" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">02</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">商务部回应美拟签署出口管制法案，称必将坚决反制</h3>
+    <div class="card-brief">商务部新闻发言人 12 月 25 日就美国总统表示将签署国会通过的《2026年出口管制现代化法案》答记者问，重申中方坚决反对，称中方必将坚决反制，并表示美相关立法如若实施必将引发国际产供链的巨大震荡和混乱。</div>
+    <div class="card-judge"><strong>核心研判：</strong>在美方表达签署意向后，中方公开回应进一步明确反对立场，芯片出口管制成为中美经贸关系的突出变量。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>答问指出，美东时间 12 月 24 日，美国总统接受媒体采访表示，尽管担忧该法案可能引发诸多问题，但仍将签署。</li><li>商务部称，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争。</li><li>商务部表示，美方对此应承担全部责任。</li><li class="li-bg"><span class="k-sub">背景：</span>12 月 23 日刊曾报道商务部回应美国会审议通过该法案；12 月 25 日刊报道美国总统表示将签署该法案。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>商务部表示，中方必将坚决反制，坚定维护国家主权、安全、发展利益。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对产业链：芯片及设备出口管制涉及全球半导体产供链，双方立场对立可能增加企业合规与供应安排的不确定性。</li><li>信息边界：本期所引商务部答问未涉及法案是否已签署，中方反制的具体措施也未公布。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>美国总统是否签署该法案及签署时间；法案实施细则与中方后续措施。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国商务部（MOFCOM） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 19:51（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.mofcom.gov.cn/</span><wbr><span class="u-tok">xwfb/</span><wbr><span class="u-tok">xwfyrth/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_4f1aca32e418439db04c76bdc83e97a6.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对中方回应的完整表述与发布时间；美方签署意向为答问中转述的媒体采访内容，法案签署状态以美方正式程序为准。</span></div>
+</div>
+  </div>
+</details><details id="item-03" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">03</span><span class="tag lv-high">重点关注</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">央行公布货币政策委员会四季度例会内容，提出继续实施适度宽松的货币政策</h3>
+    <div class="card-brief">中国人民银行 12 月 25 日公布货币政策委员会 2026 年第四季度例会内容。会议于 12 月 19 日召开，提出继续实施适度宽松的货币政策，综合运用政策利率、存款准备金率、公开市场操作等多种工具，保持流动性充裕。</div>
+    <div class="card-judge"><strong>核心研判：</strong>例会延续适度宽松基调，并强调把握政策实施的力度、节奏和时机。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>会议认为，今年以来货币政策保持适度宽松，短端利率调控机制进一步完善，社会融资成本低位运行；人民币汇率双向浮动，在合理均衡水平上保持基本稳定。</li><li>会议提出，使社会融资规模、货币供应量增长同经济增长、价格总水平预期目标相匹配，保持社会综合融资成本低位运行，推动货币政策操作框架改革完善。</li><li>会议提出从宏观审慎角度观察、评估债市运行情况，密切关注主要投资者的非理性交易行为；并要求完善资本市场稳市机制，提供充足流动性保障。</li><li class="li-bg"><span class="k-sub">背景：</span>12 月 25 日刊曾报道央行行长与证监会主席会谈，讨论完善资本市场稳市机制。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对货币政策：例会延续适度宽松表述，同时强调根据国内外形势把握力度、节奏和时机，未给出具体工具操作安排。</li><li>对金融市场：例会提及债市非理性交易行为和资本市场稳市机制，显示金融稳定仍是政策关注点。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>后续货币政策工具操作与流动性投放；债市与资本市场稳市机制的后续安排。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中国人民银行（People&#x27;s Bank of China, PBC） · 中国中央银行 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“中国人民银行货币政策委员会召开2026年第四季度例会”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 18:10（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">http:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.pbc.gov.cn/</span><wbr><span class="u-tok">goutongjiaoliu/</span><wbr><span class="u-tok">113456/</span><wbr><span class="u-tok">113469/</span><wbr><span class="u-tok">2026122518032163180/</span><wbr><span class="u-tok">index.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对会议时间、政策基调与主要表述；例会内容为政策取向表述，具体操作以央行后续公告为准。</span></div>
+</div>
+  </div>
+</details><details id="item-04" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">04</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">前 11 月全国实际使用外资 6616.3 亿元，同比降 4.6%</h3>
+    <div class="card-brief">商务部 12 月 25 日发布，2026 年 1—11 月全国新设立外商投资企业 59851 家，同比下降 2.2%；实际使用外资金额 6616.3 亿元人民币，同比下降 4.6%。高技术产业实际使用外资 2799.3 亿元，同比增长 26.5%。</div>
+    <div class="card-judge"><strong>核心研判：</strong>外资总量仍在下降，但高技术产业吸收外资保持较快增长，外资结构继续向高技术领域倾斜。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>分行业看，制造业实际使用外资 1538.3 亿元，服务业实际使用外资 4932.3 亿元。</li><li>高技术产业实际使用外资占全国实际使用外资的 42.3%，较去年同期提升 10.4 个百分点；其中航空航天器及设备制造业、计算机及办公设备制造业、科技成果转化服务、电子及通信设备制造业实际使用外资分别增长 137.3%、69.4%、58.3%、38.1%。</li><li>从来源地看，加拿大、法国、美国实际对华投资分别增长 202.7%、53.1%、19.3%（含通过自由港投资数据）。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对外资结构：高技术产业占比提升，显示外资更多流向技术和研发相关领域。</li><li>数据参照：原文未披露去年同期实际使用外资的具体基数；部分来源地增速较高，需结合基数理解。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>全年吸收外资数据；高技术产业吸收外资的后续走势。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国商务部（MOFCOM） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2026年1-11月全国吸收外资6616.3亿元人民币”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 17:00（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_5bb1df762d20470891b92964a869fbf1.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.mofcom.gov.cn/</span><wbr><span class="u-tok">xwfb/</span><wbr><span class="u-tok">rcxwfb/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_5bb1df762d20470891b92964a869fbf1.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对总量、行业与来源地数据；原文未披露去年同期基数，未作推算。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">三、重点行业趋势</h2><details id="item-05" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">05</span><span class="tag lv-low">行业动态</span><span class="card-cred">媒体报道</span></div>
+    <h3 class="card-title">日本数字厅称身份号码门户遭未授权访问，约 30 万人信息或泄露</h3>
+    <div class="card-brief">共同社援引日本数字厅 12 月 25 日的说法报道，日本面向个人编号卡持有者的官方在线门户遭未授权访问，约 30 万人的个人信息可能泄露，其中 9000 人的个人编号可能被泄露。</div>
+    <div class="card-judge"><strong>核心研判：</strong>国家级数字身份基础设施的安全事件，可能影响公众对相关在线服务的信任。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>数字厅称，可能泄露的数据包括约 30 万人的姓名和地址、9000 人的个人编号以及约 1.1 万人的银行账户号码；电子邮件地址和电话号码的泄露情况仍在统计。</li><li>对门户电子申请系统的未授权访问于 12 月 19 日（周六）被发现，当局当天阻断外部通信以调查影响；包括变更地址申报在内的多项在线服务仍不可用。</li><li>报道称，截至目前没有关于个人信息被滥用造成损害的报告。</li><li class="li-bg"><span class="k-sub">背景：</span>据总务省数据，截至 11 月底日本约 84.7% 的人口、约 1.05 亿人持有个人编号卡。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对数字政务：身份号码门户承担多项线上行政手续，服务中断和信息泄露会影响其使用。</li><li>信息边界：泄露范围仍在统计，事件原因报道未说明。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>数字厅对泄露范围和原因的进一步公布；相关在线服务的恢复情况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">日本共同通讯社（Kyodo News） · 日本主要通讯社（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Personal info of 300,000 may have leaked from Japan&#x27;s national ID portal”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 21:25（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://english.kyodonews.net/articles/-/95602" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">english.kyodonews.net/</span><wbr><span class="u-tok">articles/</span><wbr><span class="u-tok">-/</span><wbr><span class="u-tok">95602</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">权威通讯社转述日本数字厅的说法，已核对可能泄露的数据类型与数量；泄露范围尚未最终确定，事件原因未披露。 日本数字厅原始发布页面未直接取得，依据以共同社报道转述为限。</span></div>
+</div>
+  </div>
+</details><details id="item-06" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">06</span><span class="tag lv-low">行业动态</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">证监会就资信评级机构证券评级业务备案管理规定征求意见</h3>
+    <div class="card-brief">中国证监会 12 月 25 日就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见。征求意见稿共十七条、四个附件，拟建立评级机构退出机制、强化备案规范要求、加强日常备案管理并促进备案与日常监管衔接。</div>
+    <div class="card-judge"><strong>核心研判：</strong>债券市场评级机构的备案管理拟由原则性规定转向更完整的闭环管理。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>证监会称，目前资信评级机构从事证券评级业务备案管理的有关规定较为原则，尚未形成完备的闭环管理。</li><li>退出机制方面，征求意见稿明确证券评级机构注销备案情形；被注销备案的机构再次备案的，按首次备案规定办理。</li><li>征求意见稿明确备案需持续满足的规定要求，证监会将组织开展核验；并明确证监会及其派出机构应结合备案情况开展现场和非现场检查。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对债券市场：加强评级机构备案与退出管理，有助于约束评级机构执业质量。</li><li>进展阶段：目前为征求意见稿，最终内容以正式发布为准。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>公开征求意见结束后的正式规定发布；评级机构备案核验与检查的实施情况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中国证券监督管理委员会（CSRC） · 中国国务院直属机构 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 18:35（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.csrc.gov.cn/</span><wbr><span class="u-tok">csrc/</span><wbr><span class="u-tok">c100028/</span><wbr><span class="u-tok">c7680149/</span><wbr><span class="u-tok">content.shtml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对征求意见稿的主要内容；文件尚处征求意见阶段。</span></div>
+</div>
+  </div>
+</details><details id="item-07" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">07</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">央行就多用途预付卡业务管理办法答记者问</h3>
+    <div class="card-brief">中国人民银行 12 月 25 日发布有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》的答记者问。办法在 2024 年实施的《非银行支付机构监督管理条例》框架下，对 2012 年发布的《支付机构预付卡业务管理办法》进行衔接、整合和完善。</div>
+    <div class="card-judge"><strong>核心研判：</strong>多用途预付卡监管规则与新条例衔接，重点覆盖发卡、充值、使用、赎回全流程。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>答问称，储值账户运营Ⅱ类业务即多用途预付卡发行与受理业务，由取得相应许可的非银行支付机构发行，可跨行业、跨地区使用。</li><li>主要修订包括：进一步加强用户身份识别，压实对特约商户的管理责任，加强交易信息管理；适当允许机构线上展业并提出配套风控要求；要求机构自建受理网络。</li><li>消费者权益保护方面，办法要求向购卡人提供章程或签订协议并予以公示。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对支付行业：规则明确多用途预付卡“小额、便民”定位，并强化交易可追溯要求。</li><li>实施安排：答问未在已核对内容中说明办法的施行日期。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>办法正式文本与施行时间；预付卡发行机构的落实情况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中国人民银行（People&#x27;s Bank of China, PBC） · 中国中央银行 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》答记者问”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 17:23（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">http:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.pbc.gov.cn/</span><wbr><span class="u-tok">goutongjiaoliu/</span><wbr><span class="u-tok">113456/</span><wbr><span class="u-tok">113469/</span><wbr><span class="u-tok">2026122516115374145/</span><wbr><span class="u-tok">index.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对办法背景、主要修订与消费者保护安排；办法施行日期未在已核对内容中确认。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">四、战略新兴产业</h2><details id="item-08" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">08</span><span class="tag lv-low">行业动态</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">前 11 月全社会用电量同比增长 3.7%，11 月增速回升至 4.3%</h3>
+    <div class="card-brief">国家能源局网站 12 月 25 日发布，前 11 月全社会用电量累计 98162 亿千瓦时，同比增长 3.7%；11 月全社会用电量 8720 亿千瓦时，同比增长 4.3%，为下半年来最高增速。</div>
+    <div class="card-judge"><strong>核心研判：</strong>用电增速在 11 月回升，第三产业及充换电、互联网数据服务用电保持较快增长。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>11 月用电增速较 9、10 月份分别提高 3.1 和 2.8 个百分点。</li><li>11 月分产业看，第一产业用电量同比增长 2.5%，第二产业增长 2.0%，第三产业增长 11.7%，城乡居民生活用电增长 6.3%。</li><li>11 月高技术及装备制造业用电量 1099 亿千瓦时，同比增长 7.3%；充换电服务业、互联网数据服务用电量分别为 196 亿、97 亿千瓦时，增速分别达到 67.2%、36.3%。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对产业用电：充换电服务和互联网数据服务用电高速增长，反映电动汽车和算力需求对用电的拉动。</li><li>数据参照：原文未披露去年同期分项基数。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>12 月及全年用电量数据；数据服务与充换电用电增速变化。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">国家能源局（National Energy Administration, NEA） · 中国国家能源主管部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“全社会用电量同比增长3.7%”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 09:58（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.nea.gov.cn/20261225/185fea4d9d8c4bf097cb599e3adedfe6/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.nea.gov.cn/</span><wbr><span class="u-tok">20261225/</span><wbr><span class="u-tok">185fea4d9d8c4bf097cb599e3adedfe6/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">国家能源局网站所刊页面已核对用电总量、增速与分产业数据，页面标注来源为人民日报；原文未披露去年同期基数，未作推算。</span></div>
+</div>
+  </div>
+</details><details id="item-09" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">09</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">媒体报道</span></div>
+    <h3 class="card-title">全国机器人标准化技术委员会人形机器人分技术委员会成立</h3>
+    <div class="card-brief">新华社 12 月 25 日报道，记者从工信部装备工业一司获悉，近日全国机器人标准化技术委员会人形机器人分技术委员会成立仪式举行。</div>
+    <div class="card-judge"><strong>核心研判：</strong>人形机器人产业有了专门的全国标准化技术组织，标准供给将影响产品研制与规模化应用。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>报道称，分技术委员会将坚持急用先行，加快重点标准供给，以标准引领技术创新、规范产品研制、支撑规模化应用。</li><li>分技术委员会将深度参与国际标准制定，促进技术成果转化为国际标准，推动中外标准衔接互认。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对产业：标准化组织的设立为后续标准制定提供组织载体。</li><li>信息边界：报道未披露分技术委员会的成员构成和首批标准计划。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>分技术委员会的工作计划与首批标准立项；人形机器人标准与国际标准的衔接进展。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“人形机器人有了全国标准化技术组织”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-25 08:58（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/tech/20261225/0442404cc07d468595354d54b076ea11/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">tech/</span><wbr><span class="u-tok">20261225/</span><wbr><span class="u-tok">0442404cc07d468595354d54b076ea11/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">新华社报道已核对分技术委员会成立及职责表述；成立的具体日期报道仅称“近日”。</span></div>
+</div>
+  </div>
+</details></section><section id="nodes" class="nodes-sec">
+  <div class="sec-bar"><h2>未来 7 天关键节点</h2></div>
+  <ul class="nodes-list"><li class="node-item">
+  <div class="node-when">12 月 27 日 09:30</div>
+  <div class="node-main">
+    <div class="node-what">国家统计局公布 1—11 月规模以上工业企业效益（含利润） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China, NBS） · 中国政府统计机构官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">english/</span><wbr><span class="u-tok">PressRelease/</span><wbr><span class="u-tok">ReleaseCalendar/</span><wbr><span class="u-tok">202512/</span><wbr><span class="u-tok">t20251226</span><wbr><span class="u-tok">_1962154.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">12 月 31 日 09:30</div>
+  <div class="node-main">
+    <div class="node-what">国家统计局公布 12 月采购经理指数（PMI） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China, NBS） · 中国政府统计机构官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">english/</span><wbr><span class="u-tok">PressRelease/</span><wbr><span class="u-tok">ReleaseCalendar/</span><wbr><span class="u-tok">202512/</span><wbr><span class="u-tok">t20251226</span><wbr><span class="u-tok">_1962154.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 1 日</div>
+  <div class="node-main">
+    <div class="node-what">纽约证券交易所元旦休市（按美东时间 1 月 1 日） <span class="node-st">（北京时间 · 既定日程）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">纽约证券交易所（NYSE）（New York Stock Exchange） · 证券交易所官方交易日历</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.nyse.com/</span><wbr><span class="u-tok">markets/</span><wbr><span class="u-tok">hours</span><wbr><span class="u-tok">-calendars</span></a></span></div>
+  </div>
+</li></ul>
+  
+</section><footer>内容根据公开原始信息整理，经多模型交叉审核，可能有误或过时，仅供参考，不构成投资建议，请以原始出处为准。文中原文网址均为完整连续字符，排版换行处不含空格，可点击直达或复制链接地址，也可凭发布主体与原文标题自行检索核实。</footer></div><script>
+(function(){
+  var fs=document.getElementById('fsBtn');
+  if(fs){fs.addEventListener('click',function(){var on=document.body.classList.toggle('large');fs.setAttribute('aria-pressed',on?'true':'false');fs.textContent=on?'A+ / A':'A / A+';});}
+  var exp=document.getElementById('expBtn');
+  if(exp){exp.addEventListener('click',function(){var ds=document.querySelectorAll('details.web-card');var anyClosed=Array.from(ds).some(function(d){return !d.open;});ds.forEach(function(d){d.open=anyClosed;});exp.textContent=anyClosed?'全部收起':'全部展开';});}
+  var pr=document.getElementById('prBtn');
+  if(pr){pr.addEventListener('click',function(){window.print();});}
+  document.querySelectorAll('a.toc-item').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&el.tagName==='DETAILS'){el.open=true;}});});
+  var opened=[];
+  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.web-card').forEach(function(x){if(!x.open){opened.push(x);x.open=true;}});});
+  window.addEventListener('afterprint',function(){opened.forEach(function(x){x.open=false;});opened=[];});
+})();
+</script></body></html>
