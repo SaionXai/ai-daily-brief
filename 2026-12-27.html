@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日研判｜AI·宏观·产业动态｜2026 年 12 月 27 日</title><style>
+:root {
+  --navy: #18304B; --red: #8C1D18; --ink: #1E201E; --sub: #555555;
+  --line: #CCCCCC; --line-soft: #E3DFD7; --paper: #F7F4EE; --sheet: #FFFEFA; --tint: #F4F1EB; --fs: 16.5px;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: var(--fs); line-height: 1.65; font-variant-numeric: tabular-nums;
+}
+body.large { --fs: 18.5px; }
+.sheet {
+  max-width: 780px; margin: 0 auto;
+  background: var(--sheet);
+  padding: 20px 22px 40px;
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+}
+h1, h2, h3, .mast-title, .ov-judge, .toc-title, .card-title {
+  font-family: "Noto Serif CJK SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+}
+a { color: var(--navy); text-decoration: none; }
+.web-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--line-soft); padding: 6px 0 10px; margin-bottom: 14px; font-size: 14px;
+}
+.web-tools .web-sw { margin-left: auto; display: flex; gap: 6px; }
+.web-tools button {
+  font: inherit; font-size: 13.5px; color: var(--navy); background: transparent;
+  border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; border-radius: 2px;
+}
+.web-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.mast { border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 10px; }
+.mast-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mast-title { font-size: 24px; line-height: 1.2; color: var(--navy); font-weight: 700; letter-spacing: .06em; margin: 0; }
+.mast-date { font-size: 14px; color: var(--navy); font-weight: 600; }
+.mast-sub { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--sub); font-size: 12.5px; margin-top: 3px; }
+.ov-box { margin-bottom: 12px; }
+.ov-lbl { font-size: 12px; color: var(--red); font-weight: 700; letter-spacing: .1em; margin: 6px 0 3px; }
+.ov-judge {
+  margin: 0; padding: 7px 11px; border-left: 3px solid var(--navy);
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--ink);
+  background: var(--tint);
+}
+.inline-jump {
+  font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-left: 6px; white-space: nowrap; border-bottom: 0.75px dotted var(--navy);
+}
+.ov-grid { display: block; margin-top: 4px; }
+.ov-chg { margin: 2px 0 4px; padding-left: 1.35em; font-size: 13.5px; line-height: 1.5; }
+.ov-chg li { margin: 2px 0; }
+.ov-unc { margin: 0; padding: 4px 10px; border-left: 2.5px solid var(--red); font-size: 13.5px; line-height: 1.48; }
+.toc-sec { margin-top: 10px; }
+.toc-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1.5px solid var(--navy); border-bottom: 0.75px solid var(--navy);
+  padding: 4px 0; margin-bottom: 6px;
+  font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; color: var(--navy);
+}
+.toc-hint { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 400; color: var(--sub); }
+.toc-group { margin-bottom: 6px; }
+.toc-ghead { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: .06em; padding: 3px 0 2px; border-bottom: 0.5px solid var(--line); margin-bottom: 2px; }
+.toc-item { display: block; padding: 4px 0; border-bottom: 0.5px solid #EAEAEA; color: var(--ink); }
+.toc-item:last-child { border-bottom: 0; }
+.toc-is-lead { border-left: 2px solid var(--navy); padding-left: 6px; }
+.toc-main { display: flex; align-items: baseline; gap: 6px; }
+.toc-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14px; flex-shrink: 0; width: 20px; }
+.toc-title { font-weight: 700; font-size: 14.5px; line-height: 1.35; color: var(--ink); flex: 1; min-width: 0; }
+.toc-pg { flex-shrink: 0; width: 28px; text-align: right; font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.toc-sub { padding-left: 26px; font-size: 11.5px; color: var(--sub); line-height: 1.35; margin-top: 1px; }
+.toc-lead-mark { color: var(--navy); font-weight: 700; }
+.tag { display: inline-block; font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; line-height: 1.25; padding: 1px 5px; border-radius: 1.5px; font-weight: 700; flex-shrink: 0; vertical-align: baseline; }
+.lv-high { background: var(--red); color: #fff; border: 0.75px solid var(--red); }
+.lv-mid { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); }
+.lv-low { background: transparent; color: var(--sub); border: 0; padding-left: 0; font-weight: 600; }
+.tag-lead { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); font-weight: 700; }
+.sec-bar { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; margin: 16px 0 8px; }
+.sec-bar h2 { font-size: 17px; color: var(--navy); margin: 0; font-weight: 700; letter-spacing: .04em; }
+.back-toc { font-size: 11px; color: var(--sub); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.lead-box { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lead-title { font-size: 16px; color: var(--ink); margin: 4px 0 6px; line-height: 1.4; }
+.lead-body p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+.lead-k { color: var(--navy); margin-right: 6px; }
+.lead-refs { margin-top: 6px; font-size: 12.5px; color: var(--sub); }
+.lead-refs a { color: var(--navy); font-weight: 600; border-bottom: 0.75px dotted var(--navy); }
+.blk-sec { margin-top: 12px; }
+.blk-title { font-size: 15px; color: var(--navy); margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--navy); font-weight: 700; letter-spacing: .04em; break-after: avoid; page-break-after: avoid; }
+.card { padding: 8px 0 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.card-top { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.card-meta { display: flex; align-items: baseline; gap: 7px; font-size: 12px; color: var(--sub); margin-bottom: 2px; }
+.card-meta .back-toc { margin-left: auto; }
+.card-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14.5px; }
+.card-cred { color: var(--sub); }
+.card-title { font-size: 17px; line-height: 1.38; color: var(--ink); margin: 2px 0 4px; font-weight: 700; }
+.card-brief { font-size: 14.5px; color: #333; margin: 3px 0 4px; }
+.card-judge { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0 6px; padding: 4px 9px; border-left: 2.5px solid var(--navy); }
+.sub-lbl { font-size: 11.5px; font-weight: 700; color: var(--navy); letter-spacing: .08em; margin: 6px 0 2px; break-after: avoid; page-break-after: avoid; }
+.card-facts { break-before: avoid; page-break-before: avoid; }
+.card-facts ul, .card-ana ul { margin: 2px 0 4px; padding-left: 1.3em; font-size: 13.5px; line-height: 1.52; }
+.card-facts li, .card-ana li { margin: 2.5px 0; }
+.li-bg, .li-vw { color: #333333; }
+.k-sub { color: var(--sub); font-weight: 600; }
+.card-ana { border-left: 2px solid var(--navy); padding-left: 9px; margin: 6px 0; }
+.card-watch { font-size: 13px; color: #333; margin-top: 3px; line-height: 1.48; }
+.k-watch { color: var(--navy); font-weight: 700; }
+.verify-box { margin-top: 7px; padding: 6px 0 2px 9px; border-top: 0.75px solid var(--line); border-left: 2px solid #999999; font-size: 11.5px; line-height: 1.45; color: var(--sub); break-inside: avoid; page-break-inside: avoid; }
+.v-head { font-weight: 700; color: var(--navy); font-size: 11.5px; margin-bottom: 3px; letter-spacing: .04em; }
+.v-cred { font-weight: 400; color: var(--sub); }
+.v-src { margin-bottom: 4px; }
+.v-src:last-of-type { margin-bottom: 2px; }
+.v-row, .v-note { display: flex; align-items: baseline; gap: 8px; margin: 1.5px 0; }
+.v-k { flex-shrink: 0; width: 58px; white-space: nowrap; color: #666666; font-weight: 600; }
+.v-v { flex: 1; min-width: 0; color: #2B2B2B; }
+.v-orig { font-style: normal; color: #1E201E; }
+.v-badge { display: inline-block; font-size: 10px; color: var(--sub); border: 0.5px solid #BBBBBB; padding: 0 4px; border-radius: 1.5px; margin-left: 4px; }
+.u-tok { white-space: nowrap; }
+.source-url {
+  display: inline; font-family: "DejaVu Sans Mono", "Liberation Mono", "Noto Sans Mono", monospace;
+  font-size: 11px; line-height: 1.38; color: var(--navy);
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; font-variant-ligatures: none;
+  border-bottom: 0.6px dotted var(--navy); text-decoration: none;
+}
+details.web-card summary { cursor: pointer; list-style: none; }
+details.web-card summary::-webkit-details-marker { display: none; }
+details.web-card summary::after { content: "展开详文与信源核验 ＋"; display: block; color: var(--navy); font-size: 13px; margin-top: 4px; }
+details.web-card[open] summary::after { content: "收起 －"; }
+.web-body { margin-top: 6px; }
+.nodes-sec { margin-top: 14px; break-inside: avoid; page-break-inside: avoid; }
+.nodes-list { list-style: none; padding: 0; margin: 4px 0; }
+.node-item { display: flex; gap: 12px; padding: 6px 0; border-bottom: 0.75px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+.node-when { flex-shrink: 0; width: 112px; white-space: nowrap; color: var(--navy); font-weight: 700; font-size: 13px; }
+.node-main { flex: 1; min-width: 0; font-size: 13px; line-height: 1.48; }
+.node-what { color: var(--ink); font-weight: 600; }
+.node-st { font-weight: 400; color: var(--sub); font-size: 11.5px; }
+.node-meta { font-size: 11.5px; color: var(--sub); margin-top: 1.5px; }
+.wk-list { padding-left: 1.3em; margin: 6px 0; font-size: 13px; }
+.after-cut { margin-top: 8px; padding: 5px 9px; border-left: 2px solid var(--line); font-size: 12px; color: var(--sub); }
+footer { margin-top: 14px; padding-top: 7px; border-top: 0.75px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--sub); }
+@page {
+  size: A4 portrait;
+  margin: 13mm 15mm 14mm 15mm;
+  @bottom-left { content: "每日研判 · 2026-12-27"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+  @bottom-right { content: "第 " counter(page) " / " counter(pages) " 页"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+@media print {
+  body { background: #fff; font-size: 10pt; line-height: 1.5; }
+  .sheet { max-width: none; border: 0; padding: 0; }
+  .web-tools, details.web-card summary::after { display: none !important; }
+  .page-one { break-after: page; page-break-after: always; }
+  .mast { padding-bottom: 4px; margin-bottom: 7px; }
+  .mast-title { font-size: 20pt; }
+  .mast-date { font-size: 10.5pt; }
+  .mast-sub { font-size: 8.5pt; }
+  .ov-box { margin-bottom: 8px; }
+  .ov-lbl { font-size: 8.5pt; margin: 4px 0 2px; }
+  .ov-judge { font-size: 11.5pt; line-height: 1.45; padding: 5px 9px; }
+  .inline-jump { font-size: 8.5pt; }
+  .ov-chg { font-size: 9.5pt; line-height: 1.45; }
+  .ov-unc { font-size: 9.5pt; line-height: 1.42; padding: 3px 8px; }
+  .toc-sec { margin-top: 7px; }
+  .toc-head { font-size: 11pt; padding: 3px 0; margin-bottom: 4px; }
+  .toc-hint { font-size: 8pt; }
+  .toc-group { margin-bottom: 4px; }
+  .toc-ghead { font-size: 8.8pt; padding: 2px 0 1px; }
+  .toc-item { padding: 3.2px 0; }
+  .toc-no { font-size: 10pt; width: 17px; }
+  .toc-title { font-size: 10.8pt; line-height: 1.3; }
+  .toc-pg { font-size: 9pt; width: 24px; }
+  .toc-sub { padding-left: 23px; font-size: 8.2pt; }
+  .tag { font-size: 7.5pt; padding: 0.5px 4px; }
+  .sec-bar { margin: 0 0 6px; }
+  .sec-bar h2 { font-size: 13pt; }
+  .lead-box { margin-bottom: 10px; padding-bottom: 7px; }
+  .lead-title { font-size: 12pt; margin: 3px 0 4px; }
+  .lead-body p { font-size: 9.8pt; line-height: 1.5; margin: 3px 0; }
+  .lead-refs { font-size: 9pt; margin-top: 4px; }
+  .blk-sec { margin-top: 8px; }
+  .blk-title { font-size: 11.5pt; margin: 8px 0 4px; }
+  .card { padding: 4.5px 0 7px; margin-bottom: 3px; orphans: 2; widows: 2; }
+  .card-meta { font-size: 8.4pt; }
+  .card-no { font-size: 10.5pt; }
+  .card-title { font-size: 12.2pt; line-height: 1.32; margin: 1px 0 2.5px; }
+  .card-judge { font-size: 9.5pt; line-height: 1.42; padding: 2.5px 8px; margin: 2.5px 0 3.5px; }
+  .sub-lbl { font-size: 8.3pt; margin: 3.5px 0 1px; }
+  .card-facts ul, .card-ana ul { font-size: 9.3pt; line-height: 1.43; margin: 1px 0 2.5px; }
+  .card-facts li, .card-ana li { margin: 1px 0; }
+  .card-ana { margin: 3.5px 0 4px; padding-left: 8px; }
+  .card-watch { font-size: 9pt; }
+  .verify-box { margin-top: 4px; padding: 3.5px 0 1px 8px; font-size: 8.2pt; line-height: 1.38; }
+  .v-head { font-size: 8.3pt; margin-bottom: 1.5px; }
+  .v-k { width: 48px; white-space: nowrap; }
+  .v-badge { font-size: 7pt; }
+  .source-url { font-size: 8.2pt; line-height: 1.32; }
+  .nodes-sec { margin-top: 8px; }
+  .node-item { padding: 4px 0; }
+  .node-when { width: 106px; white-space: nowrap; font-size: 9.2pt; }
+  .node-main { font-size: 9.2pt; }
+  .node-st, .node-meta { font-size: 8.2pt; }
+  .after-cut { font-size: 8.5pt; padding: 4px 8px; }
+  footer { font-size: 8pt; margin-top: 10px; padding-top: 5px; }
+}
+</style></head>
+<body><div class="sheet"><div class="web-tools">
+  <a href="#toc">总览目录</a>
+  <a href="#lead">今日主线</a>
+  <a href="#nodes">未来7天</a>
+  <div class="web-sw">
+    <button type="button" id="expBtn">全部展开</button>
+    <button type="button" id="fsBtn" aria-pressed="false">A / A+</button>
+    <button type="button" id="prBtn">打印版</button>
+  </div>
+</div><section id="toc" class="page-one">
+  <header class="mast">
+    <div class="mast-top"><h1 class="mast-title">每日研判</h1><span class="mast-date">2026 年 12 月 27 日</span></div>
+    <div class="mast-sub"><span>AI · 宏观 · 产业动态</span><span>覆盖：北京时间 2026 年 12 月 26 日 03:28 至 12 月 27 日 03:28</span><span>截点：北京时间 2026-12-27 03:50</span><span>精选 6 条</span></div>
+  </header>
+  <div class="ov-box">
+    <div class="ov-lbl">今日总判断</div>
+    <p class="ov-judge">圣诞假期海外发布偏少，人工智能被滥用于网络犯罪的披露和国内 2027 年工业、数据工作部署成为主要增量。 <a class="inline-jump" href="#lead">查看主线研判 →</a></p>
+    <div class="ov-grid">
+      <div class="ov-col"><div class="ov-lbl">较昨日实质变化</div><ol class="ov-chg"><li>华尔街日报调查称，朝鲜相关黑客在一场窃取加密货币的行动中几乎各环节使用美国人工智能工具。</li><li>工信部发布全国工信工作会议消息，部署 2027 年推进“人工智能+制造”等任务。</li><li>新华社援引国家数据局披露，截至 11 月底我国日均词元调用量超过 1200 万亿。</li></ol></div>
+      <div class="ov-col ov-col-unc"><div class="ov-lbl">最大不确定性</div><p class="ov-unc">Coinbase 被盗金额，以及研究者所指模型行为是否获当事企业正式说明，尚不明确。</p></div>
+    </div>
+  </div>
+  <div class="toc-sec">
+    <div class="toc-head">
+      <span>本期全部标题速览</span>
+      <span class="toc-hint">按四大板块顺序编号 · 点击标题跳转详文</span>
+    </div>
+    <div class="toc-group"><div class="toc-ghead">一、AI 前沿</div><a class="toc-item" href="#item-01">
+  <div class="toc-main"><span class="toc-no">01</span><span class="tag lv-high">重点</span><span class="toc-title">华尔街日报调查称朝鲜相关黑客几乎在各环节使用美国人工智能工具</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">华尔街日报 · 英文原发媒体 · 媒体报道</div>
+</a></div><div class="toc-group"><div class="toc-ghead">二、全球宏观经济</div><a class="toc-item" href="#item-02">
+  <div class="toc-main"><span class="toc-no">02</span><span class="toc-title">英国节礼日零售场所客流量同比下降 11%，商业街降幅最大</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">BBC · 原发来源 · 行业机构数据</div>
+</a></div><div class="toc-group"><div class="toc-ghead">三、重点行业趋势</div><a class="toc-item" href="#item-03">
+  <div class="toc-main"><span class="toc-no">03</span><span class="toc-title">Coinbase 称存款漏洞致公司资金被盗，链上估计约 8600 万美元</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">The Block · 原发来源 · 企业自述；媒体报道</div>
+</a><a class="toc-item toc-is-lead" href="#item-04">
+  <div class="toc-main"><span class="toc-no">04</span><span class="tag lv-high">重点</span><span class="toc-title">全国工信工作会议部署 2027 年任务，推进“人工智能+制造”</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 工信部 · 中文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">四、战略新兴产业</div><a class="toc-item toc-is-lead" href="#item-05">
+  <div class="toc-main"><span class="toc-no">05</span><span class="toc-title">国家数据局披露截至 11 月底我国日均词元调用量超 1200 万亿</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 新华社 · 官方通讯社 · 官方已确认</div>
+</a><a class="toc-item" href="#item-06">
+  <div class="toc-main"><span class="toc-no">06</span><span class="toc-title">韩国总统李在明称韩国已启动自主建造核动力潜艇的程序</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">韩联社 · 英文通讯社 · 媒体报道</div>
+</a></div>
+  </div>
+</section><section id="lead" class="lead-box">
+  <div class="sec-bar"><h2>今日主线研判</h2></div>
+  <h3 class="lead-title">人工智能与数据要素写入 2027 年工业和数据工作安排</h3>
+  <div class="lead-body"><p><strong class="lead-k">前情</strong>2027 年全国数据工作会议日前在北京召开，提出深化数据要素赋能人工智能创新发展等任务。</p><p><strong class="lead-k">今日新增</strong>工信部 12 月 26 日发布全国工信工作会议消息，提出 2027 年推进“人工智能+制造”行动、建设超大规模智算集群等；新华社同日援引国家数据局披露，截至 2026 年 11 月底我国日均词元调用量已超过 1200 万亿。</p><p><strong class="lead-k">传导边界</strong>目前只证实主管部门公布了 2027 年工作安排和词元调用量数据；相关具体政策文件及落实情况，本期所引材料未予说明。</p></div>
+  <div class="lead-refs">关联详文：<a href="#item-04">第 04 条</a> · <a href="#item-05">第 05 条</a></div>
+</section><section class="blk-sec"><h2 class="blk-title">一、AI 前沿</h2><details id="item-01" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">01</span><span class="tag lv-high">重点关注</span><span class="card-cred">媒体报道</span></div>
+    <h3 class="card-title">华尔街日报调查称朝鲜相关黑客几乎在各环节使用美国人工智能工具</h3>
+    <div class="card-brief">华尔街日报 12 月 26 日报道，与朝鲜相关行动有关的服务器数据包含从 1400 多名受害者处窃取的文件，以及黑客一年的上网记录、搜索查询和人工智能聊天标题；这些活动显示，该行动部分借助美国人工智能工具。美国联邦调查局称相关行动窃取了 4 亿美元。</div>
+    <div class="card-judge"><strong>核心研判：</strong>前沿人工智能工具被用于网络犯罪的具体环节被媒体以服务器数据呈现，人工智能平台的滥用防范压力上升。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>报道称，10 月币安 60 亿美元被盗案发生之前，另一支朝鲜相关团队已入侵至少五名币安员工的电脑，其中包括两名高管，相关入侵可追溯至近一年前。</li><li>报道称，这些人员在几乎每个阶段都使用人工智能，包括引诱受害者、编写恶意软件，以及从被盗数据中筛选资金和目标。</li><li>报道公开可见部分提到的工具包括谷歌、Anthropic、OpenAI 和 xAI 的聊天工具。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>报道将朝鲜与相关黑客行动联系起来；对各家人工智能公司是否知情及具体处置，本期取得的公开可见正文未予完整说明。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对人工智能安全：若媒体所述属实，通用聊天工具可被用于社会工程、恶意代码编写和数据筛选等多个环节。</li><li>信息边界：本期仅取得华尔街日报公开可见的部分正文，受害者数量和金额来自该报道及其援引的联邦调查局说法。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>相关人工智能公司对账户处置的进一步说明；美国执法部门对该行动的后续披露。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">华尔街日报（The Wall Street Journal） · 美国财经与综合新闻媒体（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-26 10:00（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.wsj.com/</span><wbr><span class="u-tok">tech/</span><wbr><span class="u-tok">cybersecurity/</span><wbr><span class="u-tok">north</span><wbr><span class="u-tok">-koreas</span><wbr><span class="u-tok">-hackers</span><wbr><span class="u-tok">-used</span><wbr><span class="u-tok">-american</span><wbr><span class="u-tok">-ai</span><wbr><span class="u-tok">-to</span><wbr><span class="u-tok">-steal</span><wbr><span class="u-tok">-faces</span><wbr><span class="u-tok">-files</span><wbr><span class="u-tok">-and</span><wbr><span class="u-tok">-crypto</span><wbr><span class="u-tok">-64824c5b</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">媒体调查报道已核对公开可见部分：服务器数据来源、1400 多名受害者、联邦调查局所称 4 亿美元，以及使用美国人工智能工具的描述；原文全文未取得，其余细节以可见部分为限。 华尔街日报原文需订阅，本期依据公开存档中可见的部分正文，并结合其他媒体对该调查的转述，未取得全文。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">二、全球宏观经济</h2><details id="item-02" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">02</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">行业机构数据</span></div>
+    <h3 class="card-title">英国节礼日零售场所客流量同比下降 11%，商业街降幅最大</h3>
+    <div class="card-brief">BBC 援引 MRI Software 数据报道，截至周六格林尼治时间 17:00，英国各类零售场所节礼日客流量比 2025 年下降 11%，其中商业街下降 15.5%，零售园区下降 10.8%。</div>
+    <div class="card-judge"><strong>核心研判：</strong>节礼日客流走弱，反映英国节日季线下零售热度偏弱，但天气和线上消费分流也是影响因素。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>MRI 的午间初步数据显示，截至周六中午，英国各类零售场所客流量仅比去年低 0.2%；购物中心午间曾同比增长 6%，之后转为同比下降 2%。</li><li>MRI 称，数据显示节礼日比去年更为平淡，但天气不稳定可能产生影响，圣诞后消费期尚未结束。</li><li>报道称，巴克莱委托的一项调查发现，超过三分之一的英国成年人计划购物，高于去年的 26%，但总体支出预计从去年的 36 亿英镑降至约 30 亿英镑。</li><li class="li-bg"><span class="k-sub">背景：</span>报道称，Aldi、John Lewis、玛莎和 Next 等部分大型零售商今年节礼日关闭了大部分实体门店；黑色星期五促销也使冬季折扣期提前。</li><li class="li-bg"><span class="k-sub">背景：</span>该报道页面标注的更新时间为北京时间 12 月 27 日 02:08，晚于文中引用的格林尼治时间 17:00 统计时点。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>曼彻斯特城市大学商学院学者表示，节礼日购物已不如从前，部分原因是经济不确定性使消费者在支出上更加谨慎。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对消费观察：客流量下降并不等同于销售额下降，线上消费占比上升可能分流线下客流。</li><li>数据边界：客流数据为 MRI Software 发布的当日统计，报道未给出客流的绝对基数。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>英国圣诞后至新年前的零售客流和销售数据；英国官方零售销售统计。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 行业机构数据</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">英国广播公司新闻（BBC News） · 英国公共广播新闻机构（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Boxing Day sales footfall down 11% year on year”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 02:08（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.bbc.co.uk/news/articles/cvy00939y8ydo" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.bbc.co.uk/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">articles/</span><wbr><span class="u-tok">cvy00939y8ydo</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">媒体转述行业机构数据，已核对客流同比降幅、分业态降幅和午间初步数据；支出预期来自巴克莱委托的调查；原文未披露客流绝对基数。 MRI Software 原始数据页面未直接取得，依据以 BBC 报道转述为限。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">三、重点行业趋势</h2><details id="item-03" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">03</span><span class="tag lv-low">行业动态</span><span class="card-cred">企业自述；媒体报道</span></div>
+    <h3 class="card-title">Coinbase 称存款漏洞致公司资金被盗，链上估计约 8600 万美元</h3>
+    <div class="card-brief">The Block 12 月 27 日报道，Coinbase 首席安全官表示，攻击者利用该交易所处理存款环节的漏洞，在圣诞日早晨盗走“少量公司现金”，客户资金未受影响。The Block 对链上数据的分析确认，43 个钱包在此期间提取了约 8140 万美元 USDC 和价值约 500 万美元的 cbBTC。</div>
+    <div class="card-judge"><strong>核心研判：</strong>交易平台自身资金处理环节的漏洞造成较大金额损失，平台运营安全风险受到关注。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>Coinbase 表示漏洞已修补，正在追查相关人员；Coinbase 发言人未向 The Block 确认被盗资金的确切价值。</li><li>链上数据显示，攻击者已通过去中心化交易服务 CoW Protocol 将大部分被盗资金兑换为以太币和稳定币 DAI，此后这些资金未再移动。</li><li>报道称，估计约 8600 万美元的损失高于 Coinbase 上一季度 6170 万美元的营业利润。</li><li class="li-bg"><span class="k-sub">背景：</span>报道援引链上调查者的说法称，后来用于盗窃的两个钱包曾在 12 月 20 日和 12 月 23 日分别从 Coinbase 提取约 15 万美元和 40 万美元；Coinbase 未说明这些提取是否利用了同一漏洞。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>Coinbase 将损失描述为“少量公司现金”；链上分析给出的金额明显高于这一表述，双方口径存在差异。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对加密行业：被盗的是公司资金而非客户资产，但损失规模与公司季度营业利润相比并不小。</li><li>信息边界：约 8600 万美元为链上分析估计，Coinbase 未确认。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>Coinbase 是否披露被盗金额和事件原因；被盗资金的追回进展。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 企业自述；媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">The Block · 数字资产行业新闻媒体（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Coinbase loses $86 million, more than last quarter&#x27;s operating income, to Christmas Day hack: onchain data”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 02:11（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.theblock.co/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">business/</span><wbr><span class="u-tok">2026</span><wbr><span class="u-tok">-12</span><wbr><span class="u-tok">-26</span><wbr><span class="u-tok">-coinbase</span><wbr><span class="u-tok">-loses</span><wbr><span class="u-tok">-86</span><wbr><span class="u-tok">-million</span><wbr><span class="u-tok">-more</span><wbr><span class="u-tok">-than</span><wbr><span class="u-tok">-last</span><wbr><span class="u-tok">-quarters</span><wbr><span class="u-tok">-operating</span><wbr><span class="u-tok">-income</span><wbr><span class="u-tok">-to</span><wbr><span class="u-tok">-christmas</span><wbr><span class="u-tok">-day</span><wbr><span class="u-tok">-hack</span><wbr><span class="u-tok">-onchain</span><wbr><span class="u-tok">-data</span><wbr><span class="u-tok">-457852</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">企业自述部分为漏洞原因、损失为“少量公司现金”和客户资金未受影响；约 8600 万美元及资金流向为 The Block 的链上分析，Coinbase 未确认金额。 Coinbase 官方声明原文未直接取得，依据以 The Block 报道转述及链上分析为限。</span></div>
+</div>
+  </div>
+</details><details id="item-04" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">04</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">全国工信工作会议部署 2027 年任务，推进“人工智能+制造”</h3>
+    <div class="card-brief">工信部网站 12 月 26 日发布消息，全国工信工作会议于 12 月 25 日至 26 日在京召开，总结 2026 年工作、部署 2027 年任务。会议提出 2027 年抓好十个方面重点工作，包括推进“人工智能+制造”行动、建设超大规模智算集群等。</div>
+    <div class="card-judge"><strong>核心研判：</strong>人工智能与制造业融合、算力设施和未来产业被列入明年工信重点任务。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>会议提出，实施“人工智能+三品”专项行动，推动人工智能终端消费应用；推进“人工智能+制造”行动，打造高质量数据集和工业可信数据空间。</li><li>会议提出，开展人形机器人与具身智能、生物制造、氢能装备、原子级制造等未来产业领域创新任务“揭榜挂帅”。</li><li>会议提出，加快建设新一代通信网，积极推进 6G 创新发展，建设超大规模智算集群，制定“人工智能+平台经济健康发展”政策措施；综合整治无序非理性竞争，做好光伏、锂电池等的产能调控。</li><li class="li-bg"><span class="k-sub">背景：</span>会议指出，2026 年工业经济运行总体平稳，全年主要目标任务顺利完成，“十五五”实现良好开局。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>会议内容为工信部发布的官方消息。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对产业：明年任务同时覆盖智能制造、算力基础设施和光伏、锂电池产能调控，显示稳增长与治理无序竞争并行。</li><li>信息边界：会议部署为工作安排，具体政策文件和量化目标本期所引材料未予列出。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>“人工智能+制造”等专项行动的后续政策文件；光伏、锂电池产能调控的具体措施。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">工信部（中华人民共和国工业和信息化主管部门）（MIIT） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“全国工业和信息化工作会议在京召开”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-26 11:07（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.miit.gov.cn/</span><wbr><span class="u-tok">xwfb/</span><wbr><span class="u-tok">bldhd/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_1743ee71b5ad410f94f4322bb7f7f4eb.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对会议时间、2027 年重点任务及人工智能、算力、未来产业和产能调控相关表述；所附会议消息正文未列出具体量化目标。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">四、战略新兴产业</h2><details id="item-05" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">05</span><span class="tag lv-low">行业动态</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">国家数据局披露截至 11 月底我国日均词元调用量超 1200 万亿</h3>
+    <div class="card-brief">新华社 12 月 26 日报道，记者从国家数据局获悉，截至 2026 年 11 月底，我国日均词元调用量已超过 1200 万亿；这一数据从 2024 年初的 1000 亿增至今年 6 月的 500 万亿，近半年又增长了一倍多。</div>
+    <div class="card-judge"><strong>核心研判：</strong>词元调用量快速增长，反映人工智能服务使用规模扩大，数据要素价值释放成为明年数据工作的重点方向。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>报道称，国家数据局局长刘烈宏在 2027 年全国数据工作会议上介绍，我国词元服务新业态加快发展，围绕词元生产、流通、消费的产业生态正逐步构建。</li><li>报道称，2027 年被确定为“数智驱动 数据要素价值释放提升年”。</li><li>具体重点工作包括深化数据要素赋能人工智能创新发展，大力推进行业高质量数据集建设，并开辟词元作为数据要素价值释放新路径。</li><li class="li-bg"><span class="k-sub">背景：</span>报道称，2027 年全国数据工作会议日前在北京举行。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>调用量数据为国家数据局披露，经新华社报道。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对人工智能产业：调用量增长反映模型服务使用量上升，但调用量本身不直接等同于收入或应用效果。</li><li>数据边界：报道给出了 2024 年初和 2026 年 6 月的参照值，未披露统计口径细节。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>国家数据局后续发布的词元调用量数据；2027 年数据要素相关政策文件。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“我国日均词元调用量超1200万亿”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-26 15:38（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/fortune/20261226/75139023109544d88fe5840d95ec5b92/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">fortune/</span><wbr><span class="u-tok">20261226/</span><wbr><span class="u-tok">75139023109544d88fe5840d95ec5b92/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">新华社报道已核对调用量数值、参照时点和 2027 年数据工作定位；统计口径细节原文未披露。</span></div>
+</div>
+  </div>
+</details><details id="item-06" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">06</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">媒体报道</span></div>
+    <h3 class="card-title">韩国总统李在明称韩国已启动自主建造核动力潜艇的程序</h3>
+    <div class="card-brief">韩联社 12 月 26 日报道，韩国总统李在明当天表示，韩国已开始自主建造核动力潜艇的程序。李在明在 X 上写道，韩国可以用自主技术建造核动力潜艇，目前正为此筹措预算并开始详细设计。</div>
+    <div class="card-judge"><strong>核心研判：</strong>核动力潜艇项目进入预算和详细设计阶段，韩国造船与核能相关产业的长期订单预期受到关注。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>报道称，李在明的表态是在跨部门政府工作组本周早些时候举行第三次会议、审议项目进展之后作出的，项目定于明年正式启动。</li><li>李在明还表示，韩国正在讨论进口核燃料的程序，因为需要从美国获得浓缩铀。</li><li>报道称，首尔于 5 月公布该项目，目标是自主开发和建造核动力、常规武装的攻击潜艇，首艘计划在 2030 年代中期下水，并在 2030 年代后期之后服役。</li><li class="li-bg"><span class="k-sub">背景：</span>报道称，美国在 2025 年底批准韩国建造核动力攻击潜艇的计划，但谈判自 6 月以来因外交摩擦陷入停滞。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>李在明表示，国防依赖他国无异于将国家生存依托于该国。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对产业：项目涉及造船、核动力和相关配套产业，但目前处于设计和预算阶段，距离建造仍有较长时间。</li><li>信息边界：项目进展来自韩国总统本人表述和韩联社报道。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>韩国核动力潜艇项目预算和详细设计进展；韩美关于核燃料供应的磋商进展。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">韩联社（Yonhap News Agency） · 韩国国家通讯社（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Lee says S. Korea began process to build nuclear-powered submarines”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-26 13:42（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://en.yna.co.kr/view/AEN20261226001400315" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">en.yna.co.kr/</span><wbr><span class="u-tok">view/</span><wbr><span class="u-tok">AEN20261226001400315</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">权威通讯社转述韩国总统本人表述，已核对项目启动程序、预算和详细设计进展及时间表；与美国的核燃料安排仍在讨论中。</span></div>
+</div>
+  </div>
+</details></section><section id="nodes" class="nodes-sec">
+  <div class="sec-bar"><h2>未来 7 天关键节点</h2></div>
+  <ul class="nodes-list"><li class="node-item">
+  <div class="node-when">12 月 27 日 09:30</div>
+  <div class="node-main">
+    <div class="node-what">国家统计局公布规模以上工业企业效益月度报告 <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China, NBS） · 中国政府统计机构官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">english/</span><wbr><span class="u-tok">PressRelease/</span><wbr><span class="u-tok">ReleaseCalendar/</span><wbr><span class="u-tok">202512/</span><wbr><span class="u-tok">t20251226</span><wbr><span class="u-tok">_1962154.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">12 月 31 日 09:30</div>
+  <div class="node-main">
+    <div class="node-what">国家统计局公布 12 月采购经理指数（PMI） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China, NBS） · 中国政府统计机构官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">english/</span><wbr><span class="u-tok">PressRelease/</span><wbr><span class="u-tok">ReleaseCalendar/</span><wbr><span class="u-tok">202512/</span><wbr><span class="u-tok">t20251226</span><wbr><span class="u-tok">_1962154.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 1 日</div>
+  <div class="node-main">
+    <div class="node-what">纽约证券交易所元旦休市（按美东时间 1 月 1 日） <span class="node-st">（北京时间 · 既定日程）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">纽约证券交易所（NYSE）（New York Stock Exchange） · 证券交易所官方交易日历</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.nyse.com/</span><wbr><span class="u-tok">markets/</span><wbr><span class="u-tok">hours</span><wbr><span class="u-tok">-calendars</span></a></span></div>
+  </div>
+</li></ul>
+  
+</section><footer>内容根据公开原始信息整理，经多模型交叉审核，可能有误或过时，仅供参考，不构成投资建议，请以原始出处为准。文中原文网址均为完整连续字符，排版换行处不含空格，可点击直达或复制链接地址，也可凭发布主体与原文标题自行检索核实。</footer></div><script>
+(function(){
+  var fs=document.getElementById('fsBtn');
+  if(fs){fs.addEventListener('click',function(){var on=document.body.classList.toggle('large');fs.setAttribute('aria-pressed',on?'true':'false');fs.textContent=on?'A+ / A':'A / A+';});}
+  var exp=document.getElementById('expBtn');
+  if(exp){exp.addEventListener('click',function(){var ds=document.querySelectorAll('details.web-card');var anyClosed=Array.from(ds).some(function(d){return !d.open;});ds.forEach(function(d){d.open=anyClosed;});exp.textContent=anyClosed?'全部收起':'全部展开';});}
+  var pr=document.getElementById('prBtn');
+  if(pr){pr.addEventListener('click',function(){window.print();});}
+  document.querySelectorAll('a.toc-item').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&el.tagName==='DETAILS'){el.open=true;}});});
+  var opened=[];
+  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.web-card').forEach(function(x){if(!x.open){opened.push(x);x.open=true;}});});
+  window.addEventListener('afterprint',function(){opened.forEach(function(x){x.open=false;});opened=[];});
+})();
+</script></body></html>
