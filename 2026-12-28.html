@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日研判｜AI·宏观·产业动态｜2026 年 12 月 28 日</title><style>
+:root {
+  --navy: #18304B; --red: #8C1D18; --ink: #1E201E; --sub: #555555;
+  --line: #CCCCCC; --line-soft: #E3DFD7; --paper: #F7F4EE; --sheet: #FFFEFA; --tint: #F4F1EB; --fs: 16.5px;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: var(--fs); line-height: 1.65; font-variant-numeric: tabular-nums;
+}
+body.large { --fs: 18.5px; }
+.sheet {
+  max-width: 780px; margin: 0 auto;
+  background: var(--sheet);
+  padding: 20px 22px 40px;
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+}
+h1, h2, h3, .mast-title, .ov-judge, .toc-title, .card-title {
+  font-family: "Noto Serif CJK SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+}
+a { color: var(--navy); text-decoration: none; }
+.web-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--line-soft); padding: 6px 0 10px; margin-bottom: 14px; font-size: 14px;
+}
+.web-tools .web-sw { margin-left: auto; display: flex; gap: 6px; }
+.web-tools button {
+  font: inherit; font-size: 13.5px; color: var(--navy); background: transparent;
+  border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; border-radius: 2px;
+}
+.web-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.mast { border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 10px; }
+.mast-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mast-title { font-size: 24px; line-height: 1.2; color: var(--navy); font-weight: 700; letter-spacing: .06em; margin: 0; }
+.mast-date { font-size: 14px; color: var(--navy); font-weight: 600; }
+.mast-sub { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--sub); font-size: 12.5px; margin-top: 3px; }
+.ov-box { margin-bottom: 12px; }
+.ov-lbl { font-size: 12px; color: var(--red); font-weight: 700; letter-spacing: .1em; margin: 6px 0 3px; }
+.ov-judge {
+  margin: 0; padding: 7px 11px; border-left: 3px solid var(--navy);
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--ink);
+  background: var(--tint);
+}
+.inline-jump {
+  font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-left: 6px; white-space: nowrap; border-bottom: 0.75px dotted var(--navy);
+}
+.ov-grid { display: block; margin-top: 4px; }
+.ov-chg { margin: 2px 0 4px; padding-left: 1.35em; font-size: 13.5px; line-height: 1.5; }
+.ov-chg li { margin: 2px 0; }
+.ov-unc { margin: 0; padding: 4px 10px; border-left: 2.5px solid var(--red); font-size: 13.5px; line-height: 1.48; }
+.toc-sec { margin-top: 10px; }
+.toc-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1.5px solid var(--navy); border-bottom: 0.75px solid var(--navy);
+  padding: 4px 0; margin-bottom: 6px;
+  font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; color: var(--navy);
+}
+.toc-hint { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 400; color: var(--sub); }
+.toc-group { margin-bottom: 6px; }
+.toc-ghead { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: .06em; padding: 3px 0 2px; border-bottom: 0.5px solid var(--line); margin-bottom: 2px; }
+.toc-item { display: block; padding: 4px 0; border-bottom: 0.5px solid #EAEAEA; color: var(--ink); }
+.toc-item:last-child { border-bottom: 0; }
+.toc-is-lead { border-left: 2px solid var(--navy); padding-left: 6px; }
+.toc-main { display: flex; align-items: baseline; gap: 6px; }
+.toc-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14px; flex-shrink: 0; width: 20px; }
+.toc-title { font-weight: 700; font-size: 14.5px; line-height: 1.35; color: var(--ink); flex: 1; min-width: 0; }
+.toc-pg { flex-shrink: 0; width: 28px; text-align: right; font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.toc-sub { padding-left: 26px; font-size: 11.5px; color: var(--sub); line-height: 1.35; margin-top: 1px; }
+.toc-lead-mark { color: var(--navy); font-weight: 700; }
+.tag { display: inline-block; font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; line-height: 1.25; padding: 1px 5px; border-radius: 1.5px; font-weight: 700; flex-shrink: 0; vertical-align: baseline; }
+.lv-high { background: var(--red); color: #fff; border: 0.75px solid var(--red); }
+.lv-mid { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); }
+.lv-low { background: transparent; color: var(--sub); border: 0; padding-left: 0; font-weight: 600; }
+.tag-lead { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); font-weight: 700; }
+.sec-bar { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; margin: 16px 0 8px; }
+.sec-bar h2 { font-size: 17px; color: var(--navy); margin: 0; font-weight: 700; letter-spacing: .04em; }
+.back-toc { font-size: 11px; color: var(--sub); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.lead-box { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lead-title { font-size: 16px; color: var(--ink); margin: 4px 0 6px; line-height: 1.4; }
+.lead-body p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+.lead-k { color: var(--navy); margin-right: 6px; }
+.lead-refs { margin-top: 6px; font-size: 12.5px; color: var(--sub); }
+.lead-refs a { color: var(--navy); font-weight: 600; border-bottom: 0.75px dotted var(--navy); }
+.blk-sec { margin-top: 12px; }
+.blk-title { font-size: 15px; color: var(--navy); margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--navy); font-weight: 700; letter-spacing: .04em; break-after: avoid; page-break-after: avoid; }
+.card { padding: 8px 0 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.card-top { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.card-meta { display: flex; align-items: baseline; gap: 7px; font-size: 12px; color: var(--sub); margin-bottom: 2px; }
+.card-meta .back-toc { margin-left: auto; }
+.card-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14.5px; }
+.card-cred { color: var(--sub); }
+.card-title { font-size: 17px; line-height: 1.38; color: var(--ink); margin: 2px 0 4px; font-weight: 700; }
+.card-brief { font-size: 14.5px; color: #333; margin: 3px 0 4px; }
+.card-judge { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0 6px; padding: 4px 9px; border-left: 2.5px solid var(--navy); }
+.sub-lbl { font-size: 11.5px; font-weight: 700; color: var(--navy); letter-spacing: .08em; margin: 6px 0 2px; break-after: avoid; page-break-after: avoid; }
+.card-facts { break-before: avoid; page-break-before: avoid; }
+.card-facts ul, .card-ana ul { margin: 2px 0 4px; padding-left: 1.3em; font-size: 13.5px; line-height: 1.52; }
+.card-facts li, .card-ana li { margin: 2.5px 0; }
+.li-bg, .li-vw { color: #333333; }
+.k-sub { color: var(--sub); font-weight: 600; }
+.card-ana { border-left: 2px solid var(--navy); padding-left: 9px; margin: 6px 0; }
+.card-watch { font-size: 13px; color: #333; margin-top: 3px; line-height: 1.48; }
+.k-watch { color: var(--navy); font-weight: 700; }
+.verify-box { margin-top: 7px; padding: 6px 0 2px 9px; border-top: 0.75px solid var(--line); border-left: 2px solid #999999; font-size: 11.5px; line-height: 1.45; color: var(--sub); break-inside: avoid; page-break-inside: avoid; }
+.v-head { font-weight: 700; color: var(--navy); font-size: 11.5px; margin-bottom: 3px; letter-spacing: .04em; }
+.v-cred { font-weight: 400; color: var(--sub); }
+.v-src { margin-bottom: 4px; }
+.v-src:last-of-type { margin-bottom: 2px; }
+.v-row, .v-note { display: flex; align-items: baseline; gap: 8px; margin: 1.5px 0; }
+.v-k { flex-shrink: 0; width: 58px; white-space: nowrap; color: #666666; font-weight: 600; }
+.v-v { flex: 1; min-width: 0; color: #2B2B2B; }
+.v-orig { font-style: normal; color: #1E201E; }
+.v-badge { display: inline-block; font-size: 10px; color: var(--sub); border: 0.5px solid #BBBBBB; padding: 0 4px; border-radius: 1.5px; margin-left: 4px; }
+.u-tok { white-space: nowrap; }
+.source-url {
+  display: inline; font-family: "DejaVu Sans Mono", "Liberation Mono", "Noto Sans Mono", monospace;
+  font-size: 11px; line-height: 1.38; color: var(--navy);
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; font-variant-ligatures: none;
+  border-bottom: 0.6px dotted var(--navy); text-decoration: none;
+}
+details.web-card summary { cursor: pointer; list-style: none; }
+details.web-card summary::-webkit-details-marker { display: none; }
+details.web-card summary::after { content: "展开详文与信源核验 ＋"; display: block; color: var(--navy); font-size: 13px; margin-top: 4px; }
+details.web-card[open] summary::after { content: "收起 －"; }
+.web-body { margin-top: 6px; }
+.nodes-sec { margin-top: 14px; break-inside: avoid; page-break-inside: avoid; }
+.nodes-list { list-style: none; padding: 0; margin: 4px 0; }
+.node-item { display: flex; gap: 12px; padding: 6px 0; border-bottom: 0.75px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+.node-when { flex-shrink: 0; width: 112px; white-space: nowrap; color: var(--navy); font-weight: 700; font-size: 13px; }
+.node-main { flex: 1; min-width: 0; font-size: 13px; line-height: 1.48; }
+.node-what { color: var(--ink); font-weight: 600; }
+.node-st { font-weight: 400; color: var(--sub); font-size: 11.5px; }
+.node-meta { font-size: 11.5px; color: var(--sub); margin-top: 1.5px; }
+.wk-list { padding-left: 1.3em; margin: 6px 0; font-size: 13px; }
+.after-cut { margin-top: 8px; padding: 5px 9px; border-left: 2px solid var(--line); font-size: 12px; color: var(--sub); }
+footer { margin-top: 14px; padding-top: 7px; border-top: 0.75px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--sub); }
+@page {
+  size: A4 portrait;
+  margin: 13mm 15mm 14mm 15mm;
+  @bottom-left { content: "每日研判 · 2026-12-28"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+  @bottom-right { content: "第 " counter(page) " / " counter(pages) " 页"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+@media print {
+  body { background: #fff; font-size: 10pt; line-height: 1.5; }
+  .sheet { max-width: none; border: 0; padding: 0; }
+  .web-tools, details.web-card summary::after { display: none !important; }
+  .page-one { break-after: page; page-break-after: always; }
+  .mast { padding-bottom: 4px; margin-bottom: 7px; }
+  .mast-title { font-size: 20pt; }
+  .mast-date { font-size: 10.5pt; }
+  .mast-sub { font-size: 8.5pt; }
+  .ov-box { margin-bottom: 8px; }
+  .ov-lbl { font-size: 8.5pt; margin: 4px 0 2px; }
+  .ov-judge { font-size: 11.5pt; line-height: 1.45; padding: 5px 9px; }
+  .inline-jump { font-size: 8.5pt; }
+  .ov-chg { font-size: 9.5pt; line-height: 1.45; }
+  .ov-unc { font-size: 9.5pt; line-height: 1.42; padding: 3px 8px; }
+  .toc-sec { margin-top: 7px; }
+  .toc-head { font-size: 11pt; padding: 3px 0; margin-bottom: 4px; }
+  .toc-hint { font-size: 8pt; }
+  .toc-group { margin-bottom: 4px; }
+  .toc-ghead { font-size: 8.8pt; padding: 2px 0 1px; }
+  .toc-item { padding: 3.2px 0; }
+  .toc-no { font-size: 10pt; width: 17px; }
+  .toc-title { font-size: 10.8pt; line-height: 1.3; }
+  .toc-pg { font-size: 9pt; width: 24px; }
+  .toc-sub { padding-left: 23px; font-size: 8.2pt; }
+  .tag { font-size: 7.5pt; padding: 0.5px 4px; }
+  .sec-bar { margin: 0 0 6px; }
+  .sec-bar h2 { font-size: 13pt; }
+  .lead-box { margin-bottom: 10px; padding-bottom: 7px; }
+  .lead-title { font-size: 12pt; margin: 3px 0 4px; }
+  .lead-body p { font-size: 9.8pt; line-height: 1.5; margin: 3px 0; }
+  .lead-refs { font-size: 9pt; margin-top: 4px; }
+  .blk-sec { margin-top: 8px; }
+  .blk-title { font-size: 11.5pt; margin: 8px 0 4px; }
+  .card { padding: 4.5px 0 7px; margin-bottom: 3px; orphans: 2; widows: 2; }
+  .card-meta { font-size: 8.4pt; }
+  .card-no { font-size: 10.5pt; }
+  .card-title { font-size: 12.2pt; line-height: 1.32; margin: 1px 0 2.5px; }
+  .card-judge { font-size: 9.5pt; line-height: 1.42; padding: 2.5px 8px; margin: 2.5px 0 3.5px; }
+  .sub-lbl { font-size: 8.3pt; margin: 3.5px 0 1px; }
+  .card-facts ul, .card-ana ul { font-size: 9.3pt; line-height: 1.43; margin: 1px 0 2.5px; }
+  .card-facts li, .card-ana li { margin: 1px 0; }
+  .card-ana { margin: 3.5px 0 4px; padding-left: 8px; }
+  .card-watch { font-size: 9pt; }
+  .verify-box { margin-top: 4px; padding: 3.5px 0 1px 8px; font-size: 8.2pt; line-height: 1.38; }
+  .v-head { font-size: 8.3pt; margin-bottom: 1.5px; }
+  .v-k { width: 48px; white-space: nowrap; }
+  .v-badge { font-size: 7pt; }
+  .source-url { font-size: 8.2pt; line-height: 1.32; }
+  .nodes-sec { margin-top: 8px; }
+  .node-item { padding: 4px 0; }
+  .node-when { width: 106px; white-space: nowrap; font-size: 9.2pt; }
+  .node-main { font-size: 9.2pt; }
+  .node-st, .node-meta { font-size: 8.2pt; }
+  .after-cut { font-size: 8.5pt; padding: 4px 8px; }
+  footer { font-size: 8pt; margin-top: 10px; padding-top: 5px; }
+}
+</style></head>
+<body><div class="sheet"><div class="web-tools">
+  <a href="#toc">总览目录</a>
+  <a href="#lead">今日主线</a>
+  <a href="#nodes">未来7天</a>
+  <div class="web-sw">
+    <button type="button" id="expBtn">全部展开</button>
+    <button type="button" id="fsBtn" aria-pressed="false">A / A+</button>
+    <button type="button" id="prBtn">打印版</button>
+  </div>
+</div><section id="toc" class="page-one">
+  <header class="mast">
+    <div class="mast-top"><h1 class="mast-title">每日研判</h1><span class="mast-date">2026 年 12 月 28 日</span></div>
+    <div class="mast-sub"><span>AI · 宏观 · 产业动态</span><span>覆盖：北京时间 2026 年 12 月 27 日 03:33 至 12 月 28 日 03:33</span><span>截点：北京时间 2026-12-28 03:50</span><span>精选 7 条</span></div>
+  </header>
+  <div class="ov-box">
+    <div class="ov-lbl">今日总判断</div>
+    <p class="ov-judge">周日窗口下，SK 海力士量产 HBM4E、中方对美两起贸易壁垒调查收官、中国工业利润增 14.8%，欧美电信安全与零售收缩并现。</p>
+    <div class="ov-grid">
+      <div class="ov-col"><div class="ov-lbl">较昨日实质变化</div><ol class="ov-chg"><li>SK 海力士称提前量产 8 层 32GB HBM4E，面向新一代人工智能加速器。</li><li>商务部称对美两起贸易壁垒调查如期完成并得出结论；国家统计局公布 1—11 月规上工业利润增 14.8%。</li><li>英国沃达丰证实遭网络攻击；巴黎百年百货 BHV 玛黑旗舰店永久关闭。</li></ol></div>
+      <div class="ov-col ov-col-unc"><div class="ov-lbl">最大不确定性</div><p class="ov-unc">商务部对美调查结论的公布时点与内容，及沃达丰网络攻击后续监管审查结果尚待披露。</p></div>
+    </div>
+  </div>
+  <div class="toc-sec">
+    <div class="toc-head">
+      <span>本期全部标题速览</span>
+      <span class="toc-hint">按四大板块顺序编号 · 点击标题跳转详文</span>
+    </div>
+    <div class="toc-group"><div class="toc-ghead">一、AI 前沿</div><a class="toc-item" href="#item-01">
+  <div class="toc-main"><span class="toc-no">01</span><span class="tag lv-high">重点</span><span class="toc-title">SK海力士提前量产8层32GB HBM4E，面向新一代AI加速器</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">韩联社 · 英文通讯社 · 已证实</div>
+</a></div><div class="toc-group"><div class="toc-ghead">二、全球宏观经济</div><a class="toc-item" href="#item-02">
+  <div class="toc-main"><span class="toc-no">02</span><span class="tag lv-high">重点</span><span class="toc-title">商务部：对美两起贸易壁垒调查已如期完成，最终结论将适时公布</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">商务部 · 中文一手 · 已证实</div>
+</a><a class="toc-item" href="#item-03">
+  <div class="toc-main"><span class="toc-no">03</span><span class="tag lv-high">重点</span><span class="toc-title">国家统计局：1—11 月全国规上工业企业利润同比增长 14.8%</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">国家统计局 · 中文一手 · 已证实</div>
+</a></div><div class="toc-group"><div class="toc-ghead">三、重点行业趋势</div><a class="toc-item" href="#item-04">
+  <div class="toc-main"><span class="toc-no">04</span><span class="tag lv-high">重点</span><span class="toc-title">英国沃达丰证实遭网络攻击，不足 2.5 万名客户信息受影响</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">英国卫报 · 原发来源 · 已证实</div>
+</a><a class="toc-item" href="#item-05">
+  <div class="toc-main"><span class="toc-no">05</span><span class="toc-title">巴黎百年百货 BHV 玛黑旗舰店及郊区门店 12 月 27 日永久关闭</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">BBC · 原发来源 · 已证实</div>
+</a><a class="toc-item" href="#item-06">
+  <div class="toc-main"><span class="toc-no">06</span><span class="toc-title">全国铁路 12 月 28 日起实行新列车运行图并启用动车组新车次编码</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 已证实</div>
+</a></div><div class="toc-group"><div class="toc-ghead">四、战略新兴产业</div><a class="toc-item" href="#item-07">
+  <div class="toc-main"><span class="toc-no">07</span><span class="toc-title">我国海上使用捷龙三号成功发射吉利星座 07 组卫星</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 已证实</div>
+</a></div>
+  </div>
+</section><section class="blk-sec"><h2 class="blk-title">一、AI 前沿</h2><details id="item-01" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">01</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">SK海力士提前量产8层32GB HBM4E，面向新一代AI加速器</h3>
+    <div class="card-brief">韩联社 12 月 27 日报道，韩国芯片制造商 SK 海力士宣布已开始量产新一代高带宽存储芯片 HBM4E。报道称，该 8 层 32GB 产品为业内首款进入量产的同类芯片，据公司披露其单引脚传输速率至少达 16Gbps、能效较前代 HBM4 提升至少 20%。</div>
+    <div class="card-judge"><strong>核心研判：</strong>围绕新一代人工智能算力加速器的存储规格竞争提速，SK 海力士提前量产意在抢占全球客户资格认证与系统优化窗口。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>韩联社援引 SK 海力士 12 月 27 日发布的消息称，公司已启动新一代高带宽存储（HBM）芯片 HBM4E 的量产。</li><li>报道称，此次量产的 8 层 HBM4E 芯片为半导体行业首款进入量产的同类产品，容量为 32GB；据披露其单引脚数据传输速率至少为 16Gbps，能效较前代产品 HBM4 提升至少 20%。</li><li>SK 海力士表示，提前启动量产有助于加快与全球客户的产品资格认证并保障及时供货。</li><li class="li-bg"><span class="k-sub">背景：</span>高带宽存储（HBM）是人工智能算力芯片的核心配套组件；韩联社指出，SK 海力士与韩国竞争对手三星电子围绕下一代 HBM 市场主导权的竞争正持续升温。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>SK 海力士人工智能基础设施业务负责人 Justin Kim 表示，提前启动量产使公司能够向多家全球客户供应量产级产品用于认证，并加速面向客户需求的系统级优化。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对人工智能硬件供应链：8 层 32GB HBM4E 率先进入量产，有助于应对新一代人工智能加速器在带宽与功耗上的瓶颈，并抢先推进下游系统架构适配。</li><li>对存储行业竞争：抢先进入量产阶段可增强客户导入先发优势，但实际良率、产能爬坡节奏及最终客户订单规模仍有待后续公开财报验证。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>全球主要人工智能加速器厂商对 SK 海力士 8 层 32GB HBM4E 的认证进度与导入时点；三星电子等竞争对手在 HBM4E 量产时间表上的后续披露。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">韩联社（Yonhap News Agency） · 韩国国家通讯社（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“SK hynix begins mass production of HBM4E”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 08:56（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://en.yna.co.kr/view/AEN20261227000500320" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">en.yna.co.kr/</span><wbr><span class="u-tok">view/</span><wbr><span class="u-tok">AEN20261227000500320</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">英文通讯社原文已核对：8 层 32GB 规格、单引脚至少 16Gbps 速率、较 HBM4 能效提升至少 20%、“行业首款进入量产”表述及高管引语；具体晶圆产能、良率及客户名单原文未披露。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">二、全球宏观经济</h2><details id="item-02" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">02</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">商务部：对美两起贸易壁垒调查已如期完成，最终结论将适时公布</h3>
+    <div class="card-brief">商务部新闻发言人 12 月 27 日答记者问表示，针对美相关对华两起 301 调查，中方于今年 3 月 27 日对等发起的对美“破坏全球产供链”和“阻碍绿色产品贸易”两起贸易壁垒调查已如期完成，商务部已依法得出最终调查结论，将适时公布。</div>
+    <div class="card-judge"><strong>核心研判：</strong>两案按法定延期节点完成程序并采取“适时公布”方式，保留了对外公布的节奏弹性，具体结论与后续动向仍待观察。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>商务部称，依据《中华人民共和国对外贸易法》和《对外贸易壁垒调查规则》有关规定，针对美相关对华两起 301 调查，商务部于今年 3 月 27 日宣布对等发起两起贸易壁垒调查，并于 9 月 27 日延期 3 个月至 12 月 27 日。</li><li>商务部表示，立案后依照有关法律规定公平、公正、公开地开展调查；截至目前，两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。</li><li class="li-bg"><span class="k-sub">背景：</span>两起调查分别指向美国“破坏全球产供链”和“阻碍绿色产品贸易”，原定调查期满后于 9 月 27 日获延期 3 个月至 12 月 27 日。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>商务部仅说明已完成调查并依法得出最终结论、将适时公布，未在答记者问中披露具体结论内容或配套措施。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对中美经贸关系：两案按法定延期节点完成调查程序并形成最终结论，同时未在当日同步公布全文，显示中方在保持法律程序完备的同时保留了公布节奏弹性。</li><li>信息边界：最终结论是否认定构成贸易壁垒以及是否伴随后续措施，官方通稿均未说明，不宜提前外推。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>商务部公布两起贸易壁垒调查最终结论的具体时点与全文内容；中美双方围绕 301 调查及产供链、绿色贸易议题的后续表态。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国商务部（MOFCOM） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 16:59（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.mofcom.gov.cn/</span><wbr><span class="u-tok">syxwfb/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_fbaaf51cf0b84caa83dee6e48b2c063b.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对：两案立案日期（3 月 27 日）、延期至 12 月 27 日、已如期完成并依法得出最终结论及“将适时公布”表述；具体结论内容原文未披露。</span></div>
+</div>
+  </div>
+</details><details id="item-03" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">03</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">国家统计局：1—11 月全国规上工业企业利润同比增长 14.8%</h3>
+    <div class="card-brief">国家统计局 12 月 27 日公布，2026 年 1—11 月份，全国规模以上工业企业实现利润总额 74548.5 亿元，按可比口径同比增长 14.8%；实现营业收入 131.27 万亿元，同比增长 6.6%，营业收入利润率为 5.68%，同比提高 0.41 个百分点。</div>
+    <div class="card-judge"><strong>核心研判：</strong>工业盈利整体保持较快增长，但电子、有色等高增板块与汽车、建材等承压板块分化显著。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>1—11 月份，全国规上工业企业利润总额 74548.5 亿元，同比增长 14.8%（按可比口径计算）；其中采矿业利润 10981.2 亿元、增长 38.3%，制造业 56885.4 亿元、增长 16.4%，电力、热力、燃气及水生产和供应业 6682.0 亿元、下降 17.6%。</li><li>分经济类型看，国有控股企业利润 22676.9 亿元、增长 12.1%；股份制企业 57958.6 亿元、增长 19.6%；外商及港澳台投资企业 16289.6 亿元、增长 0.6%；私营企业 19825.7 亿元、增长 8.8%。</li><li>分行业看，计算机、通信和其他电子设备制造业利润同比增长 1.0 倍，有色金属冶炼和压延加工业增长 62.4%，煤炭开采和洗选业增长 61.0%，化学原料和化学制品制造业增长 47.2%；汽车制造业下降 28.5%，非金属矿物制品业下降 44.5%，黑色金属冶炼和压延加工业下降 25.4%（以上增速均按可比口径计算，原文未披露去年同期分行业利润绝对基数）。</li><li>1—11 月份，规上工业企业每百元营业收入中的成本为 85.08 元、同比减少 0.36 元，每百元营业收入中的费用为 8.33 元、同比减少 0.16 元；11 月末资产负债率为 58.6%、同比上升 0.3 个百分点，应收账款 30.86 万亿元（增长 9.1%），产成品存货 7.71 万亿元（增长 13.0%）。</li><li class="li-bg"><span class="k-sub">背景：</span>国家统计局数据涵盖年主营业务收入 2000 万元及以上的工业法人单位，利润同比增速按可比口径计算。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>国家统计局当期数据通稿仅列示客观统计指标，未附带政策倾向表述。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对宏观与结构分化：工业企业整体营收利润率同比提高，且每百元营业收入中的成本与费用同比双降，反映总量盈利边际改善；但高技术电子与上游资源品高增、汽车与建材深度承压的行业分化依然突出。</li><li>对企业资产负债表：应收账款同比增 9.1%、产成品存货同比增 13.0%，均高于 6.6% 的营业收入增速，后续需观察回款与去库节奏。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>12 月 31 日国家统计局将公布的 12 月采购经理指数（PMI）对制造业景气度的交叉印证；汽车制造与非金属矿物制品业在年末的盈利边际变化。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China） · 中国国务院直属机构 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2026年1—11月份全国规模以上工业企业利润增长14.8%”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 09:30（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">sj/</span><wbr><span class="u-tok">zxfbhjd/</span><wbr><span class="u-tok">202612/</span><wbr><span class="u-tok">t20261227</span><wbr><span class="u-tok">_1966160.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对：利润总额、分门类与分经济类型增速、重点行业同比增降幅、营收利润率、每百元营收成本与费用（85.08 元/-0.36 元、8.33 元/-0.16 元）及资产负债/应收/存货数据；原文未披露去年同期分行业利润绝对基数及单月明细。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">三、重点行业趋势</h2><details id="item-04" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">04</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">英国沃达丰证实遭网络攻击，不足 2.5 万名客户信息受影响</h3>
+    <div class="card-brief">英国《卫报》12 月 27 日报道，英国最大移动网络运营商沃达丰证实，12 月 22 日发生的一起网络攻击触及其“有限部分”数字环境，导致不足 2.5 万名客户的“有限信息”遭未经授权访问。公司称已立即下线受影响系统并通知监管机构，通信服务未受干扰。</div>
+    <div class="card-judge"><strong>核心研判：</strong>英国大型商业机构年末遭遇多起网络攻击，大型电信运营商客户数据防护持续承压。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>沃达丰 12 月 27 日声明称，公司发现对其数字环境有限部分的未经授权访问后，已立即将受影响系统下线，并确认一名未经授权的第三方访问了部分客户的有限信息。</li><li>沃达丰表示，受影响客户数量不足 2.5 万名（其英国客户总数约 3000 万），已逐一直接联系受影响客户说明涉及的具体信息类型及防护步骤，且事件未影响通信服务。</li><li>《卫报》援引英国信息专员办公室（ICO）12 月 18 日披露数据称，2026 年前 9 个月英国报告的涉及个人信息的黑客攻击达 3270 起，已接近 2025 年全年总数；报道另称该机构 12 月中旬披露英国目前每周遭遇逾 100 起影响个人信息的网络攻击（原文未说明两项口径的统计区间差异）。</li><li class="li-bg"><span class="k-sub">背景：</span>报道称，今年早些时候沃达丰以 43 亿英镑从香港长江和记实业手中收购全部股权，完全控股英国最大移动运营商 VodafoneThree（服务约 2800 万移动客户和 190 万固网宽带客户）。</li><li class="li-bg"><span class="k-sub">背景：</span>《卫报》列举称，近期英国多家大型企业遭网络攻击，包括零售商塞恩斯伯里、瑞安航空、欧洲之星及多家投资平台。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>沃达丰称，事件发生后未再检测到可疑活动，已按惯例通知英国当局和监管机构。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对电信与关键基础设施行业：尽管沃达丰强调受影响客户占比不到千分之一且通信业务未中断，但大型运营商在节日期间仍被突破，凸显客户记录系统的持续暴露面。</li><li>对英国网络安全态势：英国数据监管机构统计的前 9 个月 3270 起涉及个人信息的黑客攻击记录，显示针对个人数据的网络入侵持续处于高位。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>英国信息专员办公室（ICO）对沃达丰事件的后续审查及是否启动处罚程序；攻击者身份及被窃客户信息具体类别是否进一步披露。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">卫报（The Guardian） · 英国主流原发媒体 <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Vodafone says ‘limited information about some customers’ accessed in cyber-attack”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 23:18（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.theguardian.com/</span><wbr><span class="u-tok">business/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">dec/</span><wbr><span class="u-tok">27/</span><wbr><span class="u-tok">vodafone</span><wbr><span class="u-tok">-says</span><wbr><span class="u-tok">-limited</span><wbr><span class="u-tok">-information</span><wbr><span class="u-tok">-about</span><wbr><span class="u-tok">-some</span><wbr><span class="u-tok">-customers</span><wbr><span class="u-tok">-affected</span><wbr><span class="u-tok">-by</span><wbr><span class="u-tok">-cyber</span><wbr><span class="u-tok">-attack</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">英文原发媒体原文已核对：12 月 22 日入侵日期、不足 2.5 万名客户受影响、系统下线与监管通报声明、以及 ICO 前 9 个月 3270 起及每周逾 100 起两项披露；攻击手法与具体泄露字段组合原文未披露。</span></div>
+</div>
+  </div>
+</details><details id="item-05" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">05</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">巴黎百年百货 BHV 玛黑旗舰店及郊区门店 12 月 27 日永久关闭</h3>
+    <div class="card-brief">英国广播公司（BBC）12 月 28 日凌晨（北京时间）报道，创立于 1856 年、经营达 170 年的巴黎知名百货 BHV 玛黑旗舰店（BHV Marais）及其郊区门店 BHV Parly 2 于当地时间 12 月 27 日 19 时永久关闭。运营公司于今年 11 月因无力偿债进入重整程序，且无收购方案满足条件。</div>
+    <div class="card-judge"><strong>核心研判：</strong>欧洲传统大型实体百货在现金流与转型承压下的出清仍在延续。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>BBC 报道，巴黎市中心标志性百货 BHV 玛黑旗舰店及位于勒谢奈-罗康库尔的郊区门店 BHV Parly 2 于当地时间 12 月 27 日 19 时（格林尼治时间 18 时）同步永久停业。</li><li>BHV 始创于 1856 年，1991 年由老佛爷集团收购，2023 年转售予 Société des Grands Magasins（SGM）；2026 年 6 月 SGM 将上述两家巴黎地区门店亏本出售给数名高管后，后者推出的自救计划因现金流问题失败。</li><li>因无力偿还债务，该公司于今年 11 月被巴黎法院裁定进入重整程序；原定于 12 月 18 日听证会审议的潜在收购方案均未能满足必要条件，两店遂走向永久关闭；由 SGM 运营的其他地区门店仍继续营业。</li><li class="li-bg"><span class="k-sub">背景：</span>报道提及，BHV 近年来持续面临经营困难；2025 年该百货曾因与希音（Shein）合作开设全球首家永久实体店而引发争议。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>BBC 引述法国媒体及常客采访称，这家拥有 170 年历史的老牌百货停业被当地消费者视为传统百货业态消退的象征。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对欧洲传统零售业：即便拥有核心商圈地标位置与百年品牌积淀，在多轮转手与现金流恶化后仍未能找到合规接盘方，折射传统综合百货重资产模式在欧洲市场的高压处境。</li><li>信息边界：报道未披露两家门店停业涉及的具体员工安置人数、债务总额及玛黑物业后续改造方案。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>巴黎玛黑旗舰店物业的后续处置与新租户去向；SGM 旗下继续营业的法国其他地区 BHV 门店经营状况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">英国广播公司新闻（BBC News） · 英国公共广播新闻机构（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Historic Paris BHV department store closes after 170 years”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-28 00:09（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.bbc.co.uk/news/articles/c60rrq5gnxpro" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.bbc.co.uk/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">articles/</span><wbr><span class="u-tok">c60rrq5gnxpro</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">英文原发媒体原文已核对：12 月 27 日当地 19 时永久关闭、1856 年创立及 170 年历史、2026 年 6 月出售、11 月进入重整、12 月 18 日听证无合标收购方案及 SGM 其余地区门店照常营业；债务规模与裁员人数原文未披露。</span></div>
+</div>
+  </div>
+</details><details id="item-06" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">06</span><span class="tag lv-low">行业动态</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">全国铁路 12 月 28 日起实行新列车运行图并启用动车组新车次编码</h3>
+    <div class="card-brief">新华网 12 月 27 日消息，12 月 28 日零时起，全国铁路将实行 2027 年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系，列车将于调图当日同步变为新车次。</div>
+    <div class="card-judge"><strong>核心研判：</strong>岁末年初全国铁路同步切换季度运行图与动车组车次编码体系，直接影响 2027 年一季度及春运前的运力组织与旅客购票信息衔接。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>自 2026 年 12 月 28 日零时起，全国铁路正式实行 2027 年一季度列车运行图。</li><li>本次调图同步实施第二批列车车次变更，启用新的动车组列车车次编码体系，相关列车将于调图当日同步切换为新车次。</li><li class="li-bg"><span class="k-sub">背景：</span>全国铁路定期按季度优化列车运行图以适配新线开通与客货运需求变化，本次同步推进第二批动车组车次编码体系调整。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>新华社当期图集报道仅同步调图与新车次启用事实，未列示具体新增客货列车对数及各线路细节。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对交通运输与出行服务：在元旦假期前夕完成 2027 年一季度调图与第二批车次编码切换，有助于在节前客流高峰到来前理顺动车组编号与调度体系。</li><li>信息边界：本期所引新华社报道未披露全路新增开行对数或具体线路提速幅度，相关细节以铁路部门具体车次公告为准。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>2027 年一季度新图实施后元旦假期全国铁路客流与运力兑现情况；动车组新车次编码体系全面切换后的旅客信息衔接表现。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“12月28日起全国铁路实行新列车运行图”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 19:01（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/photo/20261227/8a2e1970694e4389a65e69654d84472a/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">photo/</span><wbr><span class="u-tok">20261227/</span><wbr><span class="u-tok">8a2e1970694e4389a65e69654d84472a/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对：12 月 28 日零时起实行 2027 年一季度列车运行图、实施第二批列车车次变更及启用新动车组列车车次编码体系；全路增开车次数量等数据原文未披露。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">四、战略新兴产业</h2><details id="item-07" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">07</span><span class="tag lv-low">行业动态</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">我国海上使用捷龙三号成功发射吉利星座 07 组卫星</h3>
+    <div class="card-brief">新华社 12 月 27 日电，当日 8 时 51 分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座 07 组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。</div>
+    <div class="card-judge"><strong>核心研判：</strong>此次海上发射顺利完成，显示我国商业低轨星座组网与海上固体火箭发射任务继续推进。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>12 月 27 日 8 时 51 分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭执行发射任务。</li><li>火箭成功将吉利星座 07 组卫星送入预定轨道，发射任务取得圆满成功。</li><li class="li-bg"><span class="k-sub">背景：</span>山东海阳海域是我国重要的商业海上发射海域，捷龙三号固体运载火箭多次在此承担低轨商业星座组网发射任务。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>新华社官方快讯确认了发射时间、海域、火箭型号及任务成功，未在快讯中列出本组卫星具体颗数及在轨运行参数。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对商业航天产业链：海上机动发射叠加固体火箭履约，继续验证我国商业低轨星座海上发射组织与入轨交付能力。</li><li>信息边界：本期依据新华社官方快讯，关于本组卫星具体数量及星座商业运营收入等细节，官方快讯未予披露。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>吉利星座 07 组卫星入轨后的在轨测试与商业应用接入进展；2027 年一季度我国商业低轨星座及海上发射排期。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“我国成功发射吉利星座07组卫星”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-27 09:17（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/20261227/55e5ad87c2cb40ae98f484d677c91197/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">20261227/</span><wbr><span class="u-tok">55e5ad87c2cb40ae98f484d677c91197/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对：12 月 27 日 8 时 51 分、太原卫星发射中心、山东海阳附近海域、捷龙三号运载火箭、吉利星座 07 组卫星顺利入轨；卫星颗数及星座累计规模原文未披露。</span></div>
+</div>
+  </div>
+</details></section><section id="nodes" class="nodes-sec">
+  <div class="sec-bar"><h2>未来 7 天关键节点</h2></div>
+  <ul class="nodes-list"><li class="node-item">
+  <div class="node-when">12 月 31 日 09:30</div>
+  <div class="node-main">
+    <div class="node-what">国家统计局公布 12 月采购经理指数（PMI） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China, NBS） · 中国政府统计机构官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">english/</span><wbr><span class="u-tok">PressRelease/</span><wbr><span class="u-tok">ReleaseCalendar/</span><wbr><span class="u-tok">202512/</span><wbr><span class="u-tok">t20251226</span><wbr><span class="u-tok">_1962154.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 1 日</div>
+  <div class="node-main">
+    <div class="node-what">纽约证券交易所元旦休市（按美东时间 1 月 1 日） <span class="node-st">（北京时间 · 既定日程）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">纽约证券交易所（NYSE）（New York Stock Exchange） · 证券交易所官方交易日历</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.nyse.com/</span><wbr><span class="u-tok">markets/</span><wbr><span class="u-tok">hours</span><wbr><span class="u-tok">-calendars</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 1 日</div>
+  <div class="node-main">
+    <div class="node-what">美联储体系元旦假期闭馆（按美东时间 1 月 1 日） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国联邦储备委员会（Federal Reserve Board） · 美国中央银行官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.federalreserve.gov/aboutthefed/k8.htm" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.federalreserve.gov/</span><wbr><span class="u-tok">aboutthefed/</span><wbr><span class="u-tok">k8.htm</span></a></span></div>
+  </div>
+</li></ul>
+  
+</section><section id="weekend" class="nodes-sec"><div class="sec-bar"><h2>周末回顾</h2></div><ul class="wk-list"><li>（窗口外周末背景）工信部 12 月 26 日发布全国工信工作会议消息，部署 2027 年推进“人工智能+制造”行动、建设超大规模智算集群等重点任务。（<a class="source-url" href="https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.miit.gov.cn/</span><wbr><span class="u-tok">xwfb/</span><wbr><span class="u-tok">bldhd/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_1743ee71b5ad410f94f4322bb7f7f4eb.ht</span><wbr><span class="u-tok">ml</span></a>）</li><li>（窗口外周末背景）新华社 12 月 26 日援引国家数据局披露，截至 2026 年 11 月底我国日均词元调用量超过 1200 万亿。（<a class="source-url" href="https://www.news.cn/fortune/20261226/75139023109544d88fe5840d95ec5b92/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">fortune/</span><wbr><span class="u-tok">20261226/</span><wbr><span class="u-tok">75139023109544d88fe5840d95ec5b92/</span><wbr><span class="u-tok">c.html</span></a>）</li><li>（窗口外周末背景）据 BBC 12 月 26 日援引行业监测机构数据报道，英国节礼日零售场所客流量同比下降 11%，商业街降幅最大。（<a class="source-url" href="https://www.bbc.co.uk/news/articles/cvy00939y8ydo" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.bbc.co.uk/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">articles/</span><wbr><span class="u-tok">cvy00939y8ydo</span></a>）</li></ul></section><footer>内容根据公开原始信息整理，经多模型交叉审核，可能有误或过时，仅供参考，不构成投资建议，请以原始出处为准。文中原文网址均为完整连续字符，排版换行处不含空格，可点击直达或复制链接地址，也可凭发布主体与原文标题自行检索核实。</footer></div><script>
+(function(){
+  var fs=document.getElementById('fsBtn');
+  if(fs){fs.addEventListener('click',function(){var on=document.body.classList.toggle('large');fs.setAttribute('aria-pressed',on?'true':'false');fs.textContent=on?'A+ / A':'A / A+';});}
+  var exp=document.getElementById('expBtn');
+  if(exp){exp.addEventListener('click',function(){var ds=document.querySelectorAll('details.web-card');var anyClosed=Array.from(ds).some(function(d){return !d.open;});ds.forEach(function(d){d.open=anyClosed;});exp.textContent=anyClosed?'全部收起':'全部展开';});}
+  var pr=document.getElementById('prBtn');
+  if(pr){pr.addEventListener('click',function(){window.print();});}
+  document.querySelectorAll('a.toc-item').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&el.tagName==='DETAILS'){el.open=true;}});});
+  var opened=[];
+  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.web-card').forEach(function(x){if(!x.open){opened.push(x);x.open=true;}});});
+  window.addEventListener('afterprint',function(){opened.forEach(function(x){x.open=false;});opened=[];});
+})();
+</script></body></html>
