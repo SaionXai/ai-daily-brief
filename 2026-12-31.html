@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日研判｜AI·宏观·产业动态｜2026 年 12 月 31 日</title><style>
+:root {
+  --navy: #18304B; --red: #8C1D18; --ink: #1E201E; --sub: #555555;
+  --line: #CCCCCC; --line-soft: #E3DFD7; --paper: #F7F4EE; --sheet: #FFFEFA; --tint: #F4F1EB; --fs: 16.5px;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: var(--fs); line-height: 1.65; font-variant-numeric: tabular-nums;
+}
+body.large { --fs: 18.5px; }
+.sheet {
+  max-width: 780px; margin: 0 auto;
+  background: var(--sheet);
+  padding: 20px 22px 40px;
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+}
+h1, h2, h3, .mast-title, .ov-judge, .toc-title, .card-title {
+  font-family: "Noto Serif CJK SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+}
+a { color: var(--navy); text-decoration: none; }
+.web-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--line-soft); padding: 6px 0 10px; margin-bottom: 14px; font-size: 14px;
+}
+.web-tools .web-sw { margin-left: auto; display: flex; gap: 6px; }
+.web-tools button {
+  font: inherit; font-size: 13.5px; color: var(--navy); background: transparent;
+  border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; border-radius: 2px;
+}
+.web-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.mast { border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 10px; }
+.mast-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mast-title { font-size: 24px; line-height: 1.2; color: var(--navy); font-weight: 700; letter-spacing: .06em; margin: 0; }
+.mast-date { font-size: 14px; color: var(--navy); font-weight: 600; }
+.mast-sub { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--sub); font-size: 12.5px; margin-top: 3px; }
+.ov-box { margin-bottom: 12px; }
+.ov-lbl { font-size: 12px; color: var(--red); font-weight: 700; letter-spacing: .1em; margin: 6px 0 3px; }
+.ov-judge {
+  margin: 0; padding: 7px 11px; border-left: 3px solid var(--navy);
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--ink);
+  background: var(--tint);
+}
+.inline-jump {
+  font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-left: 6px; white-space: nowrap; border-bottom: 0.75px dotted var(--navy);
+}
+.ov-grid { display: block; margin-top: 4px; }
+.ov-chg { margin: 2px 0 4px; padding-left: 1.35em; font-size: 13.5px; line-height: 1.5; }
+.ov-chg li { margin: 2px 0; }
+.ov-unc { margin: 0; padding: 4px 10px; border-left: 2.5px solid var(--red); font-size: 13.5px; line-height: 1.48; }
+.toc-sec { margin-top: 10px; }
+.toc-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1.5px solid var(--navy); border-bottom: 0.75px solid var(--navy);
+  padding: 4px 0; margin-bottom: 6px;
+  font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; color: var(--navy);
+}
+.toc-hint { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 400; color: var(--sub); }
+.toc-group { margin-bottom: 6px; }
+.toc-ghead { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: .06em; padding: 3px 0 2px; border-bottom: 0.5px solid var(--line); margin-bottom: 2px; }
+.toc-item { display: block; padding: 4px 0; border-bottom: 0.5px solid #EAEAEA; color: var(--ink); }
+.toc-item:last-child { border-bottom: 0; }
+.toc-is-lead { border-left: 2px solid var(--navy); padding-left: 6px; }
+.toc-main { display: flex; align-items: baseline; gap: 6px; }
+.toc-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14px; flex-shrink: 0; width: 20px; }
+.toc-title { font-weight: 700; font-size: 14.5px; line-height: 1.35; color: var(--ink); flex: 1; min-width: 0; }
+.toc-pg { flex-shrink: 0; width: 28px; text-align: right; font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.toc-sub { padding-left: 26px; font-size: 11.5px; color: var(--sub); line-height: 1.35; margin-top: 1px; }
+.toc-lead-mark { color: var(--navy); font-weight: 700; }
+.tag { display: inline-block; font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; line-height: 1.25; padding: 1px 5px; border-radius: 1.5px; font-weight: 700; flex-shrink: 0; vertical-align: baseline; }
+.lv-high { background: var(--red); color: #fff; border: 0.75px solid var(--red); }
+.lv-mid { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); }
+.lv-low { background: transparent; color: var(--sub); border: 0; padding-left: 0; font-weight: 600; }
+.tag-lead { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); font-weight: 700; }
+.sec-bar { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; margin: 16px 0 8px; }
+.sec-bar h2 { font-size: 17px; color: var(--navy); margin: 0; font-weight: 700; letter-spacing: .04em; }
+.back-toc { font-size: 11px; color: var(--sub); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.lead-box { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lead-title { font-size: 16px; color: var(--ink); margin: 4px 0 6px; line-height: 1.4; }
+.lead-body p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+.lead-k { color: var(--navy); margin-right: 6px; }
+.lead-refs { margin-top: 6px; font-size: 12.5px; color: var(--sub); }
+.lead-refs a { color: var(--navy); font-weight: 600; border-bottom: 0.75px dotted var(--navy); }
+.blk-sec { margin-top: 12px; }
+.blk-title { font-size: 15px; color: var(--navy); margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--navy); font-weight: 700; letter-spacing: .04em; break-after: avoid; page-break-after: avoid; }
+.card { padding: 8px 0 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.card-top { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.card-meta { display: flex; align-items: baseline; gap: 7px; font-size: 12px; color: var(--sub); margin-bottom: 2px; }
+.card-meta .back-toc { margin-left: auto; }
+.card-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14.5px; }
+.card-cred { color: var(--sub); }
+.card-title { font-size: 17px; line-height: 1.38; color: var(--ink); margin: 2px 0 4px; font-weight: 700; }
+.card-brief { font-size: 14.5px; color: #333; margin: 3px 0 4px; }
+.card-judge { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0 6px; padding: 4px 9px; border-left: 2.5px solid var(--navy); }
+.sub-lbl { font-size: 11.5px; font-weight: 700; color: var(--navy); letter-spacing: .08em; margin: 6px 0 2px; break-after: avoid; page-break-after: avoid; }
+.card-facts { break-before: avoid; page-break-before: avoid; }
+.card-facts ul, .card-ana ul { margin: 2px 0 4px; padding-left: 1.3em; font-size: 13.5px; line-height: 1.52; }
+.card-facts li, .card-ana li { margin: 2.5px 0; }
+.li-bg, .li-vw { color: #333333; }
+.k-sub { color: var(--sub); font-weight: 600; }
+.card-ana { border-left: 2px solid var(--navy); padding-left: 9px; margin: 6px 0; }
+.card-watch { font-size: 13px; color: #333; margin-top: 3px; line-height: 1.48; }
+.k-watch { color: var(--navy); font-weight: 700; }
+.verify-box { margin-top: 7px; padding: 6px 0 2px 9px; border-top: 0.75px solid var(--line); border-left: 2px solid #999999; font-size: 11.5px; line-height: 1.45; color: var(--sub); break-inside: avoid; page-break-inside: avoid; }
+.v-head { font-weight: 700; color: var(--navy); font-size: 11.5px; margin-bottom: 3px; letter-spacing: .04em; }
+.v-cred { font-weight: 400; color: var(--sub); }
+.v-src { margin-bottom: 4px; }
+.v-src:last-of-type { margin-bottom: 2px; }
+.v-row, .v-note { display: flex; align-items: baseline; gap: 8px; margin: 1.5px 0; }
+.v-k { flex-shrink: 0; width: 58px; white-space: nowrap; color: #666666; font-weight: 600; }
+.v-v { flex: 1; min-width: 0; color: #2B2B2B; }
+.v-orig { font-style: normal; color: #1E201E; }
+.v-badge { display: inline-block; font-size: 10px; color: var(--sub); border: 0.5px solid #BBBBBB; padding: 0 4px; border-radius: 1.5px; margin-left: 4px; }
+.u-tok { white-space: nowrap; }
+.source-url {
+  display: inline; font-family: "DejaVu Sans Mono", "Liberation Mono", "Noto Sans Mono", monospace;
+  font-size: 11px; line-height: 1.38; color: var(--navy);
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; font-variant-ligatures: none;
+  border-bottom: 0.6px dotted var(--navy); text-decoration: none;
+}
+details.web-card summary { cursor: pointer; list-style: none; }
+details.web-card summary::-webkit-details-marker { display: none; }
+details.web-card summary::after { content: "展开详文与信源核验 ＋"; display: block; color: var(--navy); font-size: 13px; margin-top: 4px; }
+details.web-card[open] summary::after { content: "收起 －"; }
+.web-body { margin-top: 6px; }
+.nodes-sec { margin-top: 14px; break-inside: avoid; page-break-inside: avoid; }
+.nodes-list { list-style: none; padding: 0; margin: 4px 0; }
+.node-item { display: flex; gap: 12px; padding: 6px 0; border-bottom: 0.75px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+.node-when { flex-shrink: 0; width: 112px; white-space: nowrap; color: var(--navy); font-weight: 700; font-size: 13px; }
+.node-main { flex: 1; min-width: 0; font-size: 13px; line-height: 1.48; }
+.node-what { color: var(--ink); font-weight: 600; }
+.node-st { font-weight: 400; color: var(--sub); font-size: 11.5px; }
+.node-meta { font-size: 11.5px; color: var(--sub); margin-top: 1.5px; }
+.wk-list { padding-left: 1.3em; margin: 6px 0; font-size: 13px; }
+.after-cut { margin-top: 8px; padding: 5px 9px; border-left: 2px solid var(--line); font-size: 12px; color: var(--sub); }
+footer { margin-top: 14px; padding-top: 7px; border-top: 0.75px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--sub); }
+@page {
+  size: A4 portrait;
+  margin: 13mm 15mm 14mm 15mm;
+  @bottom-left { content: "每日研判 · 2026-12-31"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+  @bottom-right { content: "第 " counter(page) " / " counter(pages) " 页"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+@media print {
+  body { background: #fff; font-size: 10pt; line-height: 1.5; }
+  .sheet { max-width: none; border: 0; padding: 0; }
+  .web-tools, details.web-card summary::after { display: none !important; }
+  .page-one { break-after: page; page-break-after: always; }
+  .mast { padding-bottom: 4px; margin-bottom: 7px; }
+  .mast-title { font-size: 20pt; }
+  .mast-date { font-size: 10.5pt; }
+  .mast-sub { font-size: 8.5pt; }
+  .ov-box { margin-bottom: 8px; }
+  .ov-lbl { font-size: 8.5pt; margin: 4px 0 2px; }
+  .ov-judge { font-size: 11.5pt; line-height: 1.45; padding: 5px 9px; }
+  .inline-jump { font-size: 8.5pt; }
+  .ov-chg { font-size: 9.5pt; line-height: 1.45; }
+  .ov-unc { font-size: 9.5pt; line-height: 1.42; padding: 3px 8px; }
+  .toc-sec { margin-top: 7px; }
+  .toc-head { font-size: 11pt; padding: 3px 0; margin-bottom: 4px; }
+  .toc-hint { font-size: 8pt; }
+  .toc-group { margin-bottom: 4px; }
+  .toc-ghead { font-size: 8.8pt; padding: 2px 0 1px; }
+  .toc-item { padding: 3.2px 0; }
+  .toc-no { font-size: 10pt; width: 17px; }
+  .toc-title { font-size: 10.8pt; line-height: 1.3; }
+  .toc-pg { font-size: 9pt; width: 24px; }
+  .toc-sub { padding-left: 23px; font-size: 8.2pt; }
+  .tag { font-size: 7.5pt; padding: 0.5px 4px; }
+  .sec-bar { margin: 0 0 6px; }
+  .sec-bar h2 { font-size: 13pt; }
+  .lead-box { margin-bottom: 10px; padding-bottom: 7px; }
+  .lead-title { font-size: 12pt; margin: 3px 0 4px; }
+  .lead-body p { font-size: 9.8pt; line-height: 1.5; margin: 3px 0; }
+  .lead-refs { font-size: 9pt; margin-top: 4px; }
+  .blk-sec { margin-top: 8px; }
+  .blk-title { font-size: 11.5pt; margin: 8px 0 4px; }
+  .card { padding: 4.5px 0 7px; margin-bottom: 3px; orphans: 2; widows: 2; }
+  .card-meta { font-size: 8.4pt; }
+  .card-no { font-size: 10.5pt; }
+  .card-title { font-size: 12.2pt; line-height: 1.32; margin: 1px 0 2.5px; }
+  .card-judge { font-size: 9.5pt; line-height: 1.42; padding: 2.5px 8px; margin: 2.5px 0 3.5px; }
+  .sub-lbl { font-size: 8.3pt; margin: 3.5px 0 1px; }
+  .card-facts ul, .card-ana ul { font-size: 9.3pt; line-height: 1.43; margin: 1px 0 2.5px; }
+  .card-facts li, .card-ana li { margin: 1px 0; }
+  .card-ana { margin: 3.5px 0 4px; padding-left: 8px; }
+  .card-watch { font-size: 9pt; }
+  .verify-box { margin-top: 4px; padding: 3.5px 0 1px 8px; font-size: 8.2pt; line-height: 1.38; }
+  .v-head { font-size: 8.3pt; margin-bottom: 1.5px; }
+  .v-k { width: 48px; white-space: nowrap; }
+  .v-badge { font-size: 7pt; }
+  .source-url { font-size: 8.2pt; line-height: 1.32; }
+  .nodes-sec { margin-top: 8px; }
+  .node-item { padding: 4px 0; }
+  .node-when { width: 106px; white-space: nowrap; font-size: 9.2pt; }
+  .node-main { font-size: 9.2pt; }
+  .node-st, .node-meta { font-size: 8.2pt; }
+  .after-cut { font-size: 8.5pt; padding: 4px 8px; }
+  footer { font-size: 8pt; margin-top: 10px; padding-top: 5px; }
+}
+</style></head>
+<body><div class="sheet"><div class="web-tools">
+  <a href="#toc">总览目录</a>
+  <a href="#lead">今日主线</a>
+  <a href="#nodes">未来7天</a>
+  <div class="web-sw">
+    <button type="button" id="expBtn">全部展开</button>
+    <button type="button" id="fsBtn" aria-pressed="false">A / A+</button>
+    <button type="button" id="prBtn">打印版</button>
+  </div>
+</div><section id="toc" class="page-one">
+  <header class="mast">
+    <div class="mast-top"><h1 class="mast-title">每日研判</h1><span class="mast-date">2026 年 12 月 31 日</span></div>
+    <div class="mast-sub"><span>AI · 宏观 · 产业动态</span><span>覆盖：北京时间 2026 年 12 月 30 日 03:36 至 12 月 31 日 03:36</span><span>截点：北京时间 2026-12-31 03:50</span><span>精选 10 条</span></div>
+  </header>
+  <div class="ov-box">
+    <div class="ov-lbl">今日总判断</div>
+    <p class="ov-judge">美联储释放继续收紧信号，国内资金与产业政策推进落地，人工智能产业链继续加大长期投入。 <a class="inline-jump" href="#lead">查看主线研判 →</a></p>
+    <div class="ov-grid">
+      <div class="ov-col"><div class="ov-lbl">较昨日实质变化</div><ol class="ov-chg"><li>美联储会议纪要显示，几乎所有与会者认为基准情形下需要进一步收紧政策。</li><li>国内下达 2027 年首批约 890 亿元“两新”资金，并出台外卖平台补贴规范。</li><li>韩国批准前沿人工智能合资计划，存储芯片制造设备与数据中心供电领域出现多年期投资安排。</li></ol></div>
+      <div class="ov-col ov-col-unc"><div class="ov-lbl">最大不确定性</div><p class="ov-unc">美国通胀走势及融资成本变化，将影响 2027 年大规模产业投资的实施节奏。</p></div>
+    </div>
+  </div>
+  <div class="toc-sec">
+    <div class="toc-head">
+      <span>本期全部标题速览</span>
+      <span class="toc-hint">按四大板块顺序编号 · 点击标题跳转详文</span>
+    </div>
+    <div class="toc-group"><div class="toc-ghead">一、AI 前沿</div><a class="toc-item toc-is-lead" href="#item-01">
+  <div class="toc-main"><span class="toc-no">01</span><span class="tag lv-high">重点</span><span class="toc-title">韩国批准设立前沿人工智能合资公司，拟投至少 9 万亿韩元</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 韩国时报 · 英文原发媒体 · 媒体报道</div>
+</a><a class="toc-item" href="#item-02">
+  <div class="toc-main"><span class="toc-no">02</span><span class="tag lv-high">重点</span><span class="toc-title">阿里同日上线 Qwen 新一代图像与语音模型</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">阿里云 · 中文一手 · 企业自述</div>
+</a></div><div class="toc-group"><div class="toc-ghead">二、全球宏观经济</div><a class="toc-item" href="#item-03">
+  <div class="toc-main"><span class="toc-no">03</span><span class="tag lv-high">重点</span><span class="toc-title">美联储 12 月会议纪要：几乎所有与会者认为需进一步收紧政策</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">美联储 · 英文一手 · 已证实</div>
+</a><a class="toc-item" href="#item-04">
+  <div class="toc-main"><span class="toc-no">04</span><span class="toc-title">国家外汇局：11 月货物和服务贸易顺差 7062 亿元</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">国家外汇局 · 中文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">三、重点行业趋势</div><a class="toc-item" href="#item-05">
+  <div class="toc-main"><span class="toc-no">05</span><span class="tag lv-high">重点</span><span class="toc-title">2027 年首批“两新”资金下达，合计约 890 亿元</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">中国政府网 · 中文一手 · 已证实</div>
+</a><a class="toc-item" href="#item-06">
+  <div class="toc-main"><span class="toc-no">06</span><span class="tag lv-high">重点</span><span class="toc-title">市场监管总局发布外卖平台补贴十条，限制转嫁补贴成本</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">市场监管总局 · 中文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-07">
+  <div class="toc-main"><span class="toc-no">07</span><span class="toc-title">国家中小企业发展基金二期成立，将扩大规模并延长存续期</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">工信部 · 中文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">四、战略新兴产业</div><a class="toc-item toc-is-lead" href="#item-08">
+  <div class="toc-main"><span class="toc-no">08</span><span class="tag lv-high">重点</span><span class="toc-title">SK 海力士拟向 ASML 采购 65.3 亿欧元光刻设备</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · SK海力士 · 韩文一手 · 已证实</div>
+</a><a class="toc-item toc-is-lead" href="#item-09">
+  <div class="toc-main"><span class="toc-no">09</span><span class="tag lv-high">重点</span><span class="toc-title">NRG 拟投 32 亿美元建得州电厂，为云计算数据中心供电</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · NRG Energy · 英文一手 · 企业自述</div>
+</a><a class="toc-item" href="#item-10">
+  <div class="toc-main"><span class="toc-no">10</span><span class="toc-title">“赤霄”装置粒子流提升一个数量级，助力聚变材料筛选</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 已证实</div>
+</a></div>
+  </div>
+</section><section id="lead" class="lead-box">
+  <div class="sec-bar"><h2>今日主线研判</h2></div>
+  <h3 class="lead-title">人工智能竞争延伸至模型、存储设备与电力的长期布局</h3>
+  <div class="lead-body"><p><strong class="lead-k">前情</strong>前沿人工智能模型的发展持续带动算力、存储芯片和数据中心电力需求。</p><p><strong class="lead-k">今日新增</strong>韩国批准至少 9 万亿韩元的前沿人工智能合资计划；SK 海力士决定在两年内采购 ASML 光刻设备；NRG Energy 签约计划建设配套数据中心的天然气电厂。</p><p><strong class="lead-k">传导边界</strong>已披露的是政府计划、设备采购决定和购电协议，新增算力尚未形成；SK 海力士仅称采购用于存储芯片生产，本刊从产业链角度将其与人工智能算力需求关联。</p></div>
+  <div class="lead-refs">关联详文：<a href="#item-01">第 01 条</a> · <a href="#item-08">第 08 条</a> · <a href="#item-09">第 09 条</a></div>
+</section><section class="blk-sec"><h2 class="blk-title">一、AI 前沿</h2><details id="item-01" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">01</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">媒体报道</span></div>
+    <h3 class="card-title">韩国批准设立前沿人工智能合资公司，拟投至少 9 万亿韩元</h3>
+    <div class="card-brief">韩国时报 12 月 30 日报道，韩国政府批准设立官民合资公司，计划投入至少 9 万亿韩元开发前沿人工智能模型。</div>
+    <div class="card-judge"><strong>核心研判：</strong>韩国试图以政府资金带动民间资本，补齐前沿模型能力，项目规模能否落地取决于私人联合体的配套投资。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>政府计划到 2030 年投入 4.64 万亿韩元，私人联合体需提供等额或更多资金；大型企业牵头的联合体须到 2030 年投入 6.97 万亿韩元。</li><li>政府及公共机构合计持股低于 30%，私人参与方至少持股 70%。联合体需提出确保 1 万块英伟达 Vera Rubin GPU 等算力、训练数据和人才的方案。</li><li>最先进的模型拟通过应用程序接口提供、不公开权重；经安全验证的较小模型拟开源并允许商业使用。</li><li class="li-bg"><span class="k-sub">背景：</span>韩国政府提到，美国和中国日益将前沿人工智能模型视为国家安全议题，限制外国获取进一步扩大了领先国家与追赶者之间的差距。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对全球竞争：韩国以政府资金撬动私人资本建设前沿模型所需算力，增加了前沿模型领域的国家级参与者。</li><li>对技术流通：计划限制公司总部和核心技术迁往海外，反映各国在人工智能能力建设中更加重视技术控制。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>2027 年 3 月 31 日申请截止后的遴选情况；计划于 2027 年 7 月公布的合资公司启动安排。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 媒体报道</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">韩国时报（The Korea Times） · 韩国英文新闻媒体（原发媒体报道） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Korea to invest at least $6.76 bil. to set up frontier AI model developer”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30 16:23（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.koreatimes.co.kr/</span><wbr><span class="u-tok">business/</span><wbr><span class="u-tok">tech</span><wbr><span class="u-tok">-science/</span><wbr><span class="u-tok">20261230/</span><wbr><span class="u-tok">korea</span><wbr><span class="u-tok">-to</span><wbr><span class="u-tok">-invest</span><wbr><span class="u-tok">-at</span><wbr><span class="u-tok">-least</span><wbr><span class="u-tok">-676</span><wbr><span class="u-tok">-bil</span><wbr><span class="u-tok">-to</span><wbr><span class="u-tok">-set</span><wbr><span class="u-tok">-up</span><wbr><span class="u-tok">-frontier</span><wbr><span class="u-tok">-ai</span><wbr><span class="u-tok">-model</span><wbr><span class="u-tok">-developer</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对韩国时报报道所载投资额、持股比例和技术要求；以上均为媒体转述韩国政府决定，投资尚属计划，未代表资金已经全部到位。</span></div>
+</div>
+  </div>
+</details><details id="item-02" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">02</span><span class="tag lv-high">重点关注</span><span class="card-cred">企业自述</span></div>
+    <h3 class="card-title">阿里同日上线 Qwen 新一代图像与语音模型</h3>
+    <div class="card-brief">阿里云 12 月 30 日上线 Qwen-Image-3.5，以及覆盖实时对话、语音合成和语音识别的 Qwen-Audio-4 系列。</div>
+    <div class="card-judge"><strong>核心研判：</strong>阿里将多模态更新集中到实际创作与交互场景，竞争重点从单次生成转向连续编辑和边对话边执行任务。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>Qwen-Image-3.5 支持文生图和图生图，单次最多输入 10 张参考图，并可直接生成带透明通道的图像。阿里称，连续编辑超过 100 轮仍能保持像素级一致性。</li><li>Qwen-Audio-4-Live 采用前台语音模型与后台推理模型协同的架构；语音识别模型可区分说话人，语音合成模型支持音色与说话风格分别设置。</li><li class="li-bg"><span class="k-sub">背景：</span>阿里云百炼在同一日的模型更新记录中列出上述图像和语音模型；Qwen 官方账号同日发布了 Qwen-Image-3.5。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对开发者：透明图像直出和多人语音区分，可减少电商设计、会议转写等应用中的后续处理环节。</li><li>对云服务：图像与语音接口同步扩充，有利于阿里将多模态应用留在同一云平台；实际调用成本和稳定性仍取决于部署场景。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>新模型的可用地域与计费调整；第三方对连续编辑和实时语音任务的测试结果。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 企业自述</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">阿里云（Alibaba Cloud） · 云计算企业官方文档 · 阿里云百炼文档（docs.modelstudio.console.alibabacloud.com） <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“模型上架与更新”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">docs.modelstudio.console.alibabaclou</span><wbr><span class="u-tok">d.com/</span><wbr><span class="u-tok">zh/</span><wbr><span class="u-tok">model</span><wbr><span class="u-tok">-studio/</span><wbr><span class="u-tok">newly</span><wbr><span class="u-tok">-released</span><wbr><span class="u-tok">-models</span></a></span></div>
+</div><div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">阿里巴巴千问官方账号（@Alibaba_Qwen） · 企业官方社交媒体发布 · 发布于 X 平台（x.com） <span class="v-badge">佐证信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Today we are releasing Qwen-Image-3.5, a new image generation and editing model!”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30 16:05（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://x.com/Alibaba_Qwen/status/2138184689110405281" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">x.com/</span><wbr><span class="u-tok">Alibaba</span><wbr><span class="u-tok">_Qwen/</span><wbr><span class="u-tok">status/</span><wbr><span class="u-tok">2138184689110405281</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对阿里云 12 月 30 日更新记录中的模型名称与功能；连续编辑一致性、速度提升等性能表述为企业自述。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">二、全球宏观经济</h2><details id="item-03" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">03</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">美联储 12 月会议纪要：几乎所有与会者认为需进一步收紧政策</h3>
+    <div class="card-brief">美联储 12 月 31 日 03:00（北京时间） 公布 12 月 8 日至 9 日议息会议纪要，会议全体一致将联邦基金利率目标区间上调 25 个基点至 4%–4.25%。</div>
+    <div class="card-judge"><strong>核心研判：</strong>纪要释放的偏紧信号强于单次加息本身，2027 年初美国利率路径仍偏向继续上行。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>纪要显示，全体与会者支持将联邦基金利率目标区间上调 25 个基点至 4%–4.25%，以推动通胀及时回到目标。</li><li>多数与会者认为，通胀向 2% 目标回落的进程已经停滞；数位与会者指出近期价格压力已在更多行业扩散。</li><li>对于会后的政策展望，几乎所有与会者判断，在其基准展望下，进一步上调联邦基金利率目标区间可能是合适的；数位与会者上调了对中性利率的估计。</li><li class="li-bg"><span class="k-sub">背景：</span>此次会议于 12 月 8 日至 9 日举行；美联储官方日程将本次纪要发布定于美国东部时间 12 月 30 日 14:00。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>纪要称，未来决定将取决于新增信息的整体情况、经济前景演变及双重使命目标面临的风险平衡。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对全球市场：美国政策利率仍有上行空间，美元融资成本与全球风险资产估值或继续承压。</li><li>对国内：中美利差与跨境资本流动仍是观察重点，但具体影响取决于后续美国通胀数据。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>美国 12 月就业与通胀数据；2027 年 1 月议息会议的政策声明。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">美国联邦储备委员会（Board of Governors of the Federal Reserve System） · 美国中央银行 <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Minutes of the Federal Open Market Committee, December 8-9, 2026”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 03:00（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.federalreserve.gov/</span><wbr><span class="u-tok">monetarypolicy/</span><wbr><span class="u-tok">fomcminutes20261209.htm</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">一手原文已核对加息幅度、目标区间，以及几乎所有与会者认为基准展望下进一步加息可能合适的表述；纪要为会议讨论摘要，不代表未来决策承诺。</span></div>
+</div>
+  </div>
+</details><details id="item-04" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">04</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">国家外汇局：11 月货物和服务贸易顺差 7062 亿元</h3>
+    <div class="card-brief">国家外汇管理局 12 月 30 日发布，11 月我国国际收支口径货物和服务贸易进出口规模为 56741 亿元，顺差 7062 亿元。</div>
+    <div class="card-judge"><strong>核心研判：</strong>当月货物贸易顺差支撑了整体顺差，服务贸易中旅行服务逆差最大。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>货物贸易顺差 8276 亿元，服务贸易逆差 1215 亿元；服务贸易中，旅行服务逆差 829 亿元，运输服务逆差 475 亿元。</li><li>以美元计，货物和服务贸易出口 4752 亿美元，进口 3700 亿美元，顺差 1052 亿美元。</li><li class="li-bg"><span class="k-sub">背景：</span>该数据采用国际收支口径，与海关统计存在差异；月度数据为初步数据，可能与季度国际收支平衡表不一致。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对外部收支：货物贸易与服务贸易的差额方向不同，评估对外平衡需同时观察两类交易。</li><li>对服务贸易：电信、计算机和信息服务当月顺差 76 亿元，属于服务贸易中录得顺差的项目之一。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>12 月及全年国际收支货物和服务贸易数据；四季度国际收支平衡表。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">国家外汇管理局（State Administration of Foreign Exchange, SAFE） · 中国国务院部委管理的国家局 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“国家外汇管理局公布2026年11月我国国际收支货物和服务贸易数据”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.safe.gov.cn/safe/2026/1230/28313.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.safe.gov.cn/</span><wbr><span class="u-tok">safe/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">1230/</span><wbr><span class="u-tok">28313.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对 2026 年 11 月各项初步数据；原文未披露同比变化及去年同期基数，本条不对同比或环比趋势作判断。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">三、重点行业趋势</h2><details id="item-05" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">05</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">2027 年首批“两新”资金下达，合计约 890 亿元</h3>
+    <div class="card-brief">国家发展改革委会同有关部门下达 2027 年第一批超长期特别国债支持设备更新项目清单约 490 亿元，以及第一批消费品以旧换新资金 400 亿元。</div>
+    <div class="card-judge"><strong>核心研判：</strong>首批项目清单和以旧换新资金在新年前下达，政策衔接平稳，有助于元旦、春节消费与设备投资开局。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>设备更新方面，约 490 亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约 2500 个项目。</li><li>消费品以旧换新方面，下达 400 亿元资金，支持地方抓紧启动实施 2027 年以旧换新政策，更好满足元旦、春节假期群众消费需求。</li><li class="li-bg"><span class="k-sub">背景：</span>12 月 29 日，国家发展改革委、财政部已发布 2027 年实施大规模设备更新和消费品以旧换新政策的通知。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>新华社报道，国家发展改革委下一步将强化统筹推进和跟踪调度，加强项目和资金监管，合理把握以旧换新工作节奏，均衡有序使用中央资金。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对消费：首批资金提前下达，可减少政策年度切换期的补贴空窗。</li><li>对投资：设备更新项目覆盖民生与工业领域，对相关装备制造需求形成支撑。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>各地 2027 年以旧换新实施细则的出台进度；元旦、春节假期消费数据。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国中央人民政府门户网站（www.gov.cn） · 中央政府官方网站 · 中国政府网（gov.cn） <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2027年第一批设备更新项目清单和消费品以旧换新资金下达”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30 11:42（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.gov.cn/lianbo/202612/content_7090015.htm" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.gov.cn/</span><wbr><span class="u-tok">lianbo/</span><wbr><span class="u-tok">202612/</span><wbr><span class="u-tok">content</span><wbr><span class="u-tok">_7090015.htm</span></a></span></div>
+</div><div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国中央人民政府门户网站（www.gov.cn） · 中央政府官方网站 · 中国政府网（gov.cn） <span class="v-badge">佐证信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2027年“两新”政策发布”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-29 19:33（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.gov.cn/lianbo/202612/content_7089936.htm" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.gov.cn/</span><wbr><span class="u-tok">lianbo/</span><wbr><span class="u-tok">202612/</span><wbr><span class="u-tok">content</span><wbr><span class="u-tok">_7089936.htm</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对新华社经中国政府网刊发报道中的资金规模、项目数量与用途，以及 12 月 29 日政策通知的中国政府网报道；资金下达报道未披露各领域具体分配及地方落地情况。</span></div>
+</div>
+  </div>
+</details><details id="item-06" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">06</span><span class="tag lv-high">重点关注</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">市场监管总局发布外卖平台补贴十条，限制转嫁补贴成本</h3>
+    <div class="card-brief">市场监管总局 12 月 30 日发布外卖平台补贴行为规范十条，禁止平台强制商家、骑手承担补贴成本。</div>
+    <div class="card-judge"><strong>核心研判：</strong>监管将外卖平台竞争约束延伸到补贴资金、算法规则和信息公开，依赖大额补贴争夺用户的做法受到更明确限制。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>平台不得通过长期、大额补贴排除或限制市场竞争；不得强制或变相强制商家参加补贴活动，也不得要求商家或骑手承担补贴成本。</li><li>补贴活动不得导致商家以低于成本的价格销售商品。平台需至少提前 7 日公开补贴金额、构成、类型、实施方式及起止时间等主要信息。</li><li class="li-bg"><span class="k-sub">背景：</span>公告于 12 月 21 日成文，12 月 30 日发布，文号为 2026 年第 44 号。公告指出，外卖平台“拼补贴、拼价格、控流量”损害商家、骑手和消费者利益，挤压实体经济。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对商家和骑手：成本分担规则更明确，平台通过流量或算法施加补贴负担的空间缩小。</li><li>对消费者：部分短期大额优惠可能减少，补贴规则则更加透明；具体价格变化取决于各平台调整。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>主要外卖平台对补贴规则的调整；市场监管部门对外卖平台补贴行为的调查情况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">国家市场监督管理总局（State Administration for Market Regulation, SAMR） · 中国国务院直属机构 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“市场监管总局关于发布外卖平台补贴行为规范十条的公告”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30 08:00（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fldzfys/art/2026/art_a22c935b4f0f4adbba6a553ad6584a60.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.samr.gov.cn/</span><wbr><span class="u-tok">zw/</span><wbr><span class="u-tok">zfxxgk/</span><wbr><span class="u-tok">fdzdgknr/</span><wbr><span class="u-tok">fldzfys/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_a22c935b4f0f4adbba6a553ad6584a60.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对十条规范的补贴原则、成本分担和信息公开要求；公告未披露单独的处罚金额，实际执行效果需结合后续监管情况判断。</span></div>
+</div>
+  </div>
+</details><details id="item-07" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">07</span><span class="tag lv-low">行业动态</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">国家中小企业发展基金二期成立，将扩大规模并延长存续期</h3>
+    <div class="card-brief">工信部 12 月 30 日发布消息，国家中小企业发展基金二期成立大会当日在北京举行。</div>
+    <div class="card-judge"><strong>核心研判：</strong>国家级母基金延续对中小企业早期股权投资的支持，但二期具体规模尚未公布，带动社会资本的力度有待观察。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>基金二期延续首期政策定位，重点支持初创期、成长期中小企业，并将扩大规模、延长存续期。</li><li>截至 2026 年 11 月底，基金首期已设立 46 支子基金，认缴规模超过 1200 亿元，投资项目超过 2900 个，投资金额超过 1010 亿元。</li><li class="li-bg"><span class="k-sub">背景：</span>国家中小企业发展基金依据《中小企业促进法》、经国务院批准设立，是发挥财政资金引导作用的国家级母基金，2020 年 6 月设立。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对中小企业：基金通过子基金提供长期资本，有助于补充初创期和成长期企业的股权融资。</li><li>对投资市场：国家级资金接续可为社会资本提供长期投资信号，实际效果取决于二期募集和出资进度。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>二期基金规模、存续期限及首批子基金设立情况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">工信部（中华人民共和国工业和信息化主管部门）（MIIT） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“国家中小企业发展基金二期成立”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30 15:04（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_67ac1a4ae18a4007855736c949f1b97b.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.miit.gov.cn/</span><wbr><span class="u-tok">xwfb/</span><wbr><span class="u-tok">bldhd/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_67ac1a4ae18a4007855736c949f1b97b.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对二期成立及其政策定位；所引认缴和投资规模均属于首期基金截至 2026 年 11 月底的数据，原文未披露二期具体金额。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">四、战略新兴产业</h2><details id="item-08" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">08</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">SK 海力士拟向 ASML 采购 65.3 亿欧元光刻设备</h3>
+    <div class="card-brief">SK 海力士 12 月 30 日披露，决定用两年时间向 ASML 采购深紫外光刻机及相关设备，合同金额 65.3 亿欧元。</div>
+    <div class="card-judge"><strong>核心研判：</strong>这笔跨年度大额采购表明存储厂商为中期需求提前锁定制造设备。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>合同金额约合 9.3135 万亿韩元，占公司 2025 年末合并总资产的 5.3%；金额包括新设备、安装和改造费用。</li><li>采购目的是满足存储半导体生产需要。公司将在取得各台设备时分期付款，预计最后一台于 2028 年 12 月 31 日交付。</li><li class="li-bg"><span class="k-sub">背景：</span>公司披露，韩元金额按 2026 年 12 月 29 日汇率折算，实际取得金额可能变化；交付和付款安排也可经双方协商调整。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对存储产业：设备采购周期延长至 2028 年，为后续产能布局提供了较长周期的需求信号。</li><li>对设备供应链：ASML 获得明确的多年期订单，存储厂商也将承担持续的资本开支。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>设备分批交付进度；SK 海力士后续披露的资本开支与存储市场需求变化。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">SK 海力士（SK hynix）（SK hynix Inc.） · 上市公司法定披露 · 披露于韩国金融监督院电子披露系统（DART，dart.fss.or.kr） <span class="v-badge">主信源 · 原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“SK하이닉스/유형자산 취득결정/2026.12.30”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">dart.fss.or.kr/</span><wbr><span class="u-tok">dsaf001/</span><wbr><span class="u-tok">main.do</span><wbr><span class="u-tok">?rcpNo</span><wbr><span class="u-tok">=20261230801171</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对合同金额、交易对象、采购用途和预计交付日期；披露不代表设备已经交付或形成新增产能。</span></div>
+</div>
+  </div>
+</details><details id="item-09" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">09</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">企业自述</span></div>
+    <h3 class="card-title">NRG 拟投 32 亿美元建得州电厂，为云计算数据中心供电</h3>
+    <div class="card-brief">NRG Energy 12 月 30 日宣布，与一家未具名的云计算和人工智能企业签订长期购电协议，计划在得克萨斯州建设 1.2 吉瓦天然气电厂。</div>
+    <div class="card-judge"><strong>核心研判：</strong>人工智能数据中心正通过配套新建电源解决供电问题，供电项目的建设周期也限定了新增算力的落地节奏。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>NRG 计划投资约 32 亿美元，开发、拥有并运营两台联合循环天然气机组；其中约 1 吉瓦供应数据中心，其余 200 兆瓦可支持得州电网。</li><li>NRG 称，长期购电协议将支持项目商业运营后 15 年的预期收益。首台机组预计 2029 年底投运，全部签约容量预计 2030 年初到位，前提是项目完成正常进度并取得相关财产税协议。</li><li class="li-bg"><span class="k-sub">背景：</span>这是 NRG 将新增大型用电负荷与新增可调度电源配套建设战略下的首个项目。公司还在与同一客户洽谈另一地点额外 2.4 吉瓦的潜在项目。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对电力行业：长期购电协议为新建天然气电厂提供较稳定的收益预期。</li><li>对数据中心：数据中心旁配套建设现场电源，可减少对现有电网的依赖，但项目完工时间受建设进度和相关协议影响。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>2027 年 1 月双方计划公布的社区安排；项目建设进度及额外项目的磋商结果。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 企业自述</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">NRG Energy 公司（NRG Energy, Inc.） · 能源企业官方公告 · NRG Energy 投资者关系网站（investors.nrg.com） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">investors.nrg.com/</span><wbr><span class="u-tok">news</span><wbr><span class="u-tok">-releases/</span><wbr><span class="u-tok">news</span><wbr><span class="u-tok">-release</span><wbr><span class="u-tok">-details/</span><wbr><span class="u-tok">nrg</span><wbr><span class="u-tok">-announces</span><wbr><span class="u-tok">-power</span><wbr><span class="u-tok">-purchase</span><wbr><span class="u-tok">-agreement</span><wbr><span class="u-tok">-and</span><wbr><span class="u-tok">-development</span><wbr><span class="u-tok">-12</span><wbr><span class="u-tok">-gw</span><wbr><span class="u-tok">-new</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对协议内容及投资、容量和时间安排；投运时间、就业和财务回报均为公司预期。公司未披露客户名称，额外 2.4 吉瓦项目仍在洽谈。</span></div>
+</div>
+  </div>
+</details><details id="item-10" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">10</span><span class="tag lv-low">行业动态</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">“赤霄”装置粒子流提升一个数量级，助力聚变材料筛选</h3>
+    <div class="card-brief">新华社 12 月 30 日刊发报道，中科院合肥物质科学研究院等离子体物理研究所的“赤霄”装置实现新的参数突破并连续稳定运行。</div>
+    <div class="card-judge"><strong>核心研判：</strong>该装置扩大了聚变堆材料的实验测试范围，成果仍处于材料筛选和部件优化阶段。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>本轮实验获得每平方米每秒 10 的 25 次方个粒子的粒子流，可用于测试偏滤器等部件的候选材料。</li><li>“赤霄”于 2025 年 1 月全面建成并投入运行，当时每平方米每秒可喷射 10 的 24 次方个粒子。</li><li class="li-bg"><span class="k-sub">背景：</span>“赤霄”是聚变堆主机关键系统综合研究设施“夸父”的关键子系统，用于在实验室模拟聚变装置内的极端环境。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对聚变研究：更高的粒子流参数有助于研究壁材料侵蚀和氢滞留问题。</li><li>对工程应用：材料测试能力提升可为未来聚变堆选材提供依据，但不等同于聚变发电取得商业化进展。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>基于新参数开展的偏滤器材料筛选结果；装置面向国内外开展的开放共享研究。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“中国“赤霄”再突破 助力“人造太阳”高效选材”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-30 09:15（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/tech/20261230/3b32e78d9d714fab80114fb75ccbc221/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">tech/</span><wbr><span class="u-tok">20261230/</span><wbr><span class="u-tok">3b32e78d9d714fab80114fb75ccbc221/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对新华社所载实验参数及 2025 年投入运行时的对照参数；报道记述的是 12 月 29 日获得的信息，于 12 月 30 日发布。</span></div>
+</div>
+  </div>
+</details></section><section id="nodes" class="nodes-sec">
+  <div class="sec-bar"><h2>未来 7 天关键节点</h2></div>
+  <ul class="nodes-list"><li class="node-item">
+  <div class="node-when">12 月 31 日 09:30</div>
+  <div class="node-main">
+    <div class="node-what">国家统计局公布 12 月采购经理指数（PMI） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China, NBS） · 中国政府统计机构官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">english/</span><wbr><span class="u-tok">PressRelease/</span><wbr><span class="u-tok">ReleaseCalendar/</span><wbr><span class="u-tok">202512/</span><wbr><span class="u-tok">t20251226</span><wbr><span class="u-tok">_1962154.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 1 日 22:30 至 1 月 2 日 05:00</div>
+  <div class="node-main">
+    <div class="node-what">纽约证券交易所元旦休市（对应当地当日全部常规交易时段） <span class="node-st">（北京时间 · 既定日程）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">纽约证券交易所（NYSE）（New York Stock Exchange） · 证券交易所官方交易日历</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.nyse.com/</span><wbr><span class="u-tok">markets/</span><wbr><span class="u-tok">hours</span><wbr><span class="u-tok">-calendars</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 1 日 13:00 至 1 月 2 日 13:00</div>
+  <div class="node-main">
+    <div class="node-what">美联储公布的元旦联邦假日（覆盖美国东部该日全天） <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国联邦储备委员会（Federal Reserve Board） · 美国中央银行官方日程</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.federalreserve.gov/aboutthefed/k8.htm" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.federalreserve.gov/</span><wbr><span class="u-tok">aboutthefed/</span><wbr><span class="u-tok">k8.htm</span></a></span></div>
+  </div>
+</li></ul>
+  
+</section><footer>内容根据公开原始信息整理，经多模型交叉审核，可能有误或过时，仅供参考，不构成投资建议，请以原始出处为准。文中原文网址均为完整连续字符，排版换行处不含空格，可点击直达或复制链接地址，也可凭发布主体与原文标题自行检索核实。</footer></div><script>
+(function(){
+  var fs=document.getElementById('fsBtn');
+  if(fs){fs.addEventListener('click',function(){var on=document.body.classList.toggle('large');fs.setAttribute('aria-pressed',on?'true':'false');fs.textContent=on?'A+ / A':'A / A+';});}
+  var exp=document.getElementById('expBtn');
+  if(exp){exp.addEventListener('click',function(){var ds=document.querySelectorAll('details.web-card');var anyClosed=Array.from(ds).some(function(d){return !d.open;});ds.forEach(function(d){d.open=anyClosed;});exp.textContent=anyClosed?'全部收起':'全部展开';});}
+  var pr=document.getElementById('prBtn');
+  if(pr){pr.addEventListener('click',function(){window.print();});}
+  document.querySelectorAll('a.toc-item').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&el.tagName==='DETAILS'){el.open=true;}});});
+  var opened=[];
+  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.web-card').forEach(function(x){if(!x.open){opened.push(x);x.open=true;}});});
+  window.addEventListener('afterprint',function(){opened.forEach(function(x){x.open=false;});opened=[];});
+})();
+</script></body></html>
