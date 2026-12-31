@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日研判｜AI·宏观·产业动态｜2027 年 1 月 1 日</title><style>
+:root {
+  --navy: #18304B; --red: #8C1D18; --ink: #1E201E; --sub: #555555;
+  --line: #CCCCCC; --line-soft: #E3DFD7; --paper: #F7F4EE; --sheet: #FFFEFA; --tint: #F4F1EB; --fs: 16.5px;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: var(--fs); line-height: 1.65; font-variant-numeric: tabular-nums;
+}
+body.large { --fs: 18.5px; }
+.sheet {
+  max-width: 780px; margin: 0 auto;
+  background: var(--sheet);
+  padding: 20px 22px 40px;
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+}
+h1, h2, h3, .mast-title, .ov-judge, .toc-title, .card-title {
+  font-family: "Noto Serif CJK SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+}
+a { color: var(--navy); text-decoration: none; }
+.web-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--line-soft); padding: 6px 0 10px; margin-bottom: 14px; font-size: 14px;
+}
+.web-tools .web-sw { margin-left: auto; display: flex; gap: 6px; }
+.web-tools button {
+  font: inherit; font-size: 13.5px; color: var(--navy); background: transparent;
+  border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; border-radius: 2px;
+}
+.web-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.mast { border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 10px; }
+.mast-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mast-title { font-size: 24px; line-height: 1.2; color: var(--navy); font-weight: 700; letter-spacing: .06em; margin: 0; }
+.mast-date { font-size: 14px; color: var(--navy); font-weight: 600; }
+.mast-sub { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--sub); font-size: 12.5px; margin-top: 3px; }
+.ov-box { margin-bottom: 12px; }
+.ov-lbl { font-size: 12px; color: var(--red); font-weight: 700; letter-spacing: .1em; margin: 6px 0 3px; }
+.ov-judge {
+  margin: 0; padding: 7px 11px; border-left: 3px solid var(--navy);
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--ink);
+  background: var(--tint);
+}
+.inline-jump {
+  font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-left: 6px; white-space: nowrap; border-bottom: 0.75px dotted var(--navy);
+}
+.ov-grid { display: block; margin-top: 4px; }
+.ov-chg { margin: 2px 0 4px; padding-left: 1.35em; font-size: 13.5px; line-height: 1.5; }
+.ov-chg li { margin: 2px 0; }
+.ov-unc { margin: 0; padding: 4px 10px; border-left: 2.5px solid var(--red); font-size: 13.5px; line-height: 1.48; }
+.toc-sec { margin-top: 10px; }
+.toc-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1.5px solid var(--navy); border-bottom: 0.75px solid var(--navy);
+  padding: 4px 0; margin-bottom: 6px;
+  font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; color: var(--navy);
+}
+.toc-hint { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 400; color: var(--sub); }
+.toc-group { margin-bottom: 6px; }
+.toc-ghead { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: .06em; padding: 3px 0 2px; border-bottom: 0.5px solid var(--line); margin-bottom: 2px; }
+.toc-item { display: block; padding: 4px 0; border-bottom: 0.5px solid #EAEAEA; color: var(--ink); }
+.toc-item:last-child { border-bottom: 0; }
+.toc-is-lead { border-left: 2px solid var(--navy); padding-left: 6px; }
+.toc-main { display: flex; align-items: baseline; gap: 6px; }
+.toc-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14px; flex-shrink: 0; width: 20px; }
+.toc-title { font-weight: 700; font-size: 14.5px; line-height: 1.35; color: var(--ink); flex: 1; min-width: 0; }
+.toc-pg { flex-shrink: 0; width: 28px; text-align: right; font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.toc-sub { padding-left: 26px; font-size: 11.5px; color: var(--sub); line-height: 1.35; margin-top: 1px; }
+.toc-lead-mark { color: var(--navy); font-weight: 700; }
+.tag { display: inline-block; font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; line-height: 1.25; padding: 1px 5px; border-radius: 1.5px; font-weight: 700; flex-shrink: 0; vertical-align: baseline; }
+.lv-high { background: var(--red); color: #fff; border: 0.75px solid var(--red); }
+.lv-mid { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); }
+.lv-low { background: transparent; color: var(--sub); border: 0; padding-left: 0; font-weight: 600; }
+.tag-lead { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); font-weight: 700; }
+.sec-bar { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; margin: 16px 0 8px; }
+.sec-bar h2 { font-size: 17px; color: var(--navy); margin: 0; font-weight: 700; letter-spacing: .04em; }
+.back-toc { font-size: 11px; color: var(--sub); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.lead-box { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lead-title { font-size: 16px; color: var(--ink); margin: 4px 0 6px; line-height: 1.4; }
+.lead-body p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+.lead-k { color: var(--navy); margin-right: 6px; }
+.lead-refs { margin-top: 6px; font-size: 12.5px; color: var(--sub); }
+.lead-refs a { color: var(--navy); font-weight: 600; border-bottom: 0.75px dotted var(--navy); }
+.blk-sec { margin-top: 12px; }
+.blk-title { font-size: 15px; color: var(--navy); margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--navy); font-weight: 700; letter-spacing: .04em; break-after: avoid; page-break-after: avoid; }
+.card { padding: 8px 0 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.card-top { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.card-meta { display: flex; align-items: baseline; gap: 7px; font-size: 12px; color: var(--sub); margin-bottom: 2px; }
+.card-meta .back-toc { margin-left: auto; }
+.card-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14.5px; }
+.card-cred { color: var(--sub); }
+.card-title { font-size: 17px; line-height: 1.38; color: var(--ink); margin: 2px 0 4px; font-weight: 700; }
+.card-brief { font-size: 14.5px; color: #333; margin: 3px 0 4px; }
+.card-judge { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0 6px; padding: 4px 9px; border-left: 2.5px solid var(--navy); }
+.sub-lbl { font-size: 11.5px; font-weight: 700; color: var(--navy); letter-spacing: .08em; margin: 6px 0 2px; break-after: avoid; page-break-after: avoid; }
+.card-facts { break-before: avoid; page-break-before: avoid; }
+.card-facts ul, .card-ana ul { margin: 2px 0 4px; padding-left: 1.3em; font-size: 13.5px; line-height: 1.52; }
+.card-facts li, .card-ana li { margin: 2.5px 0; }
+.li-bg, .li-vw { color: #333333; }
+.k-sub { color: var(--sub); font-weight: 600; }
+.card-ana { border-left: 2px solid var(--navy); padding-left: 9px; margin: 6px 0; }
+.card-watch { font-size: 13px; color: #333; margin-top: 3px; line-height: 1.48; }
+.k-watch { color: var(--navy); font-weight: 700; }
+.verify-box { margin-top: 7px; padding: 6px 0 2px 9px; border-top: 0.75px solid var(--line); border-left: 2px solid #999999; font-size: 11.5px; line-height: 1.45; color: var(--sub); break-inside: avoid; page-break-inside: avoid; }
+.v-head { font-weight: 700; color: var(--navy); font-size: 11.5px; margin-bottom: 3px; letter-spacing: .04em; }
+.v-cred { font-weight: 400; color: var(--sub); }
+.v-src { margin-bottom: 4px; }
+.v-src:last-of-type { margin-bottom: 2px; }
+.v-row, .v-note { display: flex; align-items: baseline; gap: 8px; margin: 1.5px 0; }
+.v-k { flex-shrink: 0; width: 58px; white-space: nowrap; color: #666666; font-weight: 600; }
+.v-v { flex: 1; min-width: 0; color: #2B2B2B; }
+.v-orig { font-style: normal; color: #1E201E; }
+.v-badge { display: inline-block; font-size: 10px; color: var(--sub); border: 0.5px solid #BBBBBB; padding: 0 4px; border-radius: 1.5px; margin-left: 4px; }
+.u-tok { white-space: nowrap; }
+.source-url {
+  display: inline; font-family: "DejaVu Sans Mono", "Liberation Mono", "Noto Sans Mono", monospace;
+  font-size: 11px; line-height: 1.38; color: var(--navy);
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; font-variant-ligatures: none;
+  border-bottom: 0.6px dotted var(--navy); text-decoration: none;
+}
+details.web-card summary { cursor: pointer; list-style: none; }
+details.web-card summary::-webkit-details-marker { display: none; }
+details.web-card summary::after { content: "展开详文与信源核验 ＋"; display: block; color: var(--navy); font-size: 13px; margin-top: 4px; }
+details.web-card[open] summary::after { content: "收起 －"; }
+.web-body { margin-top: 6px; }
+.nodes-sec { margin-top: 14px; break-inside: avoid; page-break-inside: avoid; }
+.nodes-list { list-style: none; padding: 0; margin: 4px 0; }
+.node-item { display: flex; gap: 12px; padding: 6px 0; border-bottom: 0.75px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+.node-when { flex-shrink: 0; width: 112px; white-space: nowrap; color: var(--navy); font-weight: 700; font-size: 13px; }
+.node-main { flex: 1; min-width: 0; font-size: 13px; line-height: 1.48; }
+.node-what { color: var(--ink); font-weight: 600; }
+.node-st { font-weight: 400; color: var(--sub); font-size: 11.5px; }
+.node-meta { font-size: 11.5px; color: var(--sub); margin-top: 1.5px; }
+.wk-list { padding-left: 1.3em; margin: 6px 0; font-size: 13px; }
+.after-cut { margin-top: 8px; padding: 5px 9px; border-left: 2px solid var(--line); font-size: 12px; color: var(--sub); }
+footer { margin-top: 14px; padding-top: 7px; border-top: 0.75px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--sub); }
+@page {
+  size: A4 portrait;
+  margin: 13mm 15mm 14mm 15mm;
+  @bottom-left { content: "每日研判 · 2027-01-01"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+  @bottom-right { content: "第 " counter(page) " / " counter(pages) " 页"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+@media print {
+  body { background: #fff; font-size: 10pt; line-height: 1.5; }
+  .sheet { max-width: none; border: 0; padding: 0; }
+  .web-tools, details.web-card summary::after { display: none !important; }
+  .page-one { break-after: page; page-break-after: always; }
+  .mast { padding-bottom: 4px; margin-bottom: 7px; }
+  .mast-title { font-size: 20pt; }
+  .mast-date { font-size: 10.5pt; }
+  .mast-sub { font-size: 8.5pt; }
+  .ov-box { margin-bottom: 8px; }
+  .ov-lbl { font-size: 8.5pt; margin: 4px 0 2px; }
+  .ov-judge { font-size: 11.5pt; line-height: 1.45; padding: 5px 9px; }
+  .inline-jump { font-size: 8.5pt; }
+  .ov-chg { font-size: 9.5pt; line-height: 1.45; }
+  .ov-unc { font-size: 9.5pt; line-height: 1.42; padding: 3px 8px; }
+  .toc-sec { margin-top: 7px; }
+  .toc-head { font-size: 11pt; padding: 3px 0; margin-bottom: 4px; }
+  .toc-hint { font-size: 8pt; }
+  .toc-group { margin-bottom: 4px; }
+  .toc-ghead { font-size: 8.8pt; padding: 2px 0 1px; }
+  .toc-item { padding: 3.2px 0; }
+  .toc-no { font-size: 10pt; width: 17px; }
+  .toc-title { font-size: 10.8pt; line-height: 1.3; }
+  .toc-pg { font-size: 9pt; width: 24px; }
+  .toc-sub { padding-left: 23px; font-size: 8.2pt; }
+  .tag { font-size: 7.5pt; padding: 0.5px 4px; }
+  .sec-bar { margin: 0 0 6px; }
+  .sec-bar h2 { font-size: 13pt; }
+  .lead-box { margin-bottom: 10px; padding-bottom: 7px; }
+  .lead-title { font-size: 12pt; margin: 3px 0 4px; }
+  .lead-body p { font-size: 9.8pt; line-height: 1.5; margin: 3px 0; }
+  .lead-refs { font-size: 9pt; margin-top: 4px; }
+  .blk-sec { margin-top: 8px; }
+  .blk-title { font-size: 11.5pt; margin: 8px 0 4px; }
+  .card { padding: 4.5px 0 7px; margin-bottom: 3px; orphans: 2; widows: 2; }
+  .card-meta { font-size: 8.4pt; }
+  .card-no { font-size: 10.5pt; }
+  .card-title { font-size: 12.2pt; line-height: 1.32; margin: 1px 0 2.5px; }
+  .card-judge { font-size: 9.5pt; line-height: 1.42; padding: 2.5px 8px; margin: 2.5px 0 3.5px; }
+  .sub-lbl { font-size: 8.3pt; margin: 3.5px 0 1px; }
+  .card-facts ul, .card-ana ul { font-size: 9.3pt; line-height: 1.43; margin: 1px 0 2.5px; }
+  .card-facts li, .card-ana li { margin: 1px 0; }
+  .card-ana { margin: 3.5px 0 4px; padding-left: 8px; }
+  .card-watch { font-size: 9pt; }
+  .verify-box { margin-top: 4px; padding: 3.5px 0 1px 8px; font-size: 8.2pt; line-height: 1.38; }
+  .v-head { font-size: 8.3pt; margin-bottom: 1.5px; }
+  .v-k { width: 48px; white-space: nowrap; }
+  .v-badge { font-size: 7pt; }
+  .source-url { font-size: 8.2pt; line-height: 1.32; }
+  .nodes-sec { margin-top: 8px; }
+  .node-item { padding: 4px 0; }
+  .node-when { width: 106px; white-space: nowrap; font-size: 9.2pt; }
+  .node-main { font-size: 9.2pt; }
+  .node-st, .node-meta { font-size: 8.2pt; }
+  .after-cut { font-size: 8.5pt; padding: 4px 8px; }
+  footer { font-size: 8pt; margin-top: 10px; padding-top: 5px; }
+}
+</style></head>
+<body><div class="sheet"><div class="web-tools">
+  <a href="#toc">总览目录</a>
+  <a href="#lead">今日主线</a>
+  <a href="#nodes">未来7天</a>
+  <div class="web-sw">
+    <button type="button" id="expBtn">全部展开</button>
+    <button type="button" id="fsBtn" aria-pressed="false">A / A+</button>
+    <button type="button" id="prBtn">打印版</button>
+  </div>
+</div><section id="toc" class="page-one">
+  <header class="mast">
+    <div class="mast-top"><h1 class="mast-title">每日研判</h1><span class="mast-date">2027 年 1 月 1 日</span></div>
+    <div class="mast-sub"><span>AI · 宏观 · 产业动态</span><span>覆盖：北京时间 2026 年 12 月 31 日 03:50 至 2027 年 1 月 1 日 03:50</span><span>截点：北京时间 2027-01-01 03:50</span><span>精选 5 条</span></div>
+  </header>
+  <div class="ov-box">
+    <div class="ov-lbl">今日总判断</div>
+    <p class="ov-judge">岁末国内政策集中落地，制造业景气小幅回升，但市场需求仍偏弱。</p>
+    <div class="ov-grid">
+      <div class="ov-col"><div class="ov-lbl">较昨日实质变化</div><ol class="ov-chg"><li>12 月制造业采购经理指数回升至 49.5%，综合产出指数升至 50.4%。</li><li>全国人大常委会通过修改中国人民银行法的决定，明确宏观审慎管理目标。</li><li>商务部调整对加拿大反歧视措施，部分商品 2027 年起两年内不加征相关关税。</li></ol></div>
+      <div class="ov-col ov-col-unc"><div class="ov-lbl">最大不确定性</div><p class="ov-unc">新订单指数仍低于临界点，需求能否企稳回升是 2027 年开局的主要变量。</p></div>
+    </div>
+  </div>
+  <div class="toc-sec">
+    <div class="toc-head">
+      <span>本期全部标题速览</span>
+      <span class="toc-hint">按四大板块顺序编号 · 点击标题跳转详文</span>
+    </div>
+    <div class="toc-group"><div class="toc-ghead">二、全球宏观经济</div><a class="toc-item" href="#item-01">
+  <div class="toc-main"><span class="toc-no">01</span><span class="tag lv-high">重点</span><span class="toc-title">12 月制造业 PMI 回升至 49.5%，综合产出指数重回扩张</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">国家统计局 · 中文一手 · 已证实</div>
+</a><a class="toc-item" href="#item-02">
+  <div class="toc-main"><span class="toc-no">02</span><span class="tag lv-high">重点</span><span class="toc-title">全国人大常委会修改中国人民银行法，明确宏观审慎管理目标</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 官方已确认</div>
+</a><a class="toc-item" href="#item-03">
+  <div class="toc-main"><span class="toc-no">03</span><span class="toc-title">商务部调整对加拿大反歧视措施，部分商品两年内不加征相关关税</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">商务部 · 中文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">三、重点行业趋势</div><a class="toc-item" href="#item-04">
+  <div class="toc-main"><span class="toc-no">04</span><span class="tag lv-high">重点</span><span class="toc-title">国务院常务会议部署“两重”建设，强调加快项目建设和资金拨付</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">四、战略新兴产业</div><a class="toc-item" href="#item-05">
+  <div class="toc-main"><span class="toc-no">05</span><span class="toc-title">188 项国家标准元旦起实施，含组合驾驶辅助强制性安全要求</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 原发来源 · 官方已确认</div>
+</a></div>
+  </div>
+</section><section class="blk-sec"><h2 class="blk-title">二、全球宏观经济</h2><details id="item-01" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">01</span><span class="tag lv-high">重点关注</span><span class="card-cred">已证实</span></div>
+    <h3 class="card-title">12 月制造业 PMI 回升至 49.5%，综合产出指数重回扩张</h3>
+    <div class="card-brief">国家统计局 12 月 31 日 09:30（北京时间）发布，12 月制造业采购经理指数为 49.5%，比上月上升 0.1 个百分点；综合 PMI 产出指数为 50.4%。</div>
+    <div class="card-judge"><strong>核心研判：</strong>生产保持扩张，需求景气有所回落，景气修复主要由大型企业和生产指数拉动。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>大型企业 PMI 为 50.8%，比上月上升 1.2 个百分点；中、小型企业 PMI 分别为 48.1% 和 47.0%，均低于临界点。</li><li>生产指数为 51.2%，比上月上升 0.7 个百分点；新订单指数为 49.3%，比上月下降 0.1 个百分点。</li><li>非制造业商务活动指数为 50.0%，比上月上升 0.3 个百分点；其中服务业为 50.2%，建筑业为 48.8%。</li><li class="li-bg"><span class="k-sub">背景：</span>采购经理指数由国家统计局服务业调查中心与中国物流与采购联合会联合发布，50% 为荣枯分界线。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对国内经济：生产与需求分化仍在，新订单回落意味着年初补库存与生产扩张的持续性有待确认。</li><li>对企业结构：大型企业与中小企业景气差距扩大，中小企业经营压力仍较明显。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>2027 年 1 月官方采购经理指数；12 月进出口与工业增加值等数据。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 已证实</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国国家统计局（National Bureau of Statistics of China） · 中国国务院直属机构 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2026年12月中国采购经理指数运行情况”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 09:30（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.stats.gov.cn/</span><wbr><span class="u-tok">sj/</span><wbr><span class="u-tok">zxfb/</span><wbr><span class="u-tok">202612/</span><wbr><span class="u-tok">t20261231</span><wbr><span class="u-tok">_1966220.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对制造业、非制造业及综合产出指数和分项数据；指数反映企业采购经理调查结果，不等同于工业产出实际增速。</span></div>
+</div>
+  </div>
+</details><details id="item-02" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">02</span><span class="tag lv-high">重点关注</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">全国人大常委会修改中国人民银行法，明确宏观审慎管理目标</h3>
+    <div class="card-brief">十四届全国人大常委会第二十六次会议 12 月 31 日通过关于修改中国人民银行法的决定，新华社当日 21:47（北京时间）受权发布全文。</div>
+    <div class="card-judge"><strong>核心研判：</strong>修法把宏观审慎管理写入央行目标与职责，央行在防范系统性金融风险中的法定职能更加明确。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>决定在第三条增加一款：宏观审慎管理目标是维护金融体系的整体健康与稳定，防范化解系统性金融风险。</li><li>修改后的职责包括牵头建立宏观审慎政策框架、实施宏观审慎管理，以及实施外汇管理和跨境人民币管理、推进人民币国际化等。</li><li>中国人大网公布的主席令显示，该决定自 2027 年 4 月 1 日起施行。</li><li class="li-bg"><span class="k-sub">背景：</span>十四届全国人大常委会第二十六次会议于 12 月 31 日表决通过该决定，并以主席令公布。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对金融监管：宏观审慎管理有了更明确的法律依据，有利于央行统筹应对跨市场、跨机构风险。</li><li>对市场：修法主要涉及职责与制度框架，不直接对应利率或流动性政策的即时调整。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>施行前央行相关配套规章的制定情况；宏观审慎政策框架的具体安排。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“受权发布丨全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 21:47（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/politics/20261231/2aff5324a62e452ca1ad06298e314cce/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">politics/</span><wbr><span class="u-tok">20261231/</span><wbr><span class="u-tok">2aff5324a62e452ca1ad06298e314cce/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div><div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">全国人民代表大会常务委员会办公厅（中国人大网）（National People&#x27;s Congress of the People&#x27;s Republic of China (npc.gov.cn)） · 中国国家立法机关官方网站 <span class="v-badge">佐证信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“中华人民共和国主席令 第九十四号”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="http://www.npc.gov.cn/npc/c2/c30834/202612/t20261231_459974.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">http:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.npc.gov.cn/</span><wbr><span class="u-tok">npc/</span><wbr><span class="u-tok">c2/</span><wbr><span class="u-tok">c30834/</span><wbr><span class="u-tok">202612/</span><wbr><span class="u-tok">t20261231</span><wbr><span class="u-tok">_459974.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对决定中宏观审慎管理目标与职责条款及施行日期；对实际政策操作的影响属本刊研判，尚待配套规章明确。</span></div>
+</div>
+  </div>
+</details><details id="item-03" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">03</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">商务部调整对加拿大反歧视措施，部分商品两年内不加征相关关税</h3>
+    <div class="card-brief">商务部 12 月 31 日 10:50（北京时间）发布 2026 年第 74 号公告，自 2027 年 1 月 1 日至 2028 年 12 月 31 日，对原产于加拿大的部分进口商品不加征反歧视措施相关关税。</div>
+    <div class="card-judge"><strong>核心研判：</strong>中加经贸关系延续缓和，本次公告有效期为两年，长于此前的 10 个月，安排稳定性提高。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>公告称，中加开展多轮经贸磋商并达成补充联合安排等共识，加拿大政府宣布延长和扩大对自中国进口部分钢铝产品的加征关税豁免措施。</li><li>此前 2026 年第 13 号公告的有效期为 2026 年 3 月 1 日至 12 月 31 日；本次公告称调整加征关税措施另行公告。</li><li class="li-bg"><span class="k-sub">背景：</span>商务部于 2024 年 9 月就加拿大对华电动车辆和钢铝产品加征关税等措施发起反歧视调查，2025 年 3 月宣布采取加征关税的反歧视措施。</li><li class="li-vw"><span class="k-sub">原声/观点：</span>商务部新闻发言人表示，中方愿与加方一道推动中加经贸关系健康、稳定、可持续发展。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对贸易：相关商品的关税安排延续两年，相关商品贸易预期有望趋稳。</li><li>对政策走向：具体商品范围仍待另行公告，实际覆盖面尚无法评估。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>调整加征关税措施的后续公告及具体商品范围；加拿大对华电动车辆关税的后续安排。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国商务部（Ministry of Commerce of the People&#x27;s Republic of China） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“商务部公告2026年第74号 公布调整对加拿大反歧视措施”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 10:50（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_6ef0dbd9d6d74446bf580df58275fd4a.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.mofcom.gov.cn/</span><wbr><span class="u-tok">zwgk/</span><wbr><span class="u-tok">zcfb/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_6ef0dbd9d6d74446bf580df58275fd4a.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div><div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国商务部（Ministry of Commerce of the People&#x27;s Republic of China） · 中国国务院组成部门 <span class="v-badge">佐证信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“商务部新闻发言人就调整对加拿大反歧视措施答记者问”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 10:52（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_b1aca81936d5470b884d01769e3337a5.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.mofcom.gov.cn/</span><wbr><span class="u-tok">syxwfb/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_b1aca81936d5470b884d01769e3337a5.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对公告有效期与调整依据；具体不加征关税的商品范围原文未列明，待另行公告。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">三、重点行业趋势</h2><details id="item-04" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">04</span><span class="tag lv-high">重点关注</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">国务院常务会议部署“两重”建设，强调加快项目建设和资金拨付</h3>
+    <div class="card-brief">据新华社 12 月 31 日 21:45（北京时间）报道，当日召开的国务院常务会议部署国家重大战略实施和重点领域安全能力建设（“两重”）有关工作。</div>
+    <div class="card-judge"><strong>核心研判：</strong>2027 年开局阶段，重大项目投资仍是扩大内需的重要抓手，重点在加快形成实物工作量。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>会议要求加强“两重”建设与“十五五”规划重大工程和“六张网”建设统筹衔接。</li><li>会议提出优化实施方式、完善全链条管理、加快项目建设和资金拨付，并有效激发民间投资活力。</li><li>新华社报道称，2026 年以来共安排 8000 亿元超长期特别国债资金支持 1417 个重大项目建设。</li><li class="li-bg"><span class="k-sub">背景：</span>支持领域包括科技创新、城市地下管网、重大水利工程、西部陆海新通道、高等教育提质升级等。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对投资：若项目建设和资金拨付按部署加快，有望带动年初基建与相关制造业需求。</li><li>对民间资本：会议强调带动民间投资，实际成效取决于项目回报与参与机制。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>2027 年超长期特别国债发行与项目清单安排；一季度固定资产投资数据。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“国务院常务会议解读丨聚焦“两重”建设 国务院作出重要部署”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 21:45（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/20261231/4b690b04deb448939b207b93b3416599/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">20261231/</span><wbr><span class="u-tok">4b690b04deb448939b207b93b3416599/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对会议部署要点与 8000 亿元、1417 个项目数据；本条依据新华社解读报道，未取得会议通稿全文。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">四、战略新兴产业</h2><details id="item-05" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">05</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">188 项国家标准元旦起实施，含组合驾驶辅助强制性安全要求</h3>
+    <div class="card-brief">新华社 12 月 31 日 20:45（北京时间）报道，2027 年 1 月 1 日起 55 项强制性国家标准和 133 项推荐性国家标准开始实施。</div>
+    <div class="card-judge"><strong>核心研判：</strong>智能网联汽车驾驶辅助系统的安全验证和产品迭代，将受到统一强制性安全要求约束。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准规定了领航组合驾驶、基础单车道和基础多车道组合驾驶等辅助系统的安全要求。</li><li>《汽车车门把手安全技术要求》强制性国家标准针对车辆断电、碰撞等情况下的门把手安全风险作出规定。</li><li>《儿童手表安全技术要求》强制性国家标准同时涵盖硬件安全以及网络安全、个人信息保护等软件与使用安全要求。</li><li class="li-bg"><span class="k-sub">背景：</span>此批标准还包括建筑材料及制品燃烧性能分级等强制性国家标准。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对汽车产业：驾驶辅助与门把手设计同时纳入强制性要求，相关车型的验证与改款成本可能上升。</li><li>对消费电子：儿童手表标准将网络安全与内容安全纳入强制要求，行业合规门槛提高。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>车企对现有车型合规调整的公开说明；监管部门对组合驾驶辅助产品的抽查与准入安排。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2027年1月1日起 一批国家标准开始实施”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2026-12-31 20:45（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.xinhuanet.com/20261231/f2ee50789de34ace958f14f23704280e/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.xinhuanet.com/</span><wbr><span class="u-tok">20261231/</span><wbr><span class="u-tok">f2ee50789de34ace958f14f23704280e/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对标准数量与重点标准内容；各标准对既有车型的过渡期安排原文未列明。</span></div>
+</div>
+  </div>
+</details></section><footer>内容根据公开原始信息整理，经多模型交叉审核，可能有误或过时，仅供参考，不构成投资建议，请以原始出处为准。文中原文网址均为完整连续字符，排版换行处不含空格，可点击直达或复制链接地址，也可凭发布主体与原文标题自行检索核实。</footer></div><script>
+(function(){
+  var fs=document.getElementById('fsBtn');
+  if(fs){fs.addEventListener('click',function(){var on=document.body.classList.toggle('large');fs.setAttribute('aria-pressed',on?'true':'false');fs.textContent=on?'A+ / A':'A / A+';});}
+  var exp=document.getElementById('expBtn');
+  if(exp){exp.addEventListener('click',function(){var ds=document.querySelectorAll('details.web-card');var anyClosed=Array.from(ds).some(function(d){return !d.open;});ds.forEach(function(d){d.open=anyClosed;});exp.textContent=anyClosed?'全部收起':'全部展开';});}
+  var pr=document.getElementById('prBtn');
+  if(pr){pr.addEventListener('click',function(){window.print();});}
+  document.querySelectorAll('a.toc-item').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&el.tagName==='DETAILS'){el.open=true;}});});
+  var opened=[];
+  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.web-card').forEach(function(x){if(!x.open){opened.push(x);x.open=true;}});});
+  window.addEventListener('afterprint',function(){opened.forEach(function(x){x.open=false;});opened=[];});
+})();
+</script></body></html>
