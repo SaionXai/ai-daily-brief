@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日研判｜AI·宏观·产业动态｜2027 年 1 月 2 日</title><style>
+:root {
+  --navy: #18304B; --red: #8C1D18; --ink: #1E201E; --sub: #555555;
+  --line: #CCCCCC; --line-soft: #E3DFD7; --paper: #F7F4EE; --sheet: #FFFEFA; --tint: #F4F1EB; --fs: 16.5px;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: var(--fs); line-height: 1.65; font-variant-numeric: tabular-nums;
+}
+body.large { --fs: 18.5px; }
+.sheet {
+  max-width: 780px; margin: 0 auto;
+  background: var(--sheet);
+  padding: 20px 22px 40px;
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+}
+h1, h2, h3, .mast-title, .ov-judge, .toc-title, .card-title {
+  font-family: "Noto Serif CJK SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+}
+a { color: var(--navy); text-decoration: none; }
+.web-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--line-soft); padding: 6px 0 10px; margin-bottom: 14px; font-size: 14px;
+}
+.web-tools .web-sw { margin-left: auto; display: flex; gap: 6px; }
+.web-tools button {
+  font: inherit; font-size: 13.5px; color: var(--navy); background: transparent;
+  border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; border-radius: 2px;
+}
+.web-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.mast { border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 10px; }
+.mast-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mast-title { font-size: 24px; line-height: 1.2; color: var(--navy); font-weight: 700; letter-spacing: .06em; margin: 0; }
+.mast-date { font-size: 14px; color: var(--navy); font-weight: 600; }
+.mast-sub { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--sub); font-size: 12.5px; margin-top: 3px; }
+.ov-box { margin-bottom: 12px; }
+.ov-lbl { font-size: 12px; color: var(--red); font-weight: 700; letter-spacing: .1em; margin: 6px 0 3px; }
+.ov-judge {
+  margin: 0; padding: 7px 11px; border-left: 3px solid var(--navy);
+  font-size: 16px; line-height: 1.5; font-weight: 700; color: var(--ink);
+  background: var(--tint);
+}
+.inline-jump {
+  font-family: "Noto Sans CJK SC", sans-serif; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-left: 6px; white-space: nowrap; border-bottom: 0.75px dotted var(--navy);
+}
+.ov-grid { display: block; margin-top: 4px; }
+.ov-chg { margin: 2px 0 4px; padding-left: 1.35em; font-size: 13.5px; line-height: 1.5; }
+.ov-chg li { margin: 2px 0; }
+.ov-unc { margin: 0; padding: 4px 10px; border-left: 2.5px solid var(--red); font-size: 13.5px; line-height: 1.48; }
+.toc-sec { margin-top: 10px; }
+.toc-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1.5px solid var(--navy); border-bottom: 0.75px solid var(--navy);
+  padding: 4px 0; margin-bottom: 6px;
+  font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; color: var(--navy);
+}
+.toc-hint { font-family: "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 400; color: var(--sub); }
+.toc-group { margin-bottom: 6px; }
+.toc-ghead { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: .06em; padding: 3px 0 2px; border-bottom: 0.5px solid var(--line); margin-bottom: 2px; }
+.toc-item { display: block; padding: 4px 0; border-bottom: 0.5px solid #EAEAEA; color: var(--ink); }
+.toc-item:last-child { border-bottom: 0; }
+.toc-is-lead { border-left: 2px solid var(--navy); padding-left: 6px; }
+.toc-main { display: flex; align-items: baseline; gap: 6px; }
+.toc-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14px; flex-shrink: 0; width: 20px; }
+.toc-title { font-weight: 700; font-size: 14.5px; line-height: 1.35; color: var(--ink); flex: 1; min-width: 0; }
+.toc-pg { flex-shrink: 0; width: 28px; text-align: right; font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.toc-sub { padding-left: 26px; font-size: 11.5px; color: var(--sub); line-height: 1.35; margin-top: 1px; }
+.toc-lead-mark { color: var(--navy); font-weight: 700; }
+.tag { display: inline-block; font-family: "Noto Sans CJK SC", sans-serif; font-size: 10.5px; line-height: 1.25; padding: 1px 5px; border-radius: 1.5px; font-weight: 700; flex-shrink: 0; vertical-align: baseline; }
+.lv-high { background: var(--red); color: #fff; border: 0.75px solid var(--red); }
+.lv-mid { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); }
+.lv-low { background: transparent; color: var(--sub); border: 0; padding-left: 0; font-weight: 600; }
+.tag-lead { background: #fff; color: var(--navy); border: 0.75px solid var(--navy); font-weight: 700; }
+.sec-bar { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid var(--navy); padding-bottom: 3px; margin: 16px 0 8px; }
+.sec-bar h2 { font-size: 17px; color: var(--navy); margin: 0; font-weight: 700; letter-spacing: .04em; }
+.back-toc { font-size: 11px; color: var(--sub); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.lead-box { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.lead-title { font-size: 16px; color: var(--ink); margin: 4px 0 6px; line-height: 1.4; }
+.lead-body p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+.lead-k { color: var(--navy); margin-right: 6px; }
+.lead-refs { margin-top: 6px; font-size: 12.5px; color: var(--sub); }
+.lead-refs a { color: var(--navy); font-weight: 600; border-bottom: 0.75px dotted var(--navy); }
+.blk-sec { margin-top: 12px; }
+.blk-title { font-size: 15px; color: var(--navy); margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--navy); font-weight: 700; letter-spacing: .04em; break-after: avoid; page-break-after: avoid; }
+.card { padding: 8px 0 12px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.card-top { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.card-meta { display: flex; align-items: baseline; gap: 7px; font-size: 12px; color: var(--sub); margin-bottom: 2px; }
+.card-meta .back-toc { margin-left: auto; }
+.card-no { font-family: "Noto Serif CJK SC", serif; color: var(--red); font-weight: 700; font-size: 14.5px; }
+.card-cred { color: var(--sub); }
+.card-title { font-size: 17px; line-height: 1.38; color: var(--ink); margin: 2px 0 4px; font-weight: 700; }
+.card-brief { font-size: 14.5px; color: #333; margin: 3px 0 4px; }
+.card-judge { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0 6px; padding: 4px 9px; border-left: 2.5px solid var(--navy); }
+.sub-lbl { font-size: 11.5px; font-weight: 700; color: var(--navy); letter-spacing: .08em; margin: 6px 0 2px; break-after: avoid; page-break-after: avoid; }
+.card-facts { break-before: avoid; page-break-before: avoid; }
+.card-facts ul, .card-ana ul { margin: 2px 0 4px; padding-left: 1.3em; font-size: 13.5px; line-height: 1.52; }
+.card-facts li, .card-ana li { margin: 2.5px 0; }
+.li-bg, .li-vw { color: #333333; }
+.k-sub { color: var(--sub); font-weight: 600; }
+.card-ana { border-left: 2px solid var(--navy); padding-left: 9px; margin: 6px 0; }
+.card-watch { font-size: 13px; color: #333; margin-top: 3px; line-height: 1.48; }
+.k-watch { color: var(--navy); font-weight: 700; }
+.verify-box { margin-top: 7px; padding: 6px 0 2px 9px; border-top: 0.75px solid var(--line); border-left: 2px solid #999999; font-size: 11.5px; line-height: 1.45; color: var(--sub); break-inside: avoid; page-break-inside: avoid; }
+.v-head { font-weight: 700; color: var(--navy); font-size: 11.5px; margin-bottom: 3px; letter-spacing: .04em; }
+.v-cred { font-weight: 400; color: var(--sub); }
+.v-src { margin-bottom: 4px; }
+.v-src:last-of-type { margin-bottom: 2px; }
+.v-row, .v-note { display: flex; align-items: baseline; gap: 8px; margin: 1.5px 0; }
+.v-k { flex-shrink: 0; width: 58px; white-space: nowrap; color: #666666; font-weight: 600; }
+.v-v { flex: 1; min-width: 0; color: #2B2B2B; }
+.v-orig { font-style: normal; color: #1E201E; }
+.v-badge { display: inline-block; font-size: 10px; color: var(--sub); border: 0.5px solid #BBBBBB; padding: 0 4px; border-radius: 1.5px; margin-left: 4px; }
+.u-tok { white-space: nowrap; }
+.source-url {
+  display: inline; font-family: "DejaVu Sans Mono", "Liberation Mono", "Noto Sans Mono", monospace;
+  font-size: 11px; line-height: 1.38; color: var(--navy);
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; font-variant-ligatures: none;
+  border-bottom: 0.6px dotted var(--navy); text-decoration: none;
+}
+details.web-card summary { cursor: pointer; list-style: none; }
+details.web-card summary::-webkit-details-marker { display: none; }
+details.web-card summary::after { content: "展开详文与信源核验 ＋"; display: block; color: var(--navy); font-size: 13px; margin-top: 4px; }
+details.web-card[open] summary::after { content: "收起 －"; }
+.web-body { margin-top: 6px; }
+.nodes-sec { margin-top: 14px; break-inside: avoid; page-break-inside: avoid; }
+.nodes-list { list-style: none; padding: 0; margin: 4px 0; }
+.node-item { display: flex; gap: 12px; padding: 6px 0; border-bottom: 0.75px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+.node-when { flex-shrink: 0; width: 112px; white-space: nowrap; color: var(--navy); font-weight: 700; font-size: 13px; }
+.node-main { flex: 1; min-width: 0; font-size: 13px; line-height: 1.48; }
+.node-what { color: var(--ink); font-weight: 600; }
+.node-st { font-weight: 400; color: var(--sub); font-size: 11.5px; }
+.node-meta { font-size: 11.5px; color: var(--sub); margin-top: 1.5px; }
+.wk-list { padding-left: 1.3em; margin: 6px 0; font-size: 13px; }
+.after-cut { margin-top: 8px; padding: 5px 9px; border-left: 2px solid var(--line); font-size: 12px; color: var(--sub); }
+footer { margin-top: 14px; padding-top: 7px; border-top: 0.75px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--sub); }
+@page {
+  size: A4 portrait;
+  margin: 13mm 15mm 14mm 15mm;
+  @bottom-left { content: "每日研判 · 2027-01-02"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+  @bottom-right { content: "第 " counter(page) " / " counter(pages) " 页"; font-family: "Noto Sans CJK SC", sans-serif; font-size: 8pt; color: #666666; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+@media print {
+  body { background: #fff; font-size: 10pt; line-height: 1.5; }
+  .sheet { max-width: none; border: 0; padding: 0; }
+  .web-tools, details.web-card summary::after { display: none !important; }
+  .page-one { break-after: page; page-break-after: always; }
+  .mast { padding-bottom: 4px; margin-bottom: 7px; }
+  .mast-title { font-size: 20pt; }
+  .mast-date { font-size: 10.5pt; }
+  .mast-sub { font-size: 8.5pt; }
+  .ov-box { margin-bottom: 8px; }
+  .ov-lbl { font-size: 8.5pt; margin: 4px 0 2px; }
+  .ov-judge { font-size: 11.5pt; line-height: 1.45; padding: 5px 9px; }
+  .inline-jump { font-size: 8.5pt; }
+  .ov-chg { font-size: 9.5pt; line-height: 1.45; }
+  .ov-unc { font-size: 9.5pt; line-height: 1.42; padding: 3px 8px; }
+  .toc-sec { margin-top: 7px; }
+  .toc-head { font-size: 11pt; padding: 3px 0; margin-bottom: 4px; }
+  .toc-hint { font-size: 8pt; }
+  .toc-group { margin-bottom: 4px; }
+  .toc-ghead { font-size: 8.8pt; padding: 2px 0 1px; }
+  .toc-item { padding: 3.2px 0; }
+  .toc-no { font-size: 10pt; width: 17px; }
+  .toc-title { font-size: 10.8pt; line-height: 1.3; }
+  .toc-pg { font-size: 9pt; width: 24px; }
+  .toc-sub { padding-left: 23px; font-size: 8.2pt; }
+  .tag { font-size: 7.5pt; padding: 0.5px 4px; }
+  .sec-bar { margin: 0 0 6px; }
+  .sec-bar h2 { font-size: 13pt; }
+  .lead-box { margin-bottom: 10px; padding-bottom: 7px; }
+  .lead-title { font-size: 12pt; margin: 3px 0 4px; }
+  .lead-body p { font-size: 9.8pt; line-height: 1.5; margin: 3px 0; }
+  .lead-refs { font-size: 9pt; margin-top: 4px; }
+  .blk-sec { margin-top: 8px; }
+  .blk-title { font-size: 11.5pt; margin: 8px 0 4px; }
+  .card { padding: 4.5px 0 7px; margin-bottom: 3px; orphans: 2; widows: 2; }
+  .card-meta { font-size: 8.4pt; }
+  .card-no { font-size: 10.5pt; }
+  .card-title { font-size: 12.2pt; line-height: 1.32; margin: 1px 0 2.5px; }
+  .card-judge { font-size: 9.5pt; line-height: 1.42; padding: 2.5px 8px; margin: 2.5px 0 3.5px; }
+  .sub-lbl { font-size: 8.3pt; margin: 3.5px 0 1px; }
+  .card-facts ul, .card-ana ul { font-size: 9.3pt; line-height: 1.43; margin: 1px 0 2.5px; }
+  .card-facts li, .card-ana li { margin: 1px 0; }
+  .card-ana { margin: 3.5px 0 4px; padding-left: 8px; }
+  .card-watch { font-size: 9pt; }
+  .verify-box { margin-top: 4px; padding: 3.5px 0 1px 8px; font-size: 8.2pt; line-height: 1.38; }
+  .v-head { font-size: 8.3pt; margin-bottom: 1.5px; }
+  .v-k { width: 48px; white-space: nowrap; }
+  .v-badge { font-size: 7pt; }
+  .source-url { font-size: 8.2pt; line-height: 1.32; }
+  .nodes-sec { margin-top: 8px; }
+  .node-item { padding: 4px 0; }
+  .node-when { width: 106px; white-space: nowrap; font-size: 9.2pt; }
+  .node-main { font-size: 9.2pt; }
+  .node-st, .node-meta { font-size: 8.2pt; }
+  .after-cut { font-size: 8.5pt; padding: 4px 8px; }
+  footer { font-size: 8pt; margin-top: 10px; padding-top: 5px; }
+}
+</style></head>
+<body><div class="sheet"><div class="web-tools">
+  <a href="#toc">总览目录</a>
+  <a href="#lead">今日主线</a>
+  <a href="#nodes">未来7天</a>
+  <div class="web-sw">
+    <button type="button" id="expBtn">全部展开</button>
+    <button type="button" id="fsBtn" aria-pressed="false">A / A+</button>
+    <button type="button" id="prBtn">打印版</button>
+  </div>
+</div><section id="toc" class="page-one">
+  <header class="mast">
+    <div class="mast-top"><h1 class="mast-title">每日研判</h1><span class="mast-date">2027 年 1 月 2 日</span></div>
+    <div class="mast-sub"><span>AI · 宏观 · 产业动态</span><span>覆盖：北京时间 2027 年 1 月 1 日 03:50 至 2027 年 1 月 2 日 03:50</span><span>截点：北京时间 2027-01-02 03:50</span><span>精选 9 条</span></div>
+  </header>
+  <div class="ov-box">
+    <div class="ov-lbl">今日总判断</div>
+    <p class="ov-judge">2027年开局，全球贸易规则出现分化，人工智能监管与相关产业需求同步推进。 <a class="inline-jump" href="#lead">查看主线研判 →</a></p>
+    <div class="ov-grid">
+      <div class="ov-col"><div class="ov-lbl">较昨日实质变化</div><ol class="ov-chg"><li>美国决定提高加拿大汽车关税，中国商务部反对美国网联汽车法案，欧盟与印度尼西亚贸易协定开始适用。</li><li>纽约州前沿人工智能安全法生效，韩国芯片出口创单月纪录。</li></ol></div>
+      <div class="ov-col ov-col-unc"><div class="ov-lbl">最大不确定性</div><p class="ov-unc">美国新增关税的具体生效时间和中国反制措施的范围仍未公布。</p></div>
+    </div>
+  </div>
+  <div class="toc-sec">
+    <div class="toc-head">
+      <span>本期全部标题速览</span>
+      <span class="toc-hint">按四大板块顺序编号 · 点击标题跳转详文</span>
+    </div>
+    <div class="toc-group"><div class="toc-ghead">一、AI 前沿</div><a class="toc-item" href="#item-01">
+  <div class="toc-main"><span class="toc-no">01</span><span class="tag lv-high">重点</span><span class="toc-title">纽约州前沿人工智能安全法生效，重大安全事件须72小时内报告</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">纽约州州长 · 英文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">二、全球宏观经济</div><a class="toc-item toc-is-lead" href="#item-02">
+  <div class="toc-main"><span class="toc-no">02</span><span class="tag lv-high">重点</span><span class="toc-title">美国签署公告，将对加拿大乘用车及核心零部件加征关税至35%</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 美国白宫 · 英文一手 · 官方已确认</div>
+</a><a class="toc-item toc-is-lead" href="#item-03">
+  <div class="toc-main"><span class="toc-no">03</span><span class="tag lv-high">重点</span><span class="toc-title">欧盟与印度尼西亚贸易及投资协定开始临时适用</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 欧盟委员会 · 英文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-04">
+  <div class="toc-main"><span class="toc-no">04</span><span class="toc-title">英国延长燃油税减免，恢复2英镑巴士票价上限</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">英国财政部 · 英文一手 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">三、重点行业趋势</div><a class="toc-item toc-is-lead" href="#item-05">
+  <div class="toc-main"><span class="toc-no">05</span><span class="tag lv-high">重点</span><span class="toc-title">商务部反对美国网联汽车安全法案成法，称将适时公布反制措施</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 中国商务部 · 中文一手 · 官方已确认</div>
+</a><a class="toc-item toc-is-lead" href="#item-06">
+  <div class="toc-main"><span class="toc-no">06</span><span class="tag lv-high">重点</span><span class="toc-title">韩国12月出口同比增103.3%至1413亿美元，芯片出口创纪录</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub"><span class="toc-lead-mark">主线</span> · 韩国产业通商部 · 韩文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-07">
+  <div class="toc-main"><span class="toc-no">07</span><span class="toc-title">2026年全国电影票房341.1亿元，平均票价降至近年低点</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 官方已确认</div>
+</a></div><div class="toc-group"><div class="toc-ghead">四、战略新兴产业</div><a class="toc-item" href="#item-08">
+  <div class="toc-main"><span class="toc-no">08</span><span class="toc-title">美国新航天授权法将国际空间站使用政策延长至2032年</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">美国航天局 · 英文一手 · 官方已确认</div>
+</a><a class="toc-item" href="#item-09">
+  <div class="toc-main"><span class="toc-no">09</span><span class="toc-title">新版医保目录实施，CAR-T疗法在北京进入医保支付</span><span class="toc-pg web-go">→</span></div>
+  <div class="toc-sub">新华社 · 官方通讯社 · 官方已确认</div>
+</a></div>
+  </div>
+</section><section id="lead" class="lead-box">
+  <div class="sec-bar"><h2>今日主线研判</h2></div>
+  <h3 class="lead-title">年初贸易政策分化，加征关税与新增降税并存</h3>
+  <div class="lead-body"><p><strong class="lead-k">前情</strong>2026年末，美国与加拿大贸易谈判未达成协议，美国国会通过网联汽车安全法案；欧盟与印度尼西亚则已签署贸易和投资协定。</p><p><strong class="lead-k">今日新增</strong>美国签署对加拿大汽车加征关税的公告，商务部表示将就美国网联汽车法案采取反制，欧盟与印度尼西亚协定开始临时适用。</p><p><strong class="lead-k">传导边界</strong>所引来源尚未提供本轮新增措施实施后对汽车、芯片等产品实际贸易量影响的数据。</p></div>
+  <div class="lead-refs">关联详文：<a href="#item-02">第 02 条</a> · <a href="#item-05">第 05 条</a> · <a href="#item-03">第 03 条</a> · <a href="#item-06">第 06 条</a></div>
+</section><section class="blk-sec"><h2 class="blk-title">一、AI 前沿</h2><details id="item-01" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">01</span><span class="tag lv-high">重点关注</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">纽约州前沿人工智能安全法生效，重大安全事件须72小时内报告</h3>
+    <div class="card-brief">纽约州州长办公室1月1日宣布，负责任人工智能安全与教育法（RAISE Act）当日生效。在纽约州运营的前沿人工智能开发者须登记并履行安全和透明度要求。</div>
+    <div class="card-judge"><strong>核心研判：</strong>前沿模型开发从企业自律进一步转向州级强制报告。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>重大安全事件须在72小时内报告；如事件构成迫在眉睫的死亡或严重人身伤害风险，须在24小时内通知有关部门。发布新模型或有实质差异的前沿模型时，须公布透明度报告。</li><li>纽约州公布已登记的大型前沿开发者包括Anthropic、Google、Meta、Microsoft、OpenAI及SpaceX Super Intelligence。大型前沿开发者还须每季度提交灾难性风险评估。</li><li>来源仅标注发布日期2027年1月1日，时区为美国东部时间（America/New_York）。</li><li class="li-bg"><span class="k-sub">背景：</span>该法由设在纽约州金融服务局的数字创新、治理、诚信与信任办公室负责实施；统一报告门户已于2026年11月上线。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对开发者：登记、风险披露和事件报告成为在纽约州开展业务的固定合规事项，大型开发者承担的义务更多。</li><li>对监管：州级规则的实际约束力取决于后续事件报告和执法情况，目前尚无实施后的统计。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>已登记开发者公布的安全框架与透明度报告；自2028年起，纽约州每年发布事件报告汇总。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">美国纽约州州长办公室（Office of the Governor of New York） · 美国州政府机构 · 纽约州州长办公室官网（governor.ny.gov） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Governor Hochul Holds AI Developers Accountable as New York’s Nation-Leading RAISE Act Now in Effect”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.governor.ny.gov/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">governor</span><wbr><span class="u-tok">-hochul</span><wbr><span class="u-tok">-holds</span><wbr><span class="u-tok">-ai</span><wbr><span class="u-tok">-developers</span><wbr><span class="u-tok">-accountable</span><wbr><span class="u-tok">-new</span><wbr><span class="u-tok">-yorks</span><wbr><span class="u-tok">-nation</span><wbr><span class="u-tok">-leading</span><wbr><span class="u-tok">-raise</span><wbr><span class="u-tok">-act</span><wbr><span class="u-tok">-now</span><wbr><span class="u-tok">-effect</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对生效日期、报告时限、开发者义务和登记名单；对法律领先程度的评价属于纽约州官员的表态。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">二、全球宏观经济</h2><details id="item-02" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">02</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">美国签署公告，将对加拿大乘用车及核心零部件加征关税至35%</h3>
+    <div class="card-brief">白宫发布情况说明称，美国总统12月31日签署公告，将对加拿大进口乘用车的关税从25%提高至35%，加拿大核心汽车零部件也将适用35%关税。</div>
+    <div class="card-judge"><strong>核心研判：</strong>北美汽车跨境供应链面临新的成本上升压力。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>符合美墨加协定优惠待遇的加拿大乘用车和核心零部件，仅对其中非美国成分的价值征收该关税。</li><li>新关税将在美国商务部于联邦公报发布通知后一周内生效。</li><li>白宫称此举是为应对加拿大针对美国汽车业的报复性关税，依据为1962年贸易扩展法第232条。</li><li class="li-bg"><span class="k-sub">背景：</span>据英国广播公司报道，加拿大总理卡尼称加征关税完全不合理，并认为其违反美墨加协定下的义务。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对汽车业：零部件多次跨境的生产方式意味着，即使只对非美国成分计税，进口商的成本和原产地核算压力仍可能增加。</li><li>对贸易关系：具体生效时间取决于美国商务部通知的发布，目前白宫文件未给出固定日期。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>美国商务部在联邦公报发布的通知；加拿大对新增关税的回应及两国贸易谈判。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">The White House <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 05:36（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.whitehouse.gov/</span><wbr><span class="u-tok">fact</span><wbr><span class="u-tok">-sheets/</span><wbr><span class="u-tok">2026/</span><wbr><span class="u-tok">12/</span><wbr><span class="u-tok">fact</span><wbr><span class="u-tok">-sheet</span><wbr><span class="u-tok">-president</span><wbr><span class="u-tok">-donald</span><wbr><span class="u-tok">-j</span><wbr><span class="u-tok">-trump</span><wbr><span class="u-tok">-takes</span><wbr><span class="u-tok">-action</span><wbr><span class="u-tok">-to</span><wbr><span class="u-tok">-bolster</span><wbr><span class="u-tok">-the</span><wbr><span class="u-tok">-american</span><wbr><span class="u-tok">-automobile</span><wbr><span class="u-tok">-sector</span><wbr><span class="u-tok">-by</span><wbr><span class="u-tok">-increasing</span><wbr><span class="u-tok">-tariffs</span><wbr><span class="u-tok">-on</span><wbr><span class="u-tok">-canadian</span><wbr><span class="u-tok">-passenger</span><wbr><span class="u-tok">-vehicles</span><wbr><span class="u-tok">-and</span><wbr><span class="u-tok">-core</span><wbr><span class="u-tok">-automobile</span><wbr><span class="u-tok">-parts/</span></a></span></div>
+</div><div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">英国广播公司新闻（BBC News） · 英国公共广播新闻机构（原发媒体报道） <span class="v-badge">佐证信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Trump raises US auto tariffs on Canada in trade war escalation”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 07:17（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.bbc.co.uk/news/articles/cxr556j571y1o" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.bbc.co.uk/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">articles/</span><wbr><span class="u-tok">cxr556j571y1o</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对白宫公布的税率、豁免计税方式和生效条件；加拿大总理的表态为英国广播公司转述。关税尚未说明实际影响规模。</span></div>
+</div>
+  </div>
+</details><details id="item-03" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">03</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">欧盟与印度尼西亚贸易及投资协定开始临时适用</h3>
+    <div class="card-brief">欧盟委员会1月1日宣布，欧盟与印度尼西亚的全面经济伙伴关系协定和投资保护协定当日起临时适用。印度尼西亚对欧盟商品的80%税目即日起开放。</div>
+    <div class="card-judge"><strong>核心研判：</strong>欧盟工业品和农产品进入印度尼西亚市场的关税条件立即改善。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>机械、电气设备以及多数化工产品和药品立即免关税；多项欧盟农产品和食品也取消关税。</li><li>欧盟委员会称，长期将取消98.5%税目的进口关税，预计欧盟出口商每年节省超过6亿欧元关税。</li><li class="li-bg"><span class="k-sub">背景：</span>双方于2026年11月21日签署协定，欧洲议会12月16日同意。印度尼西亚于2026年12月31日退出普惠制，新协定次日开始适用。来源日期为布鲁塞尔当地日期，时区Europe/Brussels。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对双边贸易：新协定衔接普惠制退出，降低了两地企业关税待遇中断的风险。</li><li>对市场竞争：可再生能源技术、电动汽车和电子产品被列为投资重点领域，欧盟企业在印度尼西亚的竞争条件得到改善。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>协定从临时适用转为全面生效的批准进程；双方首批贸易数据。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">欧盟委员会（European Commission） · 欧盟机构 · 欧盟委员会官网（commission.europa.eu） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“EU-Indonesia trade and investment agreements start applying”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">ec.europa.eu/</span><wbr><span class="u-tok">commission/</span><wbr><span class="u-tok">presscorner/</span><wbr><span class="u-tok">detail/</span><wbr><span class="u-tok">en/</span><wbr><span class="u-tok">ip</span><wbr><span class="u-tok">_26</span><wbr><span class="u-tok">_2912</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对临时适用日期、即时降税范围和签署进程；每年节省关税及未来贸易增长均为欧盟委员会的预测。</span></div>
+</div>
+  </div>
+</details><details id="item-04" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">04</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">英国延长燃油税减免，恢复2英镑巴士票价上限</h3>
+    <div class="card-brief">英国政府1月1日宣布，5便士燃油税减免再延长六个月，英格兰伦敦以外地区单程巴士票价上限恢复为2英镑。政府同时将在1月发放家庭能源补助。</div>
+    <div class="card-judge"><strong>核心研判：</strong>英国正以短期财政措施缓冲居民生活成本压力。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>2英镑巴士单程票价上限适用于今年剩余时间。</li><li>约2000万个英格兰A至D市政税档次家庭将获得每户100英镑能源补助，覆盖英格兰约80%的家庭；电费增值税减免延长至2027年6月30日。</li><li class="li-bg"><span class="k-sub">背景：</span>英国政府表示，全球冲突推高的能源成本等加重了家庭负担。该公告由英国财政部、英国首相府和英国能源安全与净零排放部等联合发布。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对居民消费：交通和能源支出减免可直接减轻部分家庭负担，但多项措施有明确期限。</li><li>对财政政策：该公告未披露整套措施的财政总成本，其对公共财政的影响尚无法据此判断。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>家庭能源补助的发放情况；英国后续通胀与能源价格数据。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">英国财政部、英国首相府、英国能源安全与净零排放部（HM Treasury; Prime Minister&#x27;s Office, No 10; Department for Energy Security and Net Zero） · 英国政府部门联合发布 · 英国政府官网（gov.uk） <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“Support to give millions breathing space comes into force”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 18:22（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.gov.uk/</span><wbr><span class="u-tok">government/</span><wbr><span class="u-tok">news/</span><wbr><span class="u-tok">support</span><wbr><span class="u-tok">-to</span><wbr><span class="u-tok">-give</span><wbr><span class="u-tok">-millions</span><wbr><span class="u-tok">-breathing</span><wbr><span class="u-tok">-space</span><wbr><span class="u-tok">-comes</span><wbr><span class="u-tok">-into</span><wbr><span class="u-tok">-force</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对燃油税、巴士票价和家庭能源补助的内容；节省金额属于英国政府的估算。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">三、重点行业趋势</h2><details id="item-05" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">05</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">商务部反对美国网联汽车安全法案成法，称将适时公布反制措施</h3>
+    <div class="card-brief">商务部新闻发言人1月1日就美国《2026年网联汽车安全法案》成法答记者问，表示坚决反对，并将适时公布反制措施。</div>
+    <div class="card-judge"><strong>核心研判：</strong>中美汽车及智能网联产业的贸易摩擦进一步升温。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>商务部新闻发言人表示，美方做法是单边主义、保护主义措施，违反世贸组织最惠国待遇、国民待遇等基本原则。</li><li>发言人称，中方将坚决采取反制措施，切实保护中国企业的正当权益。</li><li class="li-bg"><span class="k-sub">背景：</span>据商务部答问中的提问，白宫网站于美东时间12月31日宣布，美国总统已于12月30日签署该法案。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对汽车产业：在美销售或参与美国供应链的中国网联汽车及相关企业，面临的市场准入不确定性增加。</li><li>对双边经贸：商务部此次未说明反制措施的具体内容和时间，实际影响范围尚待后续公布。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>商务部后续公布的反制措施及其涉及范围。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">中华人民共和国商务部（Ministry of Commerce of the People&#x27;s Republic of China） · 中国国务院组成部门 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 12:00（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.mofcom.gov.cn/syxwfb/art/2027/art_2a85ebda58ee4f839532a50eb5093383.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.mofcom.gov.cn/</span><wbr><span class="u-tok">syxwfb/</span><wbr><span class="u-tok">art/</span><wbr><span class="u-tok">2027/</span><wbr><span class="u-tok">art</span><wbr><span class="u-tok">_2a85ebda58ee4f839532a50eb5093383.ht</span><wbr><span class="u-tok">ml</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对商务部答问全文；对法案的定性为商务部官方立场，反制措施尚未公布。</span></div>
+</div>
+  </div>
+</details><details id="item-06" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">06</span><span class="tag lv-high">重点关注</span><span class="tag tag-lead">主线</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">韩国12月出口同比增103.3%至1413亿美元，芯片出口创纪录</h3>
+    <div class="card-brief">韩国产业通商部1月1日发布，2026年12月韩国出口额为1413亿美元，同比增长103.3%，创单月纪录。半导体出口744.5亿美元，同比增长258.5%。</div>
+    <div class="card-judge"><strong>核心研判：</strong>人工智能基础设施投资仍是韩国出口增长的主要动力。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>12月进口797.2亿美元，同比增长39.0%；贸易顺差615.8亿美元。按工作日折算的日均出口为58.9亿美元，同比增长103.3%。原文未披露2025年12月对应的出口额和日均出口额。</li><li>计算机出口106.7亿美元，同比增长421.9%，韩国产业通商部称人工智能服务器用企业级固态硬盘需求持续旺盛；显示器和无线通信设备出口分别下降5.2%和13.3%。</li><li>2026年全年出口约1.1931万亿美元，同比增长68.2%，首次超过1万亿美元。</li><li class="li-bg"><span class="k-sub">背景：</span>韩国产业通商部将12月半导体出口增长归因于人工智能基础设施投资需求持续，以及年末出货集中。</li><li class="li-bg"><span class="k-sub">背景：</span>来源标注发布日期为2027年1月1日（韩国当地日期，Asia/Seoul），未列精确时刻。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对半导体行业：半导体出口额超过韩国12月出口总额的一半，出口总量对芯片周期的依赖较高。</li><li>对后续走势：年末集中出货推高了12月数据，若1月出货回落，单月增幅可能收窄；12月部分存储芯片固定价格较11月下降。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>韩国2027年1月出口数据；存储芯片价格及人工智能服务器需求。</div><div class="card-watch"><span class="k-watch">可核验判断：</span>倾向认为韩国产业通商部下一次公布的2027年1月月度数据中，半导体仍将是韩国金额最大的出口品类；修正条件：1月数据中其他单一品类出口额超过半导体。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">韩国产业通商部（Ministry of Trade, Industry and Resources） · 韩国中央政府部门 · 韩国产业通商部官网（motir.go.kr） <span class="v-badge">主信源 · 原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“2026년 12월 및 연간 수출입 동향”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01（来源当地日期，原文未标精确时刻）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&amp;pageIndex=1" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.motir.go.kr/</span><wbr><span class="u-tok">kor/</span><wbr><span class="u-tok">article/</span><wbr><span class="u-tok">ATCL3f49a5a8c/</span><wbr><span class="u-tok">172611/</span><wbr><span class="u-tok">view</span><wbr><span class="u-tok">?mno</span><wbr><span class="u-tok">=</span><wbr><span class="u-tok">&amp;pageIndex</span><wbr><span class="u-tok">=1</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对12月及全年进出口数据、分品类数据和日均出口；增长原因采用韩国产业通商部的说明。</span></div>
+</div>
+  </div>
+</details><details id="item-07" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">07</span><span class="tag lv-low">行业动态</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">2026年全国电影票房341.1亿元，平均票价降至近年低点</h3>
+    <div class="card-brief">国家电影局1月1日发布数据，2026年全国电影总票房341.1亿元，观影人次8.69亿。平均票价39.25元，为2021年以来最低。</div>
+    <div class="card-judge"><strong>核心研判：</strong>电影市场以较低票价和增加银幕拓展消费。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>国产影片票房254.16亿元，占比74.51%。</li><li>城市院线净增银幕2886块，银幕总数达到96073块；2026年有40部虚拟现实电影获得“龙标”。</li><li class="li-bg"><span class="k-sub">背景：</span>新华社报道称，电影院正拓展体育赛事直播、文创和线下演出等非票业务。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对影院经营：若观影需求增长未能跟上银幕扩张，单个影厅的收入和上座率可能承压；所引报道未提供相关可比数据。</li><li>对内容制作：国产影片占据票房主体，人工智能和虚拟现实等新技术开始进入电影制作环节。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>2027年元旦档和春节档票房；影院非票业务的发展情况。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“新华社权威快报丨我国2026年电影总票房为341.1亿元”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 10:19（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/fortune/20270101/a280040280ce4590b0984350758642ee/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">fortune/</span><wbr><span class="u-tok">20270101/</span><wbr><span class="u-tok">a280040280ce4590b0984350758642ee/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div><div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">佐证信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“新华鲜报丨超341亿元 三个关键词看2026年中国电影市场”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 15:23（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/fortune/20270101/461e7bb5b38a4656af42cadcdd5da56b/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">fortune/</span><wbr><span class="u-tok">20270101/</span><wbr><span class="u-tok">461e7bb5b38a4656af42cadcdd5da56b/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对票房、观影人次、平均票价和银幕数量；所引报道未披露2025年全年票房基数，本期不作同比测算。</span></div>
+</div>
+  </div>
+</details></section><section class="blk-sec"><h2 class="blk-title">四、战略新兴产业</h2><details id="item-08" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">08</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">美国新航天授权法将国际空间站使用政策延长至2032年</h3>
+    <div class="card-brief">美国国家航空航天局发布消息称，美国总统12月30日签署《2026年美国国家航空航天局授权法》，为该机构2027财年提供立法指引并授权相应资金水平。</div>
+    <div class="card-judge"><strong>核心研判：</strong>美国月球基地建设和近地轨道商业转型获得新的立法支持。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>法案支持美国重返月球并建立月球基地，重申并确认总统行政令提出的目标，即到2030年12月31日使月球基地初步设施到位；同时支持商业月球有效载荷服务。</li><li>美国使用国际空间站的政策延长至2032年，同时保留向商业空间站过渡的灵活性；法案还支持最迟于2030年部署月球表面核反应堆。</li><li class="li-bg"><span class="k-sub">背景：</span>该消息发布于北京时间1月1日11:02。美国国家航空航天局计划于2027年初发射首个月球基地任务。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对航天产业：商业月球运输和商业空间站企业获得较明确的政策方向。</li><li>对项目进度：法案内容属于授权，具体项目仍取决于后续拨款和发射进度，公告未列出各项任务的实际拨款金额。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>首个月球基地任务的发射安排；2027财年相关拨款及商业空间站进展。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">美国国家航空航天局（NASA） · 美国联邦政府航天机构 <span class="v-badge">主信源 · 英文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 11:02（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.nasa.gov/news-release/nasa/" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.nasa.gov/</span><wbr><span class="u-tok">news</span><wbr><span class="u-tok">-release/</span><wbr><span class="u-tok">nasa/</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对法案签署日期及月球、国际空间站和核动力相关安排；任务时间为美国国家航空航天局公布的计划。</span></div>
+</div>
+  </div>
+</details><details id="item-09" class="card web-card">
+  <summary class="card-top">
+    <div class="card-meta"><span class="card-no">09</span><span class="tag lv-mid">趋势参考</span><span class="card-cred">官方已确认</span></div>
+    <h3 class="card-title">新版医保目录实施，CAR-T疗法在北京进入医保支付</h3>
+    <div class="card-brief">新华社1月1日报道，新版国家医保药品目录当日起实施，瑞基奥仑赛注射液的医保支付新标准为28.86万元。北京大学人民医院完成北京地区医保支付条件下首例相关治疗前的细胞采集。</div>
+    <div class="card-judge"><strong>核心研判：</strong>瑞基奥仑赛注射液的新医保支付标准已在北京出现落地实例，实际覆盖范围及患者负担仍待更多数据确认。</div>
+  </summary>
+  <div class="web-body">
+    <div class="card-facts"><div class="sub-lbl">核心事实</div><ul><li>瑞基奥仑赛注射液上市初期定价为每针129万元，新华社称与之相比价格降幅超过七成。</li><li>1月1日，北京大学人民医院通州院区血液科为患者完成外周血单个核细胞采集，医嘱、药物核对和支付办理等环节有序进行。</li><li class="li-bg"><span class="k-sub">背景：</span>此次治疗开始前的细胞采集与新版国家医保药品目录在同一天实施。</li></ul></div>
+    <div class="card-ana"><div class="sub-lbl">研判与影响</div><ul><li>对患者：支付标准明显低于上市初期定价，但不同地区的实际报销比例和患者自付金额，所引报道未披露。</li><li>对医药产业：此次执行首日的医院流程为其他地区推广提供了实例，后续使用规模取决于医院服务能力和医保结算情况。</li></ul><div class="card-watch"><span class="k-watch">后续观察：</span>其他地区CAR-T疗法医保结算的启动情况；该疗法的实际使用数量。</div></div>
+    <div class="verify-box">
+  <div class="v-head">信源核验 <span class="v-cred">· 官方已确认</span></div>
+  <div class="v-src">
+  <div class="v-row"><span class="v-k">发布主体</span><span class="v-v">新华社（Xinhua News Agency） · 中国国家通讯社 <span class="v-badge">主信源 · 中文原文</span></span></div>
+  <div class="v-row"><span class="v-k">原文标题</span><span class="v-v v-orig">“在场丨CAR-T 进医保，降价超七成”</span></div>
+  <div class="v-row"><span class="v-k">发布时间</span><span class="v-v">2027-01-01 21:04（北京时间）</span></div>
+  <div class="v-row"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.news.cn/fortune/20270101/a7115ad45ef746009906c53f9e278ace/c.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.news.cn/</span><wbr><span class="u-tok">fortune/</span><wbr><span class="u-tok">20270101/</span><wbr><span class="u-tok">a7115ad45ef746009906c53f9e278ace/</span><wbr><span class="u-tok">c.html</span></a></span></div>
+</div>
+  <div class="v-note"><span class="v-k">核验边界</span><span class="v-v">已核对医保支付标准、上市初期定价和北京首例采集情况；超过七成的降幅以该药上市初期定价为比较基准，并非同比数据。</span></div>
+</div>
+  </div>
+</details></section><section id="nodes" class="nodes-sec">
+  <div class="sec-bar"><h2>未来 7 天关键节点</h2></div>
+  <ul class="nodes-list"><li class="node-item">
+  <div class="node-when">1 月 4 日 23:00</div>
+  <div class="node-main">
+    <div class="node-what">美国人口普查局公布 2026 年 11 月建筑支出 <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国商务部人口普查局（U.S. Census Bureau） · 美国联邦政府统计机构</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.census.gov/economic-indicators/calendar-listview.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.census.gov/</span><wbr><span class="u-tok">economic</span><wbr><span class="u-tok">-indicators/</span><wbr><span class="u-tok">calendar</span><wbr><span class="u-tok">-listview.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 7 日 02:00</div>
+  <div class="node-main">
+    <div class="node-what">2027 年国际消费电子展（CES）在美国拉斯维加斯开放展区 <span class="node-st">（北京时间 · 既定日程）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国消费者技术协会（Consumer Technology Association） · 美国消费技术行业协会 · 国际消费电子展官网（ces.tech）</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.ces.tech/plan-your-visit/dates-and-hours/" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.ces.tech/</span><wbr><span class="u-tok">plan</span><wbr><span class="u-tok">-your</span><wbr><span class="u-tok">-visit/</span><wbr><span class="u-tok">dates</span><wbr><span class="u-tok">-and</span><wbr><span class="u-tok">-hours/</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 7 日 21:30</div>
+  <div class="node-main">
+    <div class="node-what">美国公布 2026 年 11 月货物和服务国际贸易数据 <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国商务部人口普查局（U.S. Census Bureau） · 美国联邦政府统计机构</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.census.gov/economic-indicators/calendar-listview.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.census.gov/</span><wbr><span class="u-tok">economic</span><wbr><span class="u-tok">-indicators/</span><wbr><span class="u-tok">calendar</span><wbr><span class="u-tok">-listview.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 7 日 23:00</div>
+  <div class="node-main">
+    <div class="node-what">美国人口普查局公布 2026 年 11 月制造业出货、库存和订单完整报告 <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国商务部人口普查局（U.S. Census Bureau） · 美国联邦政府统计机构</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.census.gov/economic-indicators/calendar-listview.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.census.gov/</span><wbr><span class="u-tok">economic</span><wbr><span class="u-tok">-indicators/</span><wbr><span class="u-tok">calendar</span><wbr><span class="u-tok">-listview.html</span></a></span></div>
+  </div>
+</li><li class="node-item">
+  <div class="node-when">1 月 8 日 23:00</div>
+  <div class="node-main">
+    <div class="node-what">美国人口普查局公布 2026 年 11 月批发贸易销售和库存数据 <span class="node-st">（北京时间 · 官方日程已公布）</span></div>
+    <div class="v-row node-meta"><span class="v-k">发布主体</span><span class="v-v">美国商务部人口普查局（U.S. Census Bureau） · 美国联邦政府统计机构</span></div>
+    <div class="v-row node-meta"><span class="v-k">原文网址</span><span class="v-v"><a class="source-url" href="https://www.census.gov/economic-indicators/calendar-listview.html" target="_blank" rel="noopener noreferrer"><span class="u-tok">https:/</span><wbr><span class="u-tok">/</span><wbr><span class="u-tok">www.census.gov/</span><wbr><span class="u-tok">economic</span><wbr><span class="u-tok">-indicators/</span><wbr><span class="u-tok">calendar</span><wbr><span class="u-tok">-listview.html</span></a></span></div>
+  </div>
+</li></ul>
+  
+</section><footer>内容根据公开原始信息整理，经多模型交叉审核，可能有误或过时，仅供参考，不构成投资建议，请以原始出处为准。文中原文网址均为完整连续字符，排版换行处不含空格，可点击直达或复制链接地址，也可凭发布主体与原文标题自行检索核实。</footer></div><script>
+(function(){
+  var fs=document.getElementById('fsBtn');
+  if(fs){fs.addEventListener('click',function(){var on=document.body.classList.toggle('large');fs.setAttribute('aria-pressed',on?'true':'false');fs.textContent=on?'A+ / A':'A / A+';});}
+  var exp=document.getElementById('expBtn');
+  if(exp){exp.addEventListener('click',function(){var ds=document.querySelectorAll('details.web-card');var anyClosed=Array.from(ds).some(function(d){return !d.open;});ds.forEach(function(d){d.open=anyClosed;});exp.textContent=anyClosed?'全部收起':'全部展开';});}
+  var pr=document.getElementById('prBtn');
+  if(pr){pr.addEventListener('click',function(){window.print();});}
+  document.querySelectorAll('a.toc-item').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&el.tagName==='DETAILS'){el.open=true;}});});
+  var opened=[];
+  window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('details.web-card').forEach(function(x){if(!x.open){opened.push(x);x.open=true;}});});
+  window.addEventListener('afterprint',function(){opened.forEach(function(x){x.open=false;});opened=[];});
+})();
+</script></body></html>
